@@ -10,8 +10,9 @@ We wrote a second, clean BBRv3 model for ns-3 (`TcpBbrV3`, branch
 `bbrv3-clean`). It follows draft-ietf-ccwg-bbr-07 and makes **no changes to
 the ns-3 TCP core**: it runs on stock ns-3 TCP, as an upstream merge request
 would. The earlier Linux-shaped port (fork master) needed core TCP changes
-to match the kernel, so it could not go upstream as is. The clean branch is
-committed locally and not pushed yet; we want your view first.
+to match the kernel, so it could not go upstream as is. The code is on the
+bbrv3-clean branch of our GitHub fork (Gbou14/ns-3-dev-bbrv3), not yet
+submitted upstream; we want your view first.
 
 Then we tested it in six steps:
 
