@@ -140,9 +140,11 @@ configs >3 pp off; 99 vs 44 stalls per run.
 For the record, the invalid BBRv1-mode runs scored 10.90 pp (29 configs).
 
 Reading:
-1. At 5 and 25 ms this work is the closest of the three to Linux (within
-   kernel noise, 0 configs >3 pp off). Piotrowska is next at 5 ms, and the
-   furthest at 25 ms (3.02 pp, 5 configs >3 pp off).
+1. At 5 ms this work is the closest of the three to Linux. At 25 ms it is
+   tied with Aruuni (0.90 vs 0.89 pp on the 28 configs all three
+   completed); both are within kernel noise with 0 configs >3 pp off.
+   Piotrowska is next at 5 ms, and the furthest at 25 ms (3.02 pp on 34
+   configs, 5 configs >3 pp off).
 2. At 100 ms both third-party ports score much closer than this work on the
    same stock ns-3 TCP, and both are insensitive to loss: their too-high
    check is per ACK against current inflight (fires only below ~50 packets),

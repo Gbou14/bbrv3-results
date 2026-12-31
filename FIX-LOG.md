@@ -1089,6 +1089,24 @@ It would only move PROBE_RTT timing, and only in configs where data samples
 can undercut the handshake RTT, so its effect would be configuration-specific
 rather than a fidelity fix.
 
+## December 31 2026 (late night): wording corrections after cross-check
+
+A second session cross-checked our numbers and found two overstatements:
+
+- "Closest at 5 and 25 ms" was too strong. On the 28 configs all three
+  ports completed, 25 ms is 0.90 pp (ours) vs 0.89 pp (Aruuni): a tie. We
+  are clearly closest at 5 ms only. Fixed in the step-3 README and the
+  Pedro update.
+- For Piotrowska's published code the per-ACK too-high check is not the
+  limiting factor: m_lossThresh = 2/100 = 0, so any loss counts as too high,
+  and the weak response comes from m_bbrBeta = 0 (the cut does nothing).
+  The per-ACK form only limits her model once the constants are corrected.
+  For Aruuni (whose threshold is not zero) the per-ACK form is the main
+  limit, as written in section 5 of the update. This matches the other
+  session's grid test: correcting her constants barely moved her 50 Mbps,
+  100 ms scores (3.5 to 3.7 pp), because the per-ACK check then stops the
+  corrected cut from firing at that BDP.
+
 ## December 31 2026 (night): reruns scored
 
 The two reruns from the evening entry finished on the VMs (data pulled over an

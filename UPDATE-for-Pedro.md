@@ -60,7 +60,7 @@ floor.
 |---|---|
 | 1 Conformance | All suites pass. The rules suite found two model bugs, both fixed: undo_state not cleared after an undo, and a zero pacing rate crash (1 of 324 grid runs). Draft issue #3 (a second loss on the same ACK wipes the undo state) hit 48% of ProbeBW_UP loss exits in A.18, evidence for the open issue. |
 | 2 Linux grid | 6.29 pp from the kernel over all 36 configs. At 5 and 25 ms we are within kernel noise (0.87 / 0.78 pp, no config more than 3 pp off). The whole gap is at 100 ms (16.97 pp). Draft-07 and Linux constants score the same (6.29 vs 6.47 pp), so the constants are not the cause. |
-| 3 Other ports | At 5/25 ms ours is closest. At 100 ms Aruuni scores closer (5.70 pp), but for the wrong reasons (section 5), and it crashes in 13% of runs. Piotrowska in BBR V3 mode scores 3.10 pp overall (ours 6.08 on the same 34 configs) and is closest at 100 ms (3.78 pp), also for the wrong reasons: its loss response is switched off (section 6). At 25 ms it is the furthest of the three (3.02 pp vs our 0.78). |
+| 3 Other ports | At 5 ms ours is closest; at 25 ms ours and Aruuni's are tied (0.90 vs 0.89 pp), both within kernel noise. At 100 ms Aruuni scores closer (5.70 pp), but for the wrong reasons (section 5), and it crashes in 13% of runs. Piotrowska in BBR V3 mode scores 3.10 pp overall (ours 6.08 on the same 34 configs) and is closest at 100 ms (3.78 pp), also for the wrong reasons: its loss response is switched off (section 6). At 25 ms it is the furthest of the three (3.02 pp vs our 0.78). |
 | 4 Standard experiments (ns-3 vs kernel) | Coexistence with Cubic matches the kernel within 0.05 at every buffer up to 8 BDP. Shallow-buffer loss matches (0.3-0.5% in both). The kernel's BBRv3 also collapses under random loss, but ns-3 collapses earlier (2%: 0.12 vs 0.47 utilization); section 4 explains why, and the step-5 fixes close that gap. |
 | 5 Core-fix ablation | Two small core fixes take the grid from 6.29 to 4.07 pp (100 ms: 16.97 to 10.13). Under random loss they make ns-3 track the kernel (2%: 0.40 vs 0.47; 3%: 0.135 vs 0.136), and Startup exit matches (0.281 s vs 0.289 s). |
 | 6 Upstream readiness | clang-format clean. The build with `--enable-werror` has 0 warnings. test.py passes 824/824 over all modules, plus 234/234 after the last fix. Sphinx section, example and release note are added. Still to do: remove a fork-only README section, decide on two test-only env vars, run a full Sphinx build. |
@@ -160,7 +160,7 @@ Same stock TCP underneath. From its code and our runs:
   kernel has 0.47 and 0.02. With those constants fixed in a copy it reacts
   (0.67 at 2%, 0.04 at 10%) but is still far less loss-sensitive than the
   kernel at 2-5% (3%: 0.55 vs 0.14).
-- Its too-high check has the same per-ACK form as Aruuni's. It also caps
+- Its too-high check has the same per-ACK form as Aruuni's. With the published constants that form does not matter (the zero threshold fires on any loss and the zero beta makes the cut do nothing); it limits the model only once the constants are corrected, which is why correcting them barely moves its 100 ms grid score. It also caps
   bandwidth at INT_MAX bit/s in code (not yet tested in V3 mode).
 - **Grid in BBR V3 mode:** 3.10 pp overall over 34 configs (ours 6.08);
   by RTT 1.30 / 3.02 / 3.78 pp at 5 / 25 / 100 ms (ours 0.85 / 0.78 /
