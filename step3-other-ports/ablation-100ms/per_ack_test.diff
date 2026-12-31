@@ -1,0 +1,42 @@
+--- a/tcp-bbr-v3.h
++++ b/tcp-bbr-v3.h
+@@ -625,6 +625,7 @@
+     bool m_rsIsAppLimited{false};               //!< RS.is_app_limited
+     Time m_rsRtt{Seconds(-1)};                  //!< RS.rtt, negative if none
+     uint64_t m_rsTxInFlight{0};                 //!< RS.tx_in_flight
++    uint64_t m_ackLost{0}; //!< loss reported on this ACK
+     uint64_t m_rsLost{0};                       //!< RS.lost
+     std::map<uint64_t, TxSnapshot> m_txHistory; //!< Transmission state by P.delivered
+     bool m_inLossRecovery{false};               //!< In fast recovery or RTO recovery
+--- a/tcp-bbr-v3.cc
++++ b/tcp-bbr-v3.cc
+@@ -4,6 +4,8 @@
+ 
+ #include "tcp-bbr-v3.h"
+ 
++#include <cstdlib>
++
+ #include "ns3/double.h"
+ #include "ns3/log.h"
+ #include "ns3/simulator.h"
+@@ -561,6 +563,7 @@
+     m_isCwndLimited = m_cwndLimitedThisRound || m_cwndLimitedLastRound;
+ 
+     TxSnapshot p = LookupTxSnapshot(m_rsPriorDelivered);
++    m_ackLost = rs.m_bytesLoss;
+     if (rs.m_bytesLoss > 0)
+     {
+         HandleLostBytes(rs.m_bytesLoss, p);
+@@ -1315,6 +1318,12 @@
+ bool
+ TcpBbrV3::IsInflightTooHigh() const
+ {
++    static const bool perAck = std::getenv("BBR_ACK_CHECK") != nullptr;
++    if (perAck)
++    {
++        return (static_cast<double>(m_ackLost) > static_cast<double>(m_inflight) * m_lossThresh) ||
++               (m_ackLost > 0 && !m_hasSelectiveAcks);
++    }
+     return (static_cast<double>(m_rsLost) > static_cast<double>(m_rsTxInFlight) * m_lossThresh) ||
+            (m_rsLost > 0 && !m_hasSelectiveAcks);
+ }

@@ -146,15 +146,18 @@ Reading:
    Piotrowska is next at 5 ms, and the furthest at 25 ms (3.02 pp on 34
    configs, 5 configs >3 pp off).
 2. At 100 ms both third-party ports score much closer than this work on the
-   same stock ns-3 TCP, and both are insensitive to loss: their too-high
-   check is per ACK against current inflight (fires only below ~50 packets),
-   and Piotrowska's beta = 3/10 = 0 in integer division means its
-   loss-driven cuts do nothing. The random-loss sweep shows it (step 4,
+   same stock ns-3 TCP, and both respond far more weakly to random loss
+   than Linux (step 4,
    `ports-loss-piotv3/`): at 2% loss Piotrowska keeps 0.94 utilization,
-   Aruuni 0.57, the kernel 0.47, this work 0.12. A port that ignores loss
-   never sees ns-3's inflated lost count, so it does not collapse at 100 ms.
-   The kernel does react to loss (it collapses at 3-10% random loss), so the
-   closer 100 ms score is not closer behaviour in general.
+   Aruuni 0.57, the kernel 0.47, this work 0.12. The closer 100 ms score is
+   therefore not closer behaviour in general. Which of their departures
+   from the draft produces it is not isolated: a side ablation (100 ms; 50 and 100 Mbps; 0.1/1/2/4 BDP; 3 seeds; controls reproduce our recorded runs exactly) tested two explanations and ruled both out. Correcting Piotrowska's zeroed constants barely changes her score (2.61 to 3.30 pp; ours 13.85 on the same 8 configs). Swapping the per-ACK too-high check into our model moves it further from Linux in all 8 configs (13.85 to 20.90 pp). A loss-per-ACK trace of our model shows the median loss ACK carries 1 segment, so the per-ACK test rarely passes above 50 packets in flight; why the swap hurts is not explained. Aruuni's constants were not tested on the grid. We have not isolated which departure from the draft produces the closer 100 ms scores.
+   Data, diffs and per-ACK loss traces for that ablation are in
+   `ablation-100ms/` (see its README.txt; the paper uses the bad_ac and
+   st_ac columns). There is no ready-to-run script for it yet.
+   Against Piotrowska under random loss, this work is closer to Linux at 3%
+   and above with her constants fixed or not; at 1-2% her fixed copy is
+   closer than our stock-TCP run (our core-fix run is closer at all rates).
 3. Aruuni crashes (divide by zero) in 13% of runs, and both third-party ports
    cap bandwidth at 2.147 Gbps. This work also crashed once (1 of 108 runs:
    100/5/1 seed 1, a zero pacing rate after a Startup exit on loss before

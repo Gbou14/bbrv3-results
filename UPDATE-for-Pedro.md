@@ -60,7 +60,7 @@ floor.
 |---|---|
 | 1 Conformance | All suites pass. The rules suite found two model bugs, both fixed: undo_state not cleared after an undo, and a zero pacing rate crash (1 of 324 grid runs). Draft issue #3 (a second loss on the same ACK wipes the undo state) hit 48% of ProbeBW_UP loss exits in A.18, evidence for the open issue. |
 | 2 Linux grid | 6.29 pp from the kernel over all 36 configs. At 5 and 25 ms we are within kernel noise (0.87 / 0.78 pp, no config more than 3 pp off). The whole gap is at 100 ms (16.97 pp). Draft-07 and Linux constants score the same (6.29 vs 6.47 pp), so the constants are not the cause. |
-| 3 Other ports | At 5 ms ours is closest; at 25 ms ours and Aruuni's are tied (0.90 vs 0.89 pp), both within kernel noise. At 100 ms Aruuni scores closer (5.70 pp), but for the wrong reasons (section 5), and it crashes in 13% of runs. Piotrowska in BBR V3 mode scores 3.10 pp overall (ours 6.08 on the same 34 configs) and is closest at 100 ms (3.78 pp), also for the wrong reasons: its loss response is switched off (section 6). At 25 ms it is the furthest of the three (3.02 pp vs our 0.78). |
+| 3 Other ports | At 5 ms ours is closest; at 25 ms ours and Aruuni's are tied (0.90 vs 0.89 pp), both within kernel noise. At 100 ms Aruuni scores closer (5.70 pp) and crashes in 13% of runs. Piotrowska in BBR V3 mode scores 3.10 pp overall (ours 6.08 on the same 34 configs) and is closest at 100 ms (3.78 pp). Both respond far more weakly to random loss than Linux; we have not isolated which of their departures from the draft produces the closer 100 ms score (sections 5 and 6). At 25 ms it is the furthest of the three (3.02 pp vs our 0.78). |
 | 4 Standard experiments (ns-3 vs kernel) | Coexistence with Cubic matches the kernel within 0.05 at every buffer up to 8 BDP. Shallow-buffer loss matches (0.3-0.5% in both). The kernel's BBRv3 also collapses under random loss, but ns-3 collapses earlier (2%: 0.12 vs 0.47 utilization); section 4 explains why, and the step-5 fixes close that gap. |
 | 5 Core-fix ablation | Two small core fixes take the grid from 6.29 to 4.07 pp (100 ms: 16.97 to 10.13). Under random loss they make ns-3 track the kernel (2%: 0.40 vs 0.47; 3%: 0.135 vs 0.136), and Startup exit matches (0.281 s vs 0.289 s). |
 | 6 Upstream readiness | clang-format clean. The build with `--enable-werror` has 0 warnings. test.py passes 824/824 over all modules, plus 234/234 after the last fix. Sphinx section, example and release note are added. Still to do: remove a fork-only README section, decide on two test-only env vars, run a full Sphinx build. |
@@ -131,11 +131,13 @@ Same stock TCP underneath. From its code and our runs:
    inflight:** `rs.m_bytesLoss > 2% of bytesInFlight`. The draft and Linux
    use all losses since packet P was sent over P's tx_in_flight. Losses
    arrive about one segment per ACK, so Aruuni's check can only fire when
-   fewer than 50 packets are in flight. At 100 ms (BDP of about 833 packets)
-   it almost never reacts to loss, so it does not see the inflated ns-3
-   loss count. That is why it scores closer at 100 ms. The random-loss sweep
-   shows the other side: at 3% loss Aruuni keeps 0.44 utilization where
-   the kernel has 0.14. It is too insensitive to loss.
+   fewer than 50 packets are in flight. A trace of our model confirms the
+   median loss ACK carries 1 segment. We first thought this was why it
+   scores closer at 100 ms, but swapping this check into our model made our
+   100 ms score worse in all 8 configs tested (section 6), so that
+   explanation is ruled out. The random-loss sweep shows it is too
+   insensitive to loss: at 3% loss Aruuni keeps 0.44 utilization where the
+   kernel has 0.14.
 2. **inflight_hi is set from the ACK's prior_in_flight**, not the lost
    packet's tx_in_flight.
 3. **Integer-division constants:** `bbr_beta = 1 * 30 / 100` = 0, so a
@@ -164,8 +166,10 @@ Same stock TCP underneath. From its code and our runs:
   bandwidth at INT_MAX bit/s in code (not yet tested in V3 mode).
 - **Grid in BBR V3 mode:** 3.10 pp overall over 34 configs (ours 6.08);
   by RTT 1.30 / 3.02 / 3.78 pp at 5 / 25 / 100 ms (ours 0.85 / 0.78 /
-  16.83). Like Aruuni, it looks good at 100 ms because it barely reacts to
-  loss, so the inflated ns-3 loss count never reaches it. One run (500/100/4
+  16.83). Like Aruuni, it scores closer at 100 ms while reacting far more
+  weakly to random loss than Linux.
+- **Why it scores closer at 100 ms is not isolated.** A side ablation (100 ms; 50 and 100 Mbps; 0.1/1/2/4 BDP; 3 seeds; controls reproduce our recorded runs exactly) tested two explanations and ruled both out. Correcting Piotrowska's zeroed constants barely changes her score (2.61 to 3.30 pp; ours 13.85 on the same 8 configs). Swapping the per-ACK too-high check into our model moves it further from Linux in all 8 configs (13.85 to 20.90 pp). A loss-per-ACK trace of our model shows the median loss ACK carries 1 segment, so the per-ACK test rarely passes above 50 packets in flight; why the swap hurts is not explained. Aruuni's constants were not tested on the grid. We have not isolated which departure from the draft produces the closer 100 ms scores.
+- One run (500/100/4
   seed 2) did not finish within the runner's time limit, so that config is
   left out.
 

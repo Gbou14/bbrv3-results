@@ -1089,6 +1089,40 @@ It would only move PROBE_RTT timing, and only in configs where data samples
 can undercut the handshake RTT, so its effect would be configuration-specific
 rather than a fidelity fix.
 
+## December 31 2026 (later): third-party 100 ms explanation ruled out
+
+A side session ran two ablations at 100 ms (50 and 100 Mbps; 0.1/1/2/4 BDP;
+3 seeds). Every control run reproduced our recorded runs exactly.
+
+| Distance from Linux at 100 ms (pp) | 50 Mbps | 100 Mbps | Both |
+|---|---|---|---|
+| Our model | 11.05 | 16.65 | 13.85 |
+| Our model with per-ACK too-high check | 19.28 | 22.53 | 20.90 |
+| Piotrowska | 3.46 | 1.76 | 2.61 |
+| Piotrowska, constants fixed | 3.67 | 2.93 | 3.30 |
+| Aruuni | 4.83 | 6.48 | 5.65 |
+
+- Our explanation was that the per-ACK check (and, for Piotrowska, the zero
+  beta) keeps the third-party ports from reacting to ns-3's inflated loss
+  count, which is why they score closer at 100 ms. Both parts fail the test:
+  fixing her constants barely moves her score, and the per-ACK check makes
+  our model worse in all 8 configs instead of closer to theirs.
+- A loss-per-ACK trace of our model (50 Mbps, seed 1): the median loss ACK
+  carries 1 segment and big bursts are rare, so with >50 packets in flight
+  the per-ACK test passes at most 1.4% of the time. The premise (rarely
+  fires at large inflight) holds; the burst-loss idea we floated for why the
+  swap hurts does not. Why it hurts is unexplained. A guess, not tested: with
+  its loss response mostly off, our model overfills the queue and then pays
+  for ns-3's slow loss recovery.
+- Aruuni's constants were not tested on the grid.
+- Docs now say: both ports score closer at 100 ms while responding far more
+  weakly to random loss; which departure from the draft produces the closer
+  score is not isolated. Updated in the Pedro update (summary table,
+  sections 5 and 6) and the step-3 README.
+- Random loss vs Piotrowska: at 3% and above our model is closer to Linux
+  with her constants fixed or not. At 1-2% her fixed copy is closer than our
+  stock-TCP run; our core-fix run is closer at every rate.
+
 ## December 31 2026 (late night): wording corrections after cross-check
 
 A second session cross-checked our numbers and found two overstatements:
