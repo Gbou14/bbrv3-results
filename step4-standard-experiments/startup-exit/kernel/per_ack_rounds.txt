@@ -1,0 +1,68 @@
+== r1
+  round end 0.0754  ca=0 out=  19  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  11 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1007  ca=0 out=  36  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  21 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1295  ca=0 out=  63  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  38 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1660  ca=3 out= 177  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  85 (1.2%)  kernel_counter_after=0  mode_after=0
+  round end 0.1994  ca=3 out= 155  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight= 113 (0.9%)  kernel_counter_after=0  mode_after=0
+  round end 0.2415  ca=3 out= 457  marked_lost=  4  events= 4  rs_lost=  3 rs_tx_in_flight= 172 (1.7%)  kernel_counter_after=0  mode_after=0
+  round end 0.2854  ca=3 out= 792  marked_lost=  7  events= 6  rs_lost=  6 rs_tx_in_flight= 323 (1.9%)  kernel_counter_after=0  mode_after=0
+  round end 0.3395  ca=3 out=1134  marked_lost= 82  events=44  rs_lost= 81 rs_tx_in_flight= 493 (16.4%)  kernel_counter_after=15  mode_after=1
+  Startup exit at 0.3407
+== r2
+  round end 0.0755  ca=0 out=  19  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  11 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1128  ca=0 out=  27  marked_lost=  1  events= 1  rs_lost=  0 rs_tx_in_flight=  26 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1563  ca=0 out=   0  marked_lost=  1  events= 1  rs_lost=  0 rs_tx_in_flight=  53 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1815  ca=0 out=  56  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=   5 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.2134  ca=3 out= 181  marked_lost=  3  events= 3  rs_lost=  2 rs_tx_in_flight=  67 (3.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.2415  ca=3 out= 416  marked_lost=  5  events= 5  rs_lost=  4 rs_tx_in_flight= 160 (2.5%)  kernel_counter_after=0  mode_after=0
+  round end 0.2838  ca=3 out= 629  marked_lost=  4  events= 4  rs_lost=  3 rs_tx_in_flight= 312 (1.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.3516  ca=3 out= 839  marked_lost= 25  events=12  rs_lost= 24 rs_tx_in_flight= 431 (5.6%)  kernel_counter_after=12  mode_after=1
+  Startup exit at 0.3518
+== r3
+  round end 0.0800  ca=3 out=  28  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  11 (9.1%)  kernel_counter_after=0  mode_after=0
+  round end 0.1088  ca=0 out=  39  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  23 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1397  ca=3 out=  97  marked_lost=  3  events= 3  rs_lost=  2 rs_tx_in_flight=  43 (4.7%)  kernel_counter_after=0  mode_after=0
+  round end 0.1861  ca=3 out= 244  marked_lost=  4  events= 4  rs_lost=  3 rs_tx_in_flight= 127 (2.4%)  kernel_counter_after=0  mode_after=0
+  round end 0.2211  ca=3 out= 577  marked_lost=  9  events= 9  rs_lost=  8 rs_tx_in_flight= 231 (3.5%)  kernel_counter_after=9  mode_after=1
+  Startup exit at 0.2212
+== r4
+  round end 0.0755  ca=0 out=  19  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  11 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1007  ca=0 out=  36  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  21 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1522  ca=3 out= 169  marked_lost=  3  events= 3  rs_lost=  2 rs_tx_in_flight=  61 (3.3%)  kernel_counter_after=0  mode_after=0
+  round end 0.1811  ca=3 out=  16  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  96 (1.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.2062  ca=0 out= 167  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  13 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.2413  ca=3 out= 573  marked_lost=  7  events= 7  rs_lost=  6 rs_tx_in_flight= 208 (2.9%)  kernel_counter_after=7  mode_after=1
+  Startup exit at 0.2415
+== r5
+  round end 0.1006  ca=3 out=  44  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  18 (5.6%)  kernel_counter_after=0  mode_after=0
+  round end 0.1289  ca=1 out=  53  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  33 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1551  ca=3 out=  37  marked_lost=  3  events= 3  rs_lost=  2 rs_tx_in_flight=  54 (3.7%)  kernel_counter_after=0  mode_after=0
+  round end 0.2055  ca=3 out= 265  marked_lost=  5  events= 5  rs_lost=  4 rs_tx_in_flight= 111 (3.6%)  kernel_counter_after=0  mode_after=0
+  round end 0.2402  ca=3 out= 494  marked_lost=  7  events= 7  rs_lost=  6 rs_tx_in_flight= 227 (2.6%)  kernel_counter_after=7  mode_after=1
+  Startup exit at 0.2403
+== r6
+  round end 0.0754  ca=0 out=  19  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  11 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1007  ca=0 out=  36  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  21 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1338  ca=3 out= 103  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  40 (2.5%)  kernel_counter_after=0  mode_after=0
+  round end 0.1784  ca=3 out= 171  marked_lost=  4  events= 4  rs_lost=  3 rs_tx_in_flight= 113 (2.7%)  kernel_counter_after=0  mode_after=0
+  round end 0.2035  ca=0 out= 278  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  80 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.2380  ca=3 out= 573  marked_lost=  7  events= 7  rs_lost=  6 rs_tx_in_flight= 282 (2.1%)  kernel_counter_after=7  mode_after=1
+  Startup exit at 0.2382
+== r7
+  round end 0.0754  ca=0 out=  19  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  11 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1007  ca=0 out=  36  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  21 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1294  ca=0 out=  63  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  38 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1550  ca=0 out= 124  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  65 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1952  ca=3 out= 347  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight= 172 (0.6%)  kernel_counter_after=0  mode_after=0
+  round end 0.2311  ca=3 out= 374  marked_lost=  3  events= 3  rs_lost=  2 rs_tx_in_flight= 139 (1.4%)  kernel_counter_after=0  mode_after=0
+  round end 0.2973  ca=3 out= 983  marked_lost= 20  events=15  rs_lost= 19 rs_tx_in_flight= 432 (4.4%)  kernel_counter_after=15  mode_after=1
+  Startup exit at 0.2975
+== r8
+  round end 0.0754  ca=0 out=  19  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  11 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1007  ca=0 out=  36  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  21 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1294  ca=0 out=  63  marked_lost=  0  events= 0  rs_lost=  0 rs_tx_in_flight=  38 (0.0%)  kernel_counter_after=0  mode_after=0
+  round end 0.1642  ca=3 out= 151  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  80 (1.2%)  kernel_counter_after=0  mode_after=0
+  round end 0.2052  ca=3 out= 180  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight=  93 (1.1%)  kernel_counter_after=0  mode_after=0
+  round end 0.2419  ca=3 out= 340  marked_lost=  2  events= 2  rs_lost=  1 rs_tx_in_flight= 159 (0.6%)  kernel_counter_after=0  mode_after=0
+  round end 0.2811  ca=3 out= 742  marked_lost= 10  events=10  rs_lost=  9 rs_tx_in_flight= 314 (2.9%)  kernel_counter_after=10  mode_after=1
+  Startup exit at 0.2812

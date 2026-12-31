@@ -1,0 +1,237 @@
+Limiting to 4 worker processes
+[1/234] [32mPASS[0m: TestSuite applications-udp-client-server
+[2/234] [32mPASS[0m: TestSuite applications-bulk-send
+[3/234] [32mPASS[0m: TestSuite applications-tgax-voip-traffic
+[4/234] [32mPASS[0m: TestSuite applications-three-gpp-http-client-server
+[5/234] [32mPASS[0m: TestSuite global-route-manager-impl
+[6/234] [32mPASS[0m: TestSuite icmp-checksum
+[7/234] [32mPASS[0m: TestSuite icmp
+[8/234] [32mPASS[0m: TestSuite internet-stack-helper
+[9/234] [32mPASS[0m: TestSuite ipv4-address-generator
+[10/234] [32mPASS[0m: TestSuite ipv4-address-helper
+[11/234] [32mPASS[0m: TestSuite ipv4-deduplication
+[12/234] [32mPASS[0m: TestSuite ipv4-forwarding
+[13/234] [32mPASS[0m: TestSuite ipv4-fragmentation
+[14/234] [32mPASS[0m: TestSuite applications-rta-tig-mobile-gaming
+[15/234] [32mPASS[0m: TestSuite global-routing
+[16/234] [32mPASS[0m: TestSuite ipv4-header
+[17/234] [32mPASS[0m: TestSuite ipv4-icmp-no-route
+[18/234] [32mPASS[0m: TestSuite ipv4-list-routing
+[19/234] [32mPASS[0m: TestSuite ipv4-packet-info-tag
+[20/234] [32mPASS[0m: TestSuite ipv4-raw
+[21/234] [32mPASS[0m: TestSuite ipv4-static-routing
+[22/234] [32mPASS[0m: TestSuite ipv4-rip
+[23/234] [32mPASS[0m: TestSuite ipv4-protocol
+[24/234] [32mPASS[0m: TestSuite ipv6-duplicate-address-detection
+[25/234] [32mPASS[0m: TestSuite ipv6-address-generator
+[26/234] [32mPASS[0m: TestSuite ipv6-address-helper
+[27/234] [32mPASS[0m: TestSuite ipv6-extension-header
+[28/234] [32mPASS[0m: TestSuite ipv6-dual-stack
+[29/234] [32mPASS[0m: TestSuite ipv6-forwarding
+[30/234] [32mPASS[0m: TestSuite ipv6-fragmentation
+[31/234] [32mPASS[0m: TestSuite ipv6-list-routing
+[32/234] [32mPASS[0m: TestSuite ipv6-packet-info-tag
+[33/234] [32mPASS[0m: TestSuite ipv6-raw
+[34/234] [32mPASS[0m: TestSuite ipv6-ripng
+[35/234] [32mPASS[0m: TestSuite ipv6-protocol
+[36/234] [32mPASS[0m: TestSuite rtt-estimator
+[37/234] [32mPASS[0m: TestSuite neighbor-cache
+[38/234] [32mPASS[0m: TestSuite tcp-abe-test
+[39/234] [32mPASS[0m: TestSuite tcp-bbr-test
+[40/234] [32mPASS[0m: TestSuite tcp-bbr-v3-rules
+[41/234] [32mPASS[0m: TestSuite tcp-bbr-v3
+[42/234] [32mPASS[0m: TestSuite tcp-advertised-window-test
+[43/234] [32mPASS[0m: TestSuite tcp-bic-test
+[44/234] [32mPASS[0m: TestSuite tcp-classic-recovery-test
+[45/234] [32mPASS[0m: TestSuite tcp-bytes-in-flight-test
+[46/234] [32mPASS[0m: TestSuite tcp-close
+[47/234] [32mPASS[0m: TestSuite tcp-cong-avoid-test
+[48/234] [32mPASS[0m: TestSuite tcp-dctcp-loss
+[49/234] [32mPASS[0m: TestSuite tcp-datasentcb
+[50/234] [32mPASS[0m: TestSuite tcp-dctcp-test
+[51/234] [32mPASS[0m: TestSuite tcp-endpoint-bug2211-test
+[52/234] [32mPASS[0m: TestSuite tcp-ecn-test
+[53/234] [32mPASS[0m: TestSuite tcp-fack-test
+[54/234] [32mPASS[0m: TestSuite tcp-fast-retr-test
+[55/234] [32mPASS[0m: TestSuite tcp-header
+[56/234] [32mPASS[0m: TestSuite tcp-htcp-test
+[57/234] [32mPASS[0m: TestSuite tcp-hybla-test
+[58/234] [32mPASS[0m: TestSuite tcp-illinois-test
+[59/234] [32mPASS[0m: TestSuite tcp-ledbat-test
+[60/234] [32mPASS[0m: TestSuite tcp-highspeed-test
+[61/234] [32mPASS[0m: TestSuite tcp-linux-reno-test
+[62/234] [32mPASS[0m: TestSuite tcp-loss-test
+[63/234] [32mPASS[0m: TestSuite tcp-lp-test
+[64/234] [32mPASS[0m: TestSuite tcp-option
+[65/234] [32mPASS[0m: TestSuite tcp-pkts-acked-test
+[66/234] [32mPASS[0m: TestSuite tcp-prr-recovery-test
+[67/234] [32mPASS[0m: TestSuite tcp-pacing-test
+[68/234] [32mPASS[0m: TestSuite tcp-rto-test
+[69/234] [32mPASS[0m: TestSuite tcp-rate-ops
+[70/234] [32mPASS[0m: TestSuite tcp-rx-buffer
+[71/234] [32mPASS[0m: TestSuite tcp-sack-permitted
+[72/234] [32mPASS[0m: TestSuite tcp-rtt-estimation-test
+[73/234] [32mPASS[0m: TestSuite tcp-scalable-test
+[74/234] [32mPASS[0m: TestSuite tcp-syn-connection-failed-test
+[75/234] [32mPASS[0m: TestSuite tcp-slow-start-test
+[76/234] [32mPASS[0m: TestSuite tcp-timestamp
+[77/234] [32mPASS[0m: TestSuite tcp-tx-buffer
+[78/234] [32mPASS[0m: TestSuite tcp-vegas-test
+[79/234] [32mPASS[0m: TestSuite tcp-veno-test
+[80/234] [32mPASS[0m: TestSuite tcp
+[81/234] [32mPASS[0m: TestSuite tcp-window-update
+[82/234] [32mPASS[0m: TestSuite tcp-yeah-test
+[83/234] [32mPASS[0m: TestSuite tcp-wscaling
+[84/234] [32mPASS[0m: TestSuite tcp-zero-window-test
+[85/234] [32mPASS[0m: TestSuite udp
+[86/234] [32mPASS[0m: TestSuite devices-point-to-point
+[87/234] [32mPASS[0m: TestSuite adaptive-red-queue-disc
+[88/234] [32mPASS[0m: TestSuite cobalt-queue-disc
+[89/234] [32mPASS[0m: TestSuite codel-queue-disc
+[90/234] [32mPASS[0m: TestSuite fifo-queue-disc
+[91/234] [32mPASS[0m: TestSuite pie-queue-disc
+[92/234] [32mPASS[0m: TestSuite prio-queue-disc
+[93/234] [32mPASS[0m: TestSuite queue-disc-traces
+[94/234] [32mPASS[0m: TestSuite red-queue-disc
+[95/234] [32mPASS[0m: TestSuite tbf-queue-disc
+[96/234] [32mPASS[0m: TestSuite tc-flow-control
+[97/234] [32mPASS[0m: TestSuite address
+[98/234] [32mPASS[0m: TestSuite bit-serializer
+[99/234] [32mPASS[0m: TestSuite buffer
+[100/234] [32mPASS[0m: TestSuite drop-tail-queue
+[101/234] [32mPASS[0m: TestSuite error-model
+[102/234] [32mPASS[0m: TestSuite ipv6-address
+[103/234] [32mPASS[0m: TestSuite lollipop-counter
+[104/234] [32mPASS[0m: TestSuite packet-metadata
+[105/234] [32mPASS[0m: TestSuite packet-socket-apps
+[106/234] [32mPASS[0m: TestSuite applications-tgax-virtual-desktop
+[107/234] [32mPASS[0m: TestSuite packetbb-test-suite
+[108/234] [32mPASS[0m: TestSuite pcap-file
+[109/234] [32mPASS[0m: TestSuite sequence-number
+[110/234] [32mPASS[0m: TestSuite data-rate
+[111/234] [32mPASS[0m: TestSuite average
+[112/234] [32mPASS[0m: TestSuite basic-data-calculators
+[113/234] [32mPASS[0m: TestSuite double-probe
+[114/234] [32mPASS[0m: TestSuite histogram
+[115/234] [32mPASS[0m: TestSuite examples-as-tests-test-suite
+[116/234] [32mPASS[0m: TestSuite core-example-simulator
+[117/234] [32mPASS[0m: TestSuite attribute-container-test-suite
+[118/234] [32mPASS[0m: TestSuite attributes
+[119/234] [32mPASS[0m: TestSuite build-profile
+[120/234] [32mPASS[0m: TestSuite callback
+[121/234] [32mPASS[0m: TestSuite command-line
+[122/234] [32mPASS[0m: TestSuite config
+[123/234] [32mPASS[0m: TestSuite environment-variables
+[124/234] [32mPASS[0m: TestSuite event-garbage-collector
+[125/234] [32mPASS[0m: TestSuite global-value
+[126/234] [32mPASS[0m: TestSuite hash
+[127/234] [32mPASS[0m: TestSuite int64x64
+[128/234] [32mPASS[0m: TestSuite length
+[129/234] [32mPASS[0m: TestSuite object-name-service
+[130/234] [32mPASS[0m: TestSuite object
+[131/234] [32mPASS[0m: TestSuite pair-value-test-suite
+[132/234] [32mPASS[0m: TestSuite ptr
+[133/234] [32mPASS[0m: TestSuite sample
+[134/234] [32mPASS[0m: TestSuite simulator
+[135/234] [32mPASS[0m: TestSuite split-string
+[136/234] [32mPASS[0m: TestSuite system-path
+[137/234] [32mPASS[0m: TestSuite packet
+[138/234] [32mPASS[0m: TestSuite time
+[139/234] [32mPASS[0m: TestSuite timer
+[140/234] [32mPASS[0m: TestSuite traced-callback
+[141/234] [32mPASS[0m: TestSuite trickle-timer
+[142/234] [32mPASS[0m: TestSuite tuple-value-test-suite
+[143/234] [32mPASS[0m: TestSuite type-id
+[144/234] [32mPASS[0m: TestSuite type-traits
+[145/234] [32mPASS[0m: TestSuite watchdog
+[146/234] [32mPASS[0m: TestSuite val-array-test
+[147/234] [32mPASS[0m: TestSuite matrix-array-test
+[148/234] [32mPASS[0m: TestSuite leo-mobility
+[149/234] [32mPASS[0m: TestSuite box-line-intersection
+[150/234] [32mPASS[0m: TestSuite geo-to-cartesian
+[151/234] [32mPASS[0m: TestSuite geographic-topocentric-test
+[152/234] [32mPASS[0m: TestSuite geocentric-elevation-angle
+[153/234] [32mPASS[0m: TestSuite mobility
+[154/234] [32mPASS[0m: TestSuite mobility-trace
+[155/234] [32mPASS[0m: TestSuite mobility-ns2-trace-helper
+[156/234] [32mPASS[0m: TestSuite rand-cart-around-geo
+[157/234] [32mPASS[0m: TestSuite rectangle-closest-border
+[158/234] [32mPASS[0m: TestSuite threaded-simulator
+[159/234] [32mPASS[0m: TestSuite waypoint-mobility-model
+[160/234] [32mPASS[0m: TestSuite circular-aperture-antenna-test
+[161/234] [32mPASS[0m: TestSuite angles
+[162/234] [32mPASS[0m: TestSuite steady-state-rwp-mobility-model
+[163/234] [32mPASS[0m: TestSuite degrees-radians
+[164/234] [32mPASS[0m: TestSuite cosine-antenna-model
+[165/234] [32mPASS[0m: TestSuite isotropic-antenna-model
+[166/234] [32mPASS[0m: TestSuite parabolic-antenna-model
+[167/234] [32mPASS[0m: TestSuite uniform-planar-array-test
+[168/234] [32mPASS[0m: TestSuite adjacency-matrix-test
+[169/234] [32mPASS[0m: Example examples/tutorial/hello-simulator
+[170/234] [32mPASS[0m: Example examples/tutorial/fourth
+[171/234] [32mPASS[0m: Example examples/tutorial/first
+[172/234] [32mPASS[0m: Example examples/tutorial/sixth
+[173/234] [32mPASS[0m: Example examples/tutorial/fifth
+[174/234] [32mPASS[0m: Example examples/tutorial/seventh
+[175/234] [32mPASS[0m: Example examples/traffic-control/red-vs-nlred
+[176/234] [32mPASS[0m: Example examples/traffic-control/red-vs-fengadaptive
+[177/234] [32mPASS[0m: Example examples/tcp/tcp-star-server
+[178/234] [32mPASS[0m: Example examples/tcp/tcp-large-transfer
+[179/234] [32mPASS[0m: Example examples/routing/simple-alternate-routing
+[180/234] [32mPASS[0m: Example examples/routing/simple-global-routing
+[181/234] [32mPASS[0m: Example examples/ipv6/test-ipv6
+[182/234] [32mPASS[0m: Example examples/error-model/simple-error-model
+[183/234] [32mPASS[0m: Example src/mobility/examples/main-grid-topology
+[184/234] [32mPASS[0m: Example src/mobility/examples/main-random-topology
+[185/234] [32mPASS[0m: Example src/mobility/examples/main-random-walk
+[186/234] [32mPASS[0m: Example src/mobility/examples/reference-point-group-mobility-example --useHelper=0
+[187/234] [32mPASS[0m: Example src/mobility/examples/reference-point-group-mobility-example --useHelper=1
+[188/234] [32mPASS[0m: Example src/core/examples/main-callback
+[189/234] [32mPASS[0m: Example src/core/examples/sample-simulator
+[190/234] [32mPASS[0m: Example src/core/examples/main-ptr
+[191/234] [32mPASS[0m: Example src/core/examples/sample-random-variable
+[192/234] [32mPASS[0m: Example src/core/examples/system-path-examples
+[193/234] [32mPASS[0m: Example src/core/examples/templated-classes
+[194/234] [32mPASS[0m: Example src/core/examples/test-string-value-formatting
+[195/234] [32mPASS[0m: Example src/stats/examples/double-probe-example
+[196/234] [32mPASS[0m: Example src/stats/examples/file-aggregator-example
+[197/234] [32mPASS[0m: Example src/stats/examples/file-helper-example
+[198/234] [32mPASS[0m: Example src/stats/examples/gnuplot-aggregator-example
+[199/234] [32mPASS[0m: Example src/stats/examples/gnuplot-helper-example
+[200/234] [32mPASS[0m: Example src/network/examples/main-packet-header
+[201/234] [32mPASS[0m: Example src/network/examples/main-packet-tag
+[202/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=1
+[203/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=2
+[204/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=3
+[205/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=4
+[206/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=6
+[207/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=7
+[208/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=8
+[209/234] [32mPASS[0m: Example examples/tcp/tcp-variants-comparison
+[210/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=9
+[211/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=10
+[212/234] [32mPASS[0m: TestSuite applications-tgax-video-traffic
+[213/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=13
+[214/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=11
+[215/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=14
+[216/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=15
+[217/234] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=12
+[218/234] [32mPASS[0m: Example src/traffic-control/examples/codel-vs-pfifo-basic-test --queueDiscType=PfifoFast --simDuration=10
+[219/234] [32mPASS[0m: Example src/traffic-control/examples/codel-vs-pfifo-basic-test --queueDiscType=CoDel --simDuration=10
+[220/234] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=PfifoFast
+[221/234] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=PfifoFast --modeBytes=1
+[222/234] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=RED
+[223/234] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=1
+[224/234] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=RED --modeBytes=1
+[225/234] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=3
+[226/234] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=4
+[227/234] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=5
+[228/234] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=RED
+[229/234] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=RED --modeBytes=true
+[230/234] [32mPASS[0m: Example src/point-to-point/examples/main-attribute-value
+[231/234] [32mPASS[0m: Example src/internet/examples/main-simple
+[232/234] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=ARED
+[233/234] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=ARED --modeBytes=true
+[234/234] [32mPASS[0m: TestSuite tcp-bbr-v3-appendix-a
+234 of 234 tests passed (234 passed, 0 skipped, 0 failed, 0 crashed, 0 valgrind errors)
+TESTPY EXIT 0

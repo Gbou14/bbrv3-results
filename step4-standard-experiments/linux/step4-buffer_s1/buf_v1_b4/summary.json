@@ -1,0 +1,45 @@
+{
+ "params": {
+  "name": "buf_v1_b4",
+  "cc": "bbr1:2",
+  "bw": "100",
+  "rtt": "25",
+  "buf_bdp": "4",
+  "buf_pkts": "825",
+  "loss": "0",
+  "interval": "5",
+  "dur": "40"
+ },
+ "flows": {
+  "0": {
+   "cc": "bbr1",
+   "start_s": 0.025,
+   "end_s": 40.798,
+   "acked_bytes": 286313041,
+   "data_bytes": 286313040,
+   "retx_bytes": 0,
+   "retx_pct": 0.0,
+   "goodput_mbps": 56.178
+  },
+  "1": {
+   "cc": "bbr1",
+   "start_s": 5.007,
+   "end_s": 45.195,
+   "acked_bytes": 245085584,
+   "data_bytes": 245199976,
+   "retx_bytes": 0,
+   "retx_pct": 0.0,
+   "goodput_mbps": 48.788
+  }
+ },
+ "bottleneck": {
+  "sent_bytes": 555742820,
+  "sent_pkts": 367094,
+  "dropped_pkts": 0
+ },
+ "sender_nstat": {
+  "TcpOutSegs": 367087,
+  "TcpRetransSegs": 0,
+  "TcpExtTCPLostRetransmit": 0
+ }
+}

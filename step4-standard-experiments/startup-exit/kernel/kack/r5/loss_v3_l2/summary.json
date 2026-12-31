@@ -1,0 +1,35 @@
+{
+ "params": {
+  "name": "loss_v3_l2",
+  "cc": "bbr:1",
+  "bw": "100",
+  "rtt": "25",
+  "buf_bdp": "1",
+  "buf_pkts": "206",
+  "loss": "2",
+  "interval": "0",
+  "dur": "2"
+ },
+ "flows": {
+  "0": {
+   "cc": "bbr",
+   "start_s": 0.025,
+   "end_s": 2.192,
+   "acked_bytes": 18936944,
+   "data_bytes": 19705832,
+   "retx_bytes": 417024,
+   "retx_pct": 2.116,
+   "goodput_mbps": 69.911
+  }
+ },
+ "bottleneck": {
+  "sent_bytes": 17361376,
+  "sent_pkts": 11480,
+  "dropped_pkts": 244
+ },
+ "sender_nstat": {
+  "TcpOutSegs": 13498,
+  "TcpRetransSegs": 293,
+  "TcpExtTCPLostRetransmit": 8
+ }
+}

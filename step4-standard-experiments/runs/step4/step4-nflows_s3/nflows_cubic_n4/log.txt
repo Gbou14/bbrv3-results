@@ -1,0 +1,18 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=136098 rxPackets=136049 lostPackets=49 txBytes=204058984 rxBytes=203985484 forwardedPkts=272098
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=70318 rxPackets=70318 lostPackets=0 txBytes=3719468 rxBytes=3719468 forwardedPkts=140636
+flow 3 10.11.1.1:49153 -> 10.61.1.2:9001 txPackets=88062 rxPackets=87982 lostPackets=80 txBytes=131939156 rxBytes=131819156 forwardedPkts=175964
+flow 4 10.61.1.2:9001 -> 10.11.1.1:49153 txPackets=44457 rxPackets=44457 lostPackets=0 txBytes=2322248 rxBytes=2322248 forwardedPkts=88914
+flow 5 10.12.1.1:49153 -> 10.62.1.2:9002 txPackets=84106 rxPackets=84049 lostPackets=57 txBytes=125978836 rxBytes=125893336 forwardedPkts=168098
+flow 6 10.62.1.2:9002 -> 10.12.1.1:49153 txPackets=42385 rxPackets=42385 lostPackets=0 txBytes=2214232 rxBytes=2214232 forwardedPkts=84770
+flow 7 10.13.1.1:49153 -> 10.63.1.2:9003 txPackets=72895 rxPackets=72820 lostPackets=75 txBytes=109200544 rxBytes=109088044 forwardedPkts=145640
+flow 8 10.63.1.2:9003 -> 10.13.1.1:49153 txPackets=36968 rxPackets=36968 lostPackets=0 txBytes=1935788 rxBytes=1935788 forwardedPkts=73936
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=49 retx_drops=0 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=1553,7,30318,0,0,0,1,8
+flow index 1 loss bytes reported to CongControl=0
+flow index 1 bottleneck_drops=80 retx_drops=0 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=519,3,32491,0,0,0,0,3
+flow index 2 loss bytes reported to CongControl=0
+flow index 2 bottleneck_drops=57 retx_drops=0 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=602,3,34230,0,0,0,0,6
+flow index 3 loss bytes reported to CongControl=0
+flow index 3 bottleneck_drops=75 retx_drops=0 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=724,5,25091,1,0,0,0,7
+Wrote /root/lab/step4/step4-nflows_s3/nflows_cubic_n4/run.csv
+wall_s=14

@@ -1,0 +1,5 @@
+variant | mean bad-bin % at 5/25/100 ms | mean |distance| pp at 5/25/100 ms | configs >3 pp off at 5/25/100 ms
+kernel      |   1.9   1.0   4.1
+clean_ietf  |   1.3   1.7  21.1 |  0.80  0.90 16.97 | 0 0 12
+aruuni      |   3.3   1.8   9.7 |  1.77  0.89  5.70 | 3 0 6
+piot        |   9.1  12.2  17.5 |  7.19 11.18 13.35 | 8 7 7

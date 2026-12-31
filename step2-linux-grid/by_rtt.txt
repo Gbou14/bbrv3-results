@@ -1,0 +1,10 @@
+Mean bad-bin % by RTT (all bw, buffers, seeds)
+variant        5 ms  25 ms  100 ms    all
+kernel          2.0    1.1     4.1    2.4
+clean_ietf      1.3    1.6    21.1    8.2
+clean_lnx       1.7    1.6    21.3    8.4
+linux_port      2.1    1.7     5.2    3.0
+aug31           1.3    3.9     4.2    3.2
+clean_ietf   |distance| pp by RTT: 5 ms 0.85, 25 ms 0.78, 100 ms 16.97; >3 pp off: 5 ms 0, 25 ms 0, 100 ms 12
+clean_lnx    |distance| pp by RTT: 5 ms 1.46, 25 ms 0.78, 100 ms 17.13; >3 pp off: 5 ms 1, 25 ms 0, 100 ms 12
+linux_port   |distance| pp by RTT: 5 ms 0.39, 25 ms 0.67, 100 ms 1.15; >3 pp off: 5 ms 0, 25 ms 0, 100 ms 0

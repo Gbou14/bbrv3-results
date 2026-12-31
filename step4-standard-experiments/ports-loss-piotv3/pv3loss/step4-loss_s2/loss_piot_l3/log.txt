@@ -1,0 +1,6 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=231064 rxPackets=223943 lostPackets=4986 txBytes=346593108 rxBytes=335911608 forwardedPkts=447886
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=223557 rxPackets=223557 lostPackets=0 txBytes=16822248 rxBytes=16822248 forwardedPkts=447114
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=85 retx_drops=0 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=109447,79,264,89,88,275,510,1807
+Wrote /root/lab/pv3loss/step4-loss_s2/loss_piot_l3/run.csv
+wall_s=24

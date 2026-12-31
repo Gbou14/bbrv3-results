@@ -1,0 +1,6 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=9020 rxPackets=7617 lostPackets=1269 txBytes=13524988 rxBytes=11420824 forwardedPkts=15234
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=6822 rxPackets=6821 lostPackets=0 txBytes=471244 rxBytes=471184 forwardedPkts=13642
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=523 retx_drops=85 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=748,53,395,25,18,93,21,1
+Wrote /root/lab/px/step4-loss_s2/loss_aruuni_l10/run.csv
+wall_s=1

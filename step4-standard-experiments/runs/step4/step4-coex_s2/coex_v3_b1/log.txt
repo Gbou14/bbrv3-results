@@ -1,0 +1,10 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=185722 rxPackets=185428 lostPackets=294 txBytes=278418036 rxBytes=277977036 forwardedPkts=370856
+flow 2 10.11.1.1:49153 -> 10.61.1.2:9001 txPackets=149110 rxPackets=148740 lostPackets=370 txBytes=223587444 rxBytes=223032444 forwardedPkts=297480
+flow 3 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=96836 rxPackets=96836 lostPackets=0 txBytes=5204044 rxBytes=5204044 forwardedPkts=193672
+flow 4 10.61.1.2:9001 -> 10.11.1.1:49153 txPackets=76562 rxPackets=76562 lostPackets=0 txBytes=4057028 rxBytes=4057028 forwardedPkts=153124
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=294 retx_drops=4 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=6112,6,62240,1,9,23,44,49
+flow index 1 loss bytes reported to CongControl=0
+flow index 1 bottleneck_drops=370 retx_drops=26 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=2111,6,38492,0,1,7,13,27
+Wrote /root/lab/step4/step4-coex_s2/coex_v3_b1/run.csv
+wall_s=24

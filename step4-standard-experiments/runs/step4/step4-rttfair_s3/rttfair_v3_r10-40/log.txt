@@ -1,0 +1,10 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=157400 rxPackets=157116 lostPackets=284 txBytes=236064728 rxBytes=235638728 forwardedPkts=314232
+flow 2 10.11.1.1:49153 -> 10.61.1.2:9001 txPackets=173325 rxPackets=172643 lostPackets=682 txBytes=259804952 rxBytes=258781968 forwardedPkts=345286
+flow 3 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=81476 rxPackets=81476 lostPackets=0 txBytes=4354940 rxBytes=4354940 forwardedPkts=162952
+flow 4 10.61.1.2:9001 -> 10.11.1.1:49153 txPackets=92259 rxPackets=92259 lostPackets=0 txBytes=5047536 rxBytes=5047536 forwardedPkts=184518
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=284 retx_drops=5 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=1823,9,43688,1,9,17,8,20
+flow index 1 loss bytes reported to CongControl=0
+flow index 1 bottleneck_drops=682 retx_drops=19 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=7130,10,55147,39,53,75,32,43
+Wrote /root/lab/step4/step4-rttfair_s3/rttfair_v3_r10-40/run.csv
+wall_s=24

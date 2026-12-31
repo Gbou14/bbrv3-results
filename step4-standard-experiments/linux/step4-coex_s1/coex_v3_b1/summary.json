@@ -1,0 +1,45 @@
+{
+ "params": {
+  "name": "coex_v3_b1",
+  "cc": "bbr:1,cubic:1",
+  "bw": "100",
+  "rtt": "25",
+  "buf_bdp": "1",
+  "buf_pkts": "206",
+  "loss": "0",
+  "interval": "0",
+  "dur": "40"
+ },
+ "flows": {
+  "0": {
+   "cc": "bbr",
+   "start_s": 0.025,
+   "end_s": 40.302,
+   "acked_bytes": 285774384,
+   "data_bytes": 286428880,
+   "retx_bytes": 543000,
+   "retx_pct": 0.19,
+   "goodput_mbps": 56.762
+  },
+  "1": {
+   "cc": "cubic",
+   "start_s": 0.025,
+   "end_s": 40.178,
+   "acked_bytes": 192491329,
+   "data_bytes": 192763552,
+   "retx_bytes": 272224,
+   "retx_pct": 0.141,
+   "goodput_mbps": 38.352
+  }
+ },
+ "bottleneck": {
+  "sent_bytes": 500185118,
+  "sent_pkts": 330399,
+  "dropped_pkts": 563
+ },
+ "sender_nstat": {
+  "TcpOutSegs": 330391,
+  "TcpRetransSegs": 563,
+  "TcpExtTCPLostRetransmit": 21
+ }
+}

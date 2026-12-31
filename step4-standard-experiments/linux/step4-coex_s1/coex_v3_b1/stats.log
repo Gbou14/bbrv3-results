@@ -1,0 +1,669 @@
+# 1798698007.379627827
+#kernel
+TcpOutSegs                      0                  0.0
+TcpRetransSegs                  0                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+# 1798698007.896443346
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+#kernel
+TcpOutSegs                      0                  0.0
+TcpRetransSegs                  0                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+# 1798698008.403999366
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 196 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+#kernel
+TcpOutSegs                      0                  0.0
+TcpRetransSegs                  0                  0.0
+TcpExtTCPLostRetransmit         0                  0.0
+# 1798698008.911745546
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 2994038 bytes 1991 pkt (dropped 187, overlimits 0 requeues 0) 
+ backlog 390612b 258p requeues 0
+#kernel
+TcpOutSegs                      2263               0.0
+TcpRetransSegs                  187                0.0
+TcpExtTCPLostRetransmit         20                 0.0
+# 1798698009.420395506
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 9348536 bytes 6190 pkt (dropped 187, overlimits 0 requeues 0) 
+ backlog 325510b 215p requeues 0
+#kernel
+TcpOutSegs                      6414               0.0
+TcpRetransSegs                  187                0.0
+TcpExtTCPLostRetransmit         20                 0.0
+# 1798698009.928263497
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 15701430 bytes 10387 pkt (dropped 187, overlimits 0 requeues 0) 
+ backlog 343678b 227p requeues 0
+#kernel
+TcpOutSegs                      10626              0.0
+TcpRetransSegs                  187                0.0
+TcpExtTCPLostRetransmit         20                 0.0
+# 1798698010.436913064
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 22061834 bytes 14589 pkt (dropped 187, overlimits 0 requeues 0) 
+ backlog 343678b 227p requeues 0
+#kernel
+TcpOutSegs                      14833              0.0
+TcpRetransSegs                  187                0.0
+TcpExtTCPLostRetransmit         20                 0.0
+# 1798698010.946010501
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 28425176 bytes 18792 pkt (dropped 187, overlimits 0 requeues 0) 
+ backlog 351248b 232p requeues 0
+#kernel
+TcpOutSegs                      19037              0.0
+TcpRetransSegs                  187                0.0
+TcpExtTCPLostRetransmit         20                 0.0
+# 1798698011.455090421
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 34783976 bytes 22992 pkt (dropped 223, overlimits 0 requeues 0) 
+ backlog 469340b 310p requeues 0
+#kernel
+TcpOutSegs                      23349              0.0
+TcpRetransSegs                  190                0.0
+TcpExtTCPLostRetransmit         20                 0.0
+# 1798698011.963317678
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 41138234 bytes 27189 pkt (dropped 224, overlimits 0 requeues 0) 
+ backlog 278576b 184p requeues 0
+#kernel
+TcpOutSegs                      27390              0.0
+TcpRetransSegs                  224                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698012.471857108
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 47492492 bytes 31386 pkt (dropped 224, overlimits 0 requeues 0) 
+ backlog 298258b 197p requeues 0
+#kernel
+TcpOutSegs                      31604              0.0
+TcpRetransSegs                  224                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698012.980452120
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 53854320 bytes 35588 pkt (dropped 224, overlimits 0 requeues 0) 
+ backlog 311884b 206p requeues 0
+#kernel
+TcpOutSegs                      35815              0.0
+TcpRetransSegs                  224                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698013.489038761
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 60213120 bytes 39788 pkt (dropped 224, overlimits 0 requeues 0) 
+ backlog 333080b 220p requeues 0
+#kernel
+TcpOutSegs                      40033              0.0
+TcpRetransSegs                  224                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698013.998009126
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 66524986 bytes 43957 pkt (dropped 224, overlimits 0 requeues 0) 
+ backlog 443602b 293p requeues 0
+#kernel
+TcpOutSegs                      44261              0.0
+TcpRetransSegs                  224                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698014.506524796
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 72883786 bytes 48157 pkt (dropped 246, overlimits 0 requeues 0) 
+ backlog 271006b 179p requeues 0
+#kernel
+TcpOutSegs                      48357              0.0
+TcpRetransSegs                  246                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698015.014881308
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 79236530 bytes 52353 pkt (dropped 246, overlimits 0 requeues 0) 
+ backlog 322482b 213p requeues 0
+#kernel
+TcpOutSegs                      52587              0.0
+TcpRetransSegs                  246                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698015.523390457
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 85592302 bytes 56551 pkt (dropped 246, overlimits 0 requeues 0) 
+ backlog 358818b 237p requeues 0
+#kernel
+TcpOutSegs                      56809              0.0
+TcpRetransSegs                  246                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698016.032070428
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 91951102 bytes 60751 pkt (dropped 246, overlimits 0 requeues 0) 
+ backlog 386070b 255p requeues 0
+#kernel
+TcpOutSegs                      61023              0.0
+TcpRetransSegs                  246                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698016.541187561
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 98312930 bytes 64953 pkt (dropped 246, overlimits 0 requeues 0) 
+ backlog 402724b 266p requeues 0
+#kernel
+TcpOutSegs                      65240              0.0
+TcpRetransSegs                  246                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698017.049795423
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 104668702 bytes 69151 pkt (dropped 248, overlimits 0 requeues 0) 
+ backlog 460256b 304p requeues 0
+#kernel
+TcpOutSegs                      69471              0.0
+TcpRetransSegs                  246                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698017.557892571
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 111022960 bytes 73348 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 213474b 141p requeues 0
+#kernel
+TcpOutSegs                      73508              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698018.066520423
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 117377218 bytes 77545 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 237698b 157p requeues 0
+#kernel
+TcpOutSegs                      77721              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698018.574414505
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 123726934 bytes 81739 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 271006b 179p requeues 0
+#kernel
+TcpOutSegs                      81937              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698019.082337318
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 129660300 bytes 85658 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 241Kb 163p requeues 0
+#kernel
+TcpOutSegs                      85839              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698019.590499679
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 136016072 bytes 89856 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 402724b 266p requeues 0
+#kernel
+TcpOutSegs                      90136              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698020.099250893
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 142370330 bytes 94053 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 410294b 271p requeues 0
+#kernel
+TcpOutSegs                      94333              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698020.606900157
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 148717018 bytes 98245 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 425434b 281p requeues 0
+#kernel
+TcpOutSegs                      98538              0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698021.115144591
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 155071276 bytes 102442 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 429976b 284p requeues 0
+#kernel
+TcpOutSegs                      102740             0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698021.623798496
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 161428562 bytes 106641 pkt (dropped 319, overlimits 0 requeues 0) 
+ backlog 442088b 292p requeues 0
+#kernel
+TcpOutSegs                      106944             0.0
+TcpRetransSegs                  319                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698022.132163072
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 167781306 bytes 110837 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 251324b 166p requeues 0
+#kernel
+TcpOutSegs                      111016             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698022.640196057
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 174138592 bytes 115036 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 284632b 188p requeues 0
+#kernel
+TcpOutSegs                      115243             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698023.149149922
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 180498906 bytes 119237 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 314912b 208p requeues 0
+#kernel
+TcpOutSegs                      119464             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698023.658125326
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 186863762 bytes 123441 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 340650b 225p requeues 0
+#kernel
+TcpOutSegs                      123685             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698024.167424427
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 193143834 bytes 127589 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 145344b 96p requeues 0
+#kernel
+TcpOutSegs                      127700             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698024.676405637
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 199431476 bytes 131742 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 422406b 279p requeues 0
+#kernel
+TcpOutSegs                      132035             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698025.185712794
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 205791790 bytes 135943 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 436032b 288p requeues 0
+#kernel
+TcpOutSegs                      136245             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698025.694866775
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 212159674 bytes 140149 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 439060b 290p requeues 0
+#kernel
+TcpOutSegs                      140451             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698026.203575693
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 218519988 bytes 144350 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 452686b 299p requeues 0
+#kernel
+TcpOutSegs                      144661             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698026.712377801
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 224875760 bytes 148548 pkt (dropped 348, overlimits 0 requeues 0) 
+ backlog 460256b 304p requeues 0
+#kernel
+TcpOutSegs                      148873             0.0
+TcpRetransSegs                  348                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698027.220580873
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 231230018 bytes 152745 pkt (dropped 386, overlimits 0 requeues 0) 
+ backlog 277062b 183p requeues 0
+#kernel
+TcpOutSegs                      152945             0.0
+TcpRetransSegs                  386                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698027.729191937
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 237588818 bytes 156945 pkt (dropped 386, overlimits 0 requeues 0) 
+ backlog 309Kb 209p requeues 0
+#kernel
+TcpOutSegs                      157175             0.0
+TcpRetransSegs                  386                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698028.237396016
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 243935506 bytes 161137 pkt (dropped 386, overlimits 0 requeues 0) 
+ backlog 351248b 232p requeues 0
+#kernel
+TcpOutSegs                      161386             0.0
+TcpRetransSegs                  386                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698028.745235104
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 250286736 bytes 165332 pkt (dropped 386, overlimits 0 requeues 0) 
+ backlog 376986b 249p requeues 0
+#kernel
+TcpOutSegs                      165598             0.0
+TcpRetransSegs                  386                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698029.253154218
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 256633424 bytes 169524 pkt (dropped 398, overlimits 0 requeues 0) 
+ backlog 405752b 268p requeues 0
+#kernel
+TcpOutSegs                      169809             0.0
+TcpRetransSegs                  398                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698029.761506967
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 262498660 bytes 173398 pkt (dropped 398, overlimits 0 requeues 0) 
+ backlog 311884b 206p requeues 0
+#kernel
+TcpOutSegs                      173628             0.0
+TcpRetransSegs                  398                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698030.270156320
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 268851446 bytes 177595 pkt (dropped 398, overlimits 0 requeues 0) 
+ backlog 351248b 232p requeues 0
+#kernel
+TcpOutSegs                      177845             0.0
+TcpRetransSegs                  398                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698030.778631427
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 275207218 bytes 181793 pkt (dropped 398, overlimits 0 requeues 0) 
+ backlog 380014b 251p requeues 0
+#kernel
+TcpOutSegs                      182052             0.0
+TcpRetransSegs                  398                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698031.286784961
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 281561476 bytes 185990 pkt (dropped 398, overlimits 0 requeues 0) 
+ backlog 383042b 253p requeues 0
+#kernel
+TcpOutSegs                      186259             0.0
+TcpRetransSegs                  398                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698031.796086359
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 287926332 bytes 190194 pkt (dropped 398, overlimits 0 requeues 0) 
+ backlog 392126b 259p requeues 0
+#kernel
+TcpOutSegs                      190466             0.0
+TcpRetransSegs                  398                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698032.304014154
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 294273020 bytes 194386 pkt (dropped 404, overlimits 0 requeues 0) 
+ backlog 454200b 300p requeues 0
+#kernel
+TcpOutSegs                      194700             0.0
+TcpRetransSegs                  400                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698032.811630788
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 300622736 bytes 198580 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 201362b 133p requeues 0
+#kernel
+TcpOutSegs                      198733             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698033.319930779
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 306976994 bytes 202777 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 325510b 215p requeues 0
+#kernel
+TcpOutSegs                      203015             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698033.828730179
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 313332766 bytes 206975 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 364874b 241p requeues 0
+#kernel
+TcpOutSegs                      207244             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698034.337774156
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 319702164 bytes 211182 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 396668b 262p requeues 0
+#kernel
+TcpOutSegs                      211455             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698034.846779485
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 325585568 bytes 215068 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 328538b 217p requeues 0
+#kernel
+TcpOutSegs                      215311             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698035.355453371
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 331942854 bytes 219267 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 413322b 273p requeues 0
+#kernel
+TcpOutSegs                      219553             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698035.863881272
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 338300140 bytes 223466 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 426948b 282p requeues 0
+#kernel
+TcpOutSegs                      223761             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698036.372755093
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 344663482 bytes 227669 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 428462b 283p requeues 0
+#kernel
+TcpOutSegs                      227965             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698036.881949615
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 351026824 bytes 231872 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 437546b 289p requeues 0
+#kernel
+TcpOutSegs                      232172             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698037.390943077
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 357385624 bytes 236072 pkt (dropped 460, overlimits 0 requeues 0) 
+ backlog 455714b 301p requeues 0
+#kernel
+TcpOutSegs                      236381             0.0
+TcpRetransSegs                  460                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698037.899504839
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 363741396 bytes 240270 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 299772b 198p requeues 0
+#kernel
+TcpOutSegs                      240486             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698038.407436097
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 370092626 bytes 244465 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 363360b 240p requeues 0
+#kernel
+TcpOutSegs                      244723             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698038.915909823
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 376446884 bytes 248662 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 390612b 258p requeues 0
+#kernel
+TcpOutSegs                      248930             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698039.423816473
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 382799628 bytes 252858 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 401210b 265p requeues 0
+#kernel
+TcpOutSegs                      253136             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698039.932353340
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 388978262 bytes 256939 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 160484b 106p requeues 0
+#kernel
+TcpOutSegs                      257058             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698040.440597253
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 395268932 bytes 261094 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 417864b 276p requeues 0
+#kernel
+TcpOutSegs                      261375             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698040.948568073
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 401620162 bytes 265289 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 416350b 275p requeues 0
+#kernel
+TcpOutSegs                      265577             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698041.456840487
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 407971392 bytes 269484 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 433004b 286p requeues 0
+#kernel
+TcpOutSegs                      269783             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698041.965617618
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 414331706 bytes 273685 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 434518b 287p requeues 0
+#kernel
+TcpOutSegs                      273985             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698042.474455281
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 420692020 bytes 277886 pkt (dropped 496, overlimits 0 requeues 0) 
+ backlog 445116b 294p requeues 0
+#kernel
+TcpOutSegs                      278192             0.0
+TcpRetransSegs                  496                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698042.982531682
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 427043250 bytes 282081 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 286146b 189p requeues 0
+#kernel
+TcpOutSegs                      282281             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698043.490824550
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 433405078 bytes 286283 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 284632b 188p requeues 0
+#kernel
+TcpOutSegs                      286493             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698043.999851274
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 439759336 bytes 290480 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 309Kb 209p requeues 0
+#kernel
+TcpOutSegs                      290709             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698044.507512519
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 446104510 bytes 294671 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 346706b 229p requeues 0
+#kernel
+TcpOutSegs                      294916             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698045.015311359
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 452454226 bytes 298865 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 242240b 160p requeues 0
+#kernel
+TcpOutSegs                      299025             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698045.523275136
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 458735812 bytes 303014 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 420892b 278p requeues 0
+#kernel
+TcpOutSegs                      303303             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698046.032064327
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 465094612 bytes 307214 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 428462b 283p requeues 0
+#kernel
+TcpOutSegs                      307505             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698046.540460995
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 471451898 bytes 311413 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 431490b 285p requeues 0
+#kernel
+TcpOutSegs                      311709             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698047.049005302
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 477806156 bytes 315610 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 437546b 289p requeues 0
+#kernel
+TcpOutSegs                      315908             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698047.557690953
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 484166470 bytes 319811 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 440574b 291p requeues 0
+#kernel
+TcpOutSegs                      320117             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698048.066133984
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 490525270 bytes 324011 pkt (dropped 530, overlimits 0 requeues 0) 
+ backlog 445116b 294p requeues 0
+#kernel
+TcpOutSegs                      324322             0.0
+TcpRetransSegs                  530                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698048.575344888
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 496884070 bytes 328211 pkt (dropped 563, overlimits 0 requeues 0) 
+ backlog 278576b 184p requeues 0
+#kernel
+TcpOutSegs                      328411             0.0
+TcpRetransSegs                  563                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698049.083572950
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 500185118 bytes 330399 pkt (dropped 563, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+#kernel
+TcpOutSegs                      330391             0.0
+TcpRetransSegs                  563                0.0
+TcpExtTCPLostRetransmit         21                 0.0
+# 1798698049.591727700
+qdisc netem 8140: root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 500185118 bytes 330399 pkt (dropped 563, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+#kernel
+TcpOutSegs                      330391             0.0
+TcpRetransSegs                  563                0.0
+TcpExtTCPLostRetransmit         21                 0.0

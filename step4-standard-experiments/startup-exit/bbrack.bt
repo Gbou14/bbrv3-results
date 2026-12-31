@@ -1,0 +1,48 @@
+// Per-ACK trace of Linux BBRv3 Startup (first 600 ms of each sender flow).
+// kprobe bbr_main(sk, ack, flag, rs): state left by the previous ACK plus
+// this ACK's rate sample, on every ACK (no rate limit). Also logs each RACK
+// reordering-timer expiry (losses marked there are not seen by bbr_main as
+// rs->losses) and each skb marked lost. Struct bbr offsets as bbrtrace.bt.
+#include <net/tcp.h>
+
+BEGIN
+{
+  printf("t_ns,ev,flow,ca_state,packets_out,mode,full_bw_reached,loss_events_in_round,loss_round_start,rs_losses,rs_lost,rs_tx_in_flight,rs_prior_delivered,tp_lost,tp_delivered,loss_round_delivered\n");
+}
+
+kprobe:bbr_main
+{
+  $sk = (struct sock *)arg0;
+  $port = $sk->__sk_common.skc_num;
+  if ($port >= 10000 && $port <= 10003) {
+    if (@start[$port] == 0) { @start[$port] = nsecs; }
+    if (nsecs - @start[$port] < 600000000) {
+      $b = (uint64)arg0 + offsetof(struct inet_connection_sock, icsk_ca_priv);
+      $w1 = *(uint32 *)($b + 32);
+      $w2 = *(uint32 *)($b + 36);
+      $f = *(uint32 *)($b + 124);
+      $tp = (struct tcp_sock *)arg0;
+      $icsk = (struct inet_connection_sock *)arg0;
+      $rs = (struct rate_sample *)arg3;
+      printf("%lu,ACK,%d,%d,%u,%u,%u,%u,%u,%d,%d,%u,%u,%u,%u,%u\n",
+        nsecs, $port - 10000, $icsk->icsk_ca_state, $tp->packets_out,
+        $w1 & 3, ($w2 >> 20) & 1, ($f >> 27) & 15, ($f >> 21) & 1,
+        $rs->losses, $rs->lost, $rs->tx_in_flight, $rs->prior_delivered,
+        $tp->lost, $tp->delivered, *(uint32 *)($b + 64));
+    }
+  }
+}
+
+kprobe:tcp_rack_reo_timeout
+{
+  $sk = (struct sock *)arg0;
+  $port = $sk->__sk_common.skc_num;
+  if ($port >= 10000 && $port <= 10003 && nsecs - @start[$port] < 600000000) {
+    printf("%lu,RACKTO,%d,,,,,,,,,,,%u,,\n", nsecs, $port - 10000, ((struct tcp_sock *)arg0)->lost);
+  }
+}
+
+END
+{
+  clear(@start);
+}

@@ -1,0 +1,6 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=253380 rxPackets=240559 lostPackets=12088 txBytes=380044668 rxBytes=360816480 forwardedPkts=481118
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=236380 rxPackets=236380 lostPackets=0 txBytes=17190864 rxBytes=17190864 forwardedPkts=472760
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=10481 retx_drops=657 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=117055,52,1169,134,408,405,247,937
+Wrote /root/lab/fx/step4-loss_s1/loss_piot_l1/run.csv
+wall_s=31

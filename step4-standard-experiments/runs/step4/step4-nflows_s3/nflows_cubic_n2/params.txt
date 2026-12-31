@@ -1,0 +1,1 @@
+name=nflows_cubic_n2 cc=cubic:2 bw=100 rtt=25 buf_bdp=2 buf_pkts=412 loss=0 interval=2 dur=40 gains=ietf build=optimized netem=0 run=3 linuxrto=0 extra=

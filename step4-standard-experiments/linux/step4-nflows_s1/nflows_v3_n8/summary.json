@@ -1,0 +1,105 @@
+{
+ "params": {
+  "name": "nflows_v3_n8",
+  "cc": "bbr:8",
+  "bw": "100",
+  "rtt": "25",
+  "buf_bdp": "2",
+  "buf_pkts": "412",
+  "loss": "0",
+  "interval": "2",
+  "dur": "40"
+ },
+ "flows": {
+  "0": {
+   "cc": "bbr",
+   "start_s": 0.025,
+   "end_s": 41.806,
+   "acked_bytes": 118591201,
+   "data_bytes": 119813312,
+   "retx_bytes": 1222112,
+   "retx_pct": 1.02,
+   "goodput_mbps": 22.707
+  },
+  "1": {
+   "cc": "bbr",
+   "start_s": 2.002,
+   "end_s": 42.294,
+   "acked_bytes": 56170817,
+   "data_bytes": 56377880,
+   "retx_bytes": 207064,
+   "retx_pct": 0.367,
+   "goodput_mbps": 11.153
+  },
+  "2": {
+   "cc": "bbr",
+   "start_s": 4.11,
+   "end_s": 44.984,
+   "acked_bytes": 66531257,
+   "data_bytes": 67003304,
+   "retx_bytes": 472048,
+   "retx_pct": 0.705,
+   "goodput_mbps": 13.022
+  },
+  "3": {
+   "cc": "bbr",
+   "start_s": 6.079,
+   "end_s": 46.503,
+   "acked_bytes": 65423537,
+   "data_bytes": 65869520,
+   "retx_bytes": 445984,
+   "retx_pct": 0.677,
+   "goodput_mbps": 12.948
+  },
+  "4": {
+   "cc": "bbr",
+   "start_s": 8.123,
+   "end_s": 48.482,
+   "acked_bytes": 76331321,
+   "data_bytes": 76609336,
+   "retx_bytes": 278016,
+   "retx_pct": 0.363,
+   "goodput_mbps": 15.13
+  },
+  "5": {
+   "cc": "bbr",
+   "start_s": 10.132,
+   "end_s": 50.37,
+   "acked_bytes": 64234729,
+   "data_bytes": 64527224,
+   "retx_bytes": 292496,
+   "retx_pct": 0.453,
+   "goodput_mbps": 12.771
+  },
+  "6": {
+   "cc": "bbr",
+   "start_s": 12.133,
+   "end_s": 52.428,
+   "acked_bytes": 94810697,
+   "data_bytes": 95140168,
+   "retx_bytes": 329472,
+   "retx_pct": 0.346,
+   "goodput_mbps": 18.823
+  },
+  "7": {
+   "cc": "bbr",
+   "start_s": 14.134,
+   "end_s": 54.181,
+   "acked_bytes": 85925768,
+   "data_bytes": 85980792,
+   "retx_bytes": 31856,
+   "retx_pct": 0.037,
+   "goodput_mbps": 17.165
+  }
+ },
+ "bottleneck": {
+  "sent_bytes": 656680196,
+  "sent_pkts": 433820,
+  "dropped_pkts": 2265
+ },
+ "sender_nstat": {
+  "TcpOutSegs": 433813,
+  "TcpRetransSegs": 2265,
+  "TcpExtTCPLostRetransmit": 106
+ }
+}

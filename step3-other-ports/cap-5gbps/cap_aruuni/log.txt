@@ -1,0 +1,6 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=1470494 rxPackets=1470494 lostPackets=0 txBytes=2204395796 rxBytes=2204395796 forwardedPkts=2940988
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=734789 rxPackets=734789 lostPackets=0 txBytes=38209032 rxBytes=38209032 forwardedPkts=1469578
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=0 retx_drops=0 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=0,0,0,0,0,0,0,0
+Wrote /root/lab/ns3out_step3cap/cap_aruuni/run.csv
+wall_s=302

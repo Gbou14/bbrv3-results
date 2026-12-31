@@ -1,0 +1,4 @@
+variant | mean bad-bin % at 5/25/100 ms | mean |distance| pp at 5/25/100 ms | configs >3 pp off at 5/25/100 ms
+kernel      |   1.9   1.1   4.1
+clean_ietf  |   1.4   1.6  21.1 |  0.87  0.78 16.97 | 0 0 12
+cleancore   |   1.2   1.4  13.5 |  0.92  0.65  9.37 | 0 0 11

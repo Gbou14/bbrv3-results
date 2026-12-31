@@ -1,0 +1,4 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.4,18.7,0.7,0.67,0.73,1,,35
+clean_ietf,"This work (TcpBbrV3, draft-07)",3,8.19,103.3,6.43,5.39,7.74,12.3,2.99,35
+piot,"Piotrowska (TcpBbrPiot, BBR_V3)",3,12.87,220,10.52,10.01,10.93,24,3.84,35

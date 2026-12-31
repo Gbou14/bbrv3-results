@@ -1,0 +1,95 @@
+RXDROP 0.0383561 1502
++0.051221689s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 0
+RXDROP 0.0753975 1502
++0.076348659s LOSTREP 1448 state Startup inRecovery false lossRoundStart false events 1
++0.090610178s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 0
+RXDROP 0.0914999 1502
++0.106713184s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 1
++0.115737802s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 2
++0.115737802s SXLOG events 3 rsLost 2896 rsTxInFlight 44888 tooHigh true maxbw 8455425bps inflightLatest 27512
+RXDROP 0.121492 1502
++0.131998480s LOSTREP 1448 state Startup inRecovery false lossRoundStart false events 0
++0.135496222s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 1
+RXDROP 0.139088 1502
++0.152523163s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 2
++0.157309694s SXLOG events 3 rsLost 2896 rsTxInFlight 88328 tooHigh true maxbw 25629114bps inflightLatest 81088
+RXDROP 0.157611 1502
+RXDROP 0.158828 1502
++0.160742058s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 0
+RXDROP 0.165104 1502
+RXDROP 0.168425 1502
++0.170834578s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 1
+RXDROP 0.17126 1502
++0.172261403s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 2
++0.177801577s LOSTREP 1448 state Startup inRecovery false lossRoundStart false events 3
++0.178370547s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 4
++0.181450588s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 5
++0.184240001s LOSTREP 1448 state Startup inRecovery true lossRoundStart false events 6
++0.185900502s SXLOG events 7 rsLost 8688 rsTxInFlight 165072 tooHigh true maxbw 50037169bps inflightLatest 157832
++0.185900502s Startup -> Drain at round 6
+RXDROP 0.194429 1502
+RXDROP 0.19503 1502
++0.196361462s LOSTREP 1448 state Drain inRecovery true lossRoundStart false events 0
+RXDROP 0.197914 1502
++0.197923542s LOSTREP 1448 state Drain inRecovery true lossRoundStart false events 1
+RXDROP 0.198635 1502
++0.199725942s Drain -> ProbeBW_DOWN at round 7
+RXDROP 0.201158 1502
++0.204411530s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 0
++0.207296022s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 1
++0.207896822s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 2
++0.208377462s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 3
++0.210780662s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 4
++0.211501622s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 5
++0.211741942s LOSTREP 1448 state ProbeBW_DOWN inRecovery false lossRoundStart false events 6
++0.214024982s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 7
+RXDROP 0.222876 1502
+RXDROP 0.230474 1502
++0.232468332s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 0
++0.233058376s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 1
++0.235813167s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 2
++0.235956739s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 3
++0.236671810s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 4
++0.239217298s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 5
++0.243813565s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 6
+RXDROP 0.250939 1502
+RXDROP 0.252608 1502
+RXDROP 0.254416 1502
++0.260940791s LOSTREP 1448 state ProbeBW_DOWN inRecovery false lossRoundStart false events 0
++0.263861892s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 1
++0.265531372s LOSTREP 1448 state ProbeBW_DOWN inRecovery true lossRoundStart false events 2
++0.266087648s ProbeBW_DOWN -> ProbeBW_CRUISE at round 9
++0.267339269s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 3
++0.268942493s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 4
+RXDROP 0.269331 1502
+RXDROP 0.277371 1502
++0.282282050s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 0
+RXDROP 0.283764 1502
++0.289082976s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 1
++0.290473666s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 2
++0.290672336s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 3
++0.292606614s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 4
++0.297317907s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 5
+RXDROP 0.299393 1502
++0.307417847s LOSTREP 1448 state ProbeBW_CRUISE inRecovery false lossRoundStart false events 6
++0.312606693s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 0
++0.315671792s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 1
+RXDROP 0.321317 1502
++0.322510123s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 2
+RXDROP 0.327187 1502
+RXDROP 0.329739 1502
++0.334588527s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 3
+RXDROP 0.33612 1502
++0.337905722s LOSTREP 1448 state ProbeBW_CRUISE inRecovery false lossRoundStart false events 4
++0.340458564s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 0
++0.343011406s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 1
++0.349391881s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 2
++0.359717455s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 3
++0.365635126s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 4
++0.368148732s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 0
++0.374573404s LOSTREP 1448 state ProbeBW_CRUISE inRecovery false lossRoundStart false events 1
+RXDROP 0.381264 1502
+RXDROP 0.385807 1502
++0.394620958s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 0
++0.399164874s LOSTREP 1448 state ProbeBW_CRUISE inRecovery true lossRoundStart false events 1
+RXDROP 0.410026 1502

@@ -1,0 +1,10 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=238505 rxPackets=237697 lostPackets=808 txBytes=357575092 rxBytes=356363092 forwardedPkts=475394
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=128173 rxPackets=128173 lostPackets=0 txBytes=7064200 rxBytes=7064200 forwardedPkts=256346
+flow 3 10.11.1.1:49153 -> 10.61.1.2:9001 txPackets=132240 rxPackets=131451 lostPackets=789 txBytes=198203644 rxBytes=197020144 forwardedPkts=262902
+flow 4 10.61.1.2:9001 -> 10.11.1.1:49153 txPackets=70182 rxPackets=70182 lostPackets=0 txBytes=3843436 rxBytes=3843436 forwardedPkts=140364
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=808 retx_drops=23 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=10902,36,62456,26,50,60,54,77
+flow index 1 loss bytes reported to CongControl=0
+flow index 1 bottleneck_drops=789 retx_drops=45 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=6614,49,50992,35,22,82,57,63
+Wrote /root/lab/step4/step4-buffer_s3/buf_v3_b1/run.csv
+wall_s=17

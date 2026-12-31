@@ -1,0 +1,6 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.2,15.3,0.58,0.51,0.67,0,,34
+clean_ietf_s1,"Clean port, draft constants (seed 1)",1,8.91,89,7.34,7.24,7.45,12,,34
+clean_lnx_s1,"Clean port, Linux constants (seed 1)",1,7.78,94,6.2,6.09,6.28,13,,34
+linux_port_s1,Linux-shaped port (seed 1),1,2.63,28,0.75,0.7,0.85,0.3,,34
+aug31_s1,First port Aug 31 (seed 1),1,2.32,52,2.89,2.75,3.01,10.3,,34

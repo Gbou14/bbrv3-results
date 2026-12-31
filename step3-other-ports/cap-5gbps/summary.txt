@@ -1,0 +1,4 @@
+5 Gbps bottleneck, 10 ms RTT, 1 BDP buffer, one flow, 8 s; goodput (Gbps) per second from cumulative ACKs
+cap_bbr      4.28  4.78  4.78  4.78  4.78  4.78  4.78 -29.58 | 3-8 s mean -2.092 Gbps
+cap_aruuni   2.01  2.13  2.15  2.13  2.13  1.90  2.13  2.15 | 3-8 s mean 2.087 Gbps
+cap_piot     3.60  4.00  4.00  4.00  4.00  4.00  4.00  4.00 | 3-8 s mean 4.000 Gbps

@@ -1,0 +1,831 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/GB/ns3clean-full/cmake-cache -j 3
+Limiting to 4 worker processes
+[1/824] [32mPASS[0m: TestSuite circular-aperture-antenna-test
+[2/824] [32mPASS[0m: TestSuite degrees-radians
+[3/824] [32mPASS[0m: TestSuite angles
+[4/824] [32mPASS[0m: TestSuite cosine-antenna-model
+[5/824] [32mPASS[0m: TestSuite isotropic-antenna-model
+[6/824] [32mPASS[0m: TestSuite parabolic-antenna-model
+[7/824] [32mPASS[0m: TestSuite adjacency-matrix-test
+[8/824] [32mPASS[0m: TestSuite uniform-planar-array-test
+[9/824] [32mPASS[0m: TestSuite aodv-routing-id-cache
+[10/824] [32mPASS[0m: TestSuite routing-aodv
+[11/824] [32mPASS[0m: TestSuite routing-aodv-loopback
+[12/824] [32mPASS[0m: TestSuite applications-udp-client-server
+[13/824] [32mPASS[0m: TestSuite applications-bulk-send
+[14/824] [32mPASS[0m: TestSuite routing-aodv-regression
+[15/824] [32mPASS[0m: TestSuite applications-three-gpp-http-client-server
+[16/824] [32mPASS[0m: TestSuite applications-tgax-voip-traffic
+[17/824] [32mPASS[0m: TestSuite buildings-channel-condition-model
+[18/824] [32mPASS[0m: TestSuite buildings-helper
+[19/824] [32mPASS[0m: TestSuite applications-rta-tig-mobile-gaming
+[20/824] [32mPASS[0m: TestSuite buildings-pathloss-test
+[21/824] [32mPASS[0m: TestSuite building-position-allocator
+[22/824] [32mPASS[0m: TestSuite buildings-shadowing-test
+[23/824] [32mPASS[0m: TestSuite outdoor-random-walk-model
+[24/824] [32mPASS[0m: TestSuite buildings-penetration-losses
+[25/824] [32mPASS[0m: TestSuite examples-as-tests-test-suite
+[26/824] [32mPASS[0m: TestSuite core-example-simulator
+[27/824] [32mPASS[0m: TestSuite attribute-container-test-suite
+[28/824] [32mPASS[0m: TestSuite attributes
+[29/824] [32mPASS[0m: TestSuite build-profile
+[30/824] [32mPASS[0m: TestSuite callback
+[31/824] [32mPASS[0m: TestSuite command-line
+[32/824] [32mPASS[0m: TestSuite config
+[33/824] [32mPASS[0m: TestSuite environment-variables
+[34/824] [32mPASS[0m: TestSuite event-garbage-collector
+[35/824] [32mPASS[0m: TestSuite global-value
+[36/824] [32mPASS[0m: TestSuite hash
+[37/824] [32mPASS[0m: TestSuite int64x64
+[38/824] [32mPASS[0m: TestSuite length
+[39/824] [32mPASS[0m: TestSuite object-name-service
+[40/824] [32mPASS[0m: TestSuite object
+[41/824] [32mPASS[0m: TestSuite pair-value-test-suite
+[42/824] [32mPASS[0m: TestSuite ptr
+[43/824] [32mPASS[0m: TestSuite sample
+[44/824] [32mPASS[0m: TestSuite simulator
+[45/824] [32mPASS[0m: TestSuite applications-tgax-virtual-desktop
+[46/824] [32mPASS[0m: TestSuite split-string
+[47/824] [32mPASS[0m: TestSuite system-path
+[48/824] [32mPASS[0m: TestSuite time
+[49/824] [32mPASS[0m: TestSuite timer
+[50/824] [32mPASS[0m: TestSuite traced-callback
+[51/824] [32mPASS[0m: TestSuite trickle-timer
+[52/824] [32mPASS[0m: TestSuite tuple-value-test-suite
+[53/824] [32mPASS[0m: TestSuite type-id
+[54/824] [32mPASS[0m: TestSuite type-traits
+[55/824] [32mPASS[0m: TestSuite watchdog
+[56/824] [32mPASS[0m: TestSuite val-array-test
+[57/824] [32mPASS[0m: TestSuite matrix-array-test
+[58/824] [32mPASS[0m: TestSuite routing-dsdv
+[59/824] [32mPASS[0m: TestSuite routing-dsr
+[60/824] [32mPASS[0m: TestSuite basic-energy-harvester
+[61/824] [32mPASS[0m: TestSuite generic-battery-test
+[62/824] [32mPASS[0m: TestSuite global-route-manager-impl
+[63/824] [32mPASS[0m: TestSuite icmp-checksum
+[64/824] [32mPASS[0m: TestSuite icmp
+[65/824] [32mPASS[0m: TestSuite internet-stack-helper
+[66/824] [32mPASS[0m: TestSuite ipv4-address-generator
+[67/824] [32mPASS[0m: TestSuite ipv4-address-helper
+[68/824] [32mPASS[0m: TestSuite ipv4-deduplication
+[69/824] [32mPASS[0m: TestSuite ipv4-forwarding
+[70/824] [32mPASS[0m: TestSuite ipv4-fragmentation
+[71/824] [32mPASS[0m: TestSuite global-routing
+[72/824] [32mPASS[0m: TestSuite ipv4-header
+[73/824] [32mPASS[0m: TestSuite ipv4-icmp-no-route
+[74/824] [32mPASS[0m: TestSuite ipv4-list-routing
+[75/824] [32mPASS[0m: TestSuite ipv4-packet-info-tag
+[76/824] [32mPASS[0m: TestSuite ipv4-raw
+[77/824] [32mPASS[0m: TestSuite ipv4-rip
+[78/824] [32mPASS[0m: TestSuite ipv4-static-routing
+[79/824] [32mPASS[0m: TestSuite ipv4-protocol
+[80/824] [32mPASS[0m: TestSuite ipv6-duplicate-address-detection
+[81/824] [32mPASS[0m: TestSuite ipv6-address-generator
+[82/824] [32mPASS[0m: TestSuite ipv6-address-helper
+[83/824] [32mPASS[0m: TestSuite ipv6-dual-stack
+[84/824] [32mPASS[0m: TestSuite ipv6-extension-header
+[85/824] [32mPASS[0m: TestSuite ipv6-forwarding
+[86/824] [32mPASS[0m: TestSuite ipv6-fragmentation
+[87/824] [32mPASS[0m: TestSuite ipv6-list-routing
+[88/824] [32mPASS[0m: TestSuite ipv6-packet-info-tag
+[89/824] [32mPASS[0m: TestSuite ipv6-raw
+[90/824] [32mPASS[0m: TestSuite ipv6-ripng
+[91/824] [32mPASS[0m: TestSuite ipv6-protocol
+[92/824] [32mPASS[0m: TestSuite neighbor-cache
+[93/824] [32mPASS[0m: TestSuite rtt-estimator
+[94/824] [32mPASS[0m: TestSuite tcp-abe-test
+[95/824] [32mPASS[0m: TestSuite threaded-simulator
+[96/824] [32mPASS[0m: TestSuite tcp-bbr-test
+[97/824] [32mPASS[0m: TestSuite tcp-advertised-window-test
+[98/824] [32mPASS[0m: TestSuite tcp-bbr-v3-rules
+[99/824] [32mPASS[0m: TestSuite tcp-bbr-v3
+[100/824] [32mPASS[0m: TestSuite tcp-bic-test
+[101/824] [32mPASS[0m: TestSuite tcp-bytes-in-flight-test
+[102/824] [32mPASS[0m: TestSuite tcp-classic-recovery-test
+[103/824] [32mPASS[0m: TestSuite tcp-close
+[104/824] [32mPASS[0m: TestSuite tcp-cong-avoid-test
+[105/824] [32mPASS[0m: TestSuite tcp-datasentcb
+[106/824] [32mPASS[0m: TestSuite tcp-dctcp-loss
+[107/824] [32mPASS[0m: TestSuite tcp-dctcp-test
+[108/824] [32mPASS[0m: TestSuite tcp-ecn-test
+[109/824] [32mPASS[0m: TestSuite tcp-endpoint-bug2211-test
+[110/824] [32mPASS[0m: TestSuite tcp-fack-test
+[111/824] [32mPASS[0m: TestSuite tcp-fast-retr-test
+[112/824] [32mPASS[0m: TestSuite tcp-header
+[113/824] [32mPASS[0m: TestSuite tcp-htcp-test
+[114/824] [32mPASS[0m: TestSuite tcp-hybla-test
+[115/824] [32mPASS[0m: TestSuite tcp-illinois-test
+[116/824] [32mPASS[0m: TestSuite tcp-highspeed-test
+[117/824] [32mPASS[0m: TestSuite tcp-ledbat-test
+[118/824] [32mPASS[0m: TestSuite tcp-linux-reno-test
+[119/824] [32mPASS[0m: TestSuite tcp-loss-test
+[120/824] [32mPASS[0m: TestSuite tcp-lp-test
+[121/824] [32mPASS[0m: TestSuite tcp-option
+[122/824] [32mPASS[0m: TestSuite tcp-pacing-test
+[123/824] [32mPASS[0m: TestSuite tcp-pkts-acked-test
+[124/824] [32mPASS[0m: TestSuite tcp-prr-recovery-test
+[125/824] [32mPASS[0m: TestSuite tcp-rate-ops
+[126/824] [32mPASS[0m: TestSuite tcp-rto-test
+[127/824] [32mPASS[0m: TestSuite tcp-rx-buffer
+[128/824] [32mPASS[0m: TestSuite tcp-rtt-estimation-test
+[129/824] [32mPASS[0m: TestSuite tcp-sack-permitted
+[130/824] [32mPASS[0m: TestSuite tcp-scalable-test
+[131/824] [32mPASS[0m: TestSuite tcp-slow-start-test
+[132/824] [32mPASS[0m: TestSuite tcp-syn-connection-failed-test
+[133/824] [32mPASS[0m: TestSuite tcp-timestamp
+[134/824] [32mPASS[0m: TestSuite tcp
+[135/824] [32mPASS[0m: TestSuite tcp-tx-buffer
+[136/824] [32mPASS[0m: TestSuite tcp-vegas-test
+[137/824] [32mPASS[0m: TestSuite tcp-veno-test
+[138/824] [32mPASS[0m: TestSuite tcp-window-update
+[139/824] [32mPASS[0m: TestSuite tcp-yeah-test
+[140/824] [32mPASS[0m: TestSuite tcp-wscaling
+[141/824] [32mPASS[0m: TestSuite tcp-zero-window-test
+[142/824] [32mPASS[0m: TestSuite udp
+[143/824] [32mPASS[0m: TestSuite dhcp
+[144/824] [32mPASS[0m: TestSuite dhcp6
+[145/824] [32mPASS[0m: TestSuite radvd
+[146/824] [32mPASS[0m: TestSuite ping
+[147/824] [32mPASS[0m: TestSuite lr-wpan-ack
+[148/824] [32mPASS[0m: TestSuite lr-wpan-cca-test
+[149/824] [32mPASS[0m: TestSuite lr-wpan-collision
+[150/824] [32mPASS[0m: TestSuite lr-wpan-energy-detection
+[151/824] [32mPASS[0m: TestSuite lr-wpan-error-model
+[152/824] [32mPASS[0m: TestSuite lr-wpan-packet
+[153/824] [32mPASS[0m: TestSuite lr-wpan-phy-test
+[154/824] [32mPASS[0m: TestSuite lr-wpan-spectrum-value-helper
+[155/824] [32mPASS[0m: TestSuite lr-wpan-ifs-test
+[156/824] [32mPASS[0m: TestSuite three-gpp-v2v-channel-condition-model
+[157/824] [32mPASS[0m: TestSuite lr-wpan-slotted-csmaca
+[158/824] [32mPASS[0m: TestSuite lr-wpan-mac-test
+[159/824] [32mPASS[0m: TestSuite epc-gtpu
+[160/824] [32mPASS[0m: TestSuite epc-s1u-downlink
+[161/824] [32mPASS[0m: TestSuite epc-s1u-uplink
+[162/824] [32mPASS[0m: TestSuite lte-carrier-aggregation-configuration
+[163/824] [32mPASS[0m: TestSuite lte-aggregation-throughput-scale
+[164/824] [32mPASS[0m: TestSuite lte-cell-selection
+[165/824] [32mPASS[0m: TestSuite applications-tgax-video-traffic
+[166/824] [32mPASS[0m: TestSuite lte-carrier-aggregation
+[167/824] [32mPASS[0m: TestSuite lte-cqa-ff-mac-scheduler
+[168/824] [32mPASS[0m: TestSuite lte-downlink-power-control
+[169/824] [32mPASS[0m: TestSuite lte-downlink-sinr
+[170/824] [32mPASS[0m: TestSuite lte-earfcn
+[171/824] [32mPASS[0m: TestSuite lte-fdbet-ff-mac-scheduler
+[172/824] [32mPASS[0m: TestSuite lte-fdmt-ff-mac-scheduler
+[173/824] [32mPASS[0m: TestSuite lte-test-deactivate-bearer
+[174/824] [32mPASS[0m: TestSuite lte-fdtbfq-ff-mac-scheduler
+[175/824] [32mPASS[0m: TestSuite lte-cqi-generation
+[176/824] [32mPASS[0m: TestSuite lte-harq
+[177/824] [32mPASS[0m: TestSuite lte-interference
+[178/824] [32mPASS[0m: TestSuite lte-interference-fr
+[179/824] [32mPASS[0m: TestSuite lte-ipv6-routing-test
+[180/824] [32mPASS[0m: TestSuite lte-link-adaptation
+[181/824] [32mPASS[0m: TestSuite lte-pathloss-model
+[182/824] [32mPASS[0m: TestSuite lte-mimo
+[183/824] [32mPASS[0m: TestSuite lte-pf-ff-mac-scheduler
+[184/824] [32mPASS[0m: TestSuite lte-phy-error-model
+[185/824] [32mPASS[0m: TestSuite lte-pss-ff-mac-scheduler
+[186/824] [32mPASS[0m: TestSuite lte-radio-link-failure
+[187/824] [32mPASS[0m: TestSuite lte-rlc-am-e2e
+[188/824] [32mPASS[0m: TestSuite lte-rlc-am-transmitter
+[189/824] [32mPASS[0m: TestSuite lte-rlc-um-e2e
+[190/824] [32mPASS[0m: TestSuite lte-rlc-um-transmitter
+[191/824] [32mPASS[0m: TestSuite lte-rr-ff-mac-scheduler
+[192/824] [32mPASS[0m: TestSuite lte-primary-cell-change
+[193/824] [32mPASS[0m: TestSuite lte-secondary-cell-handover
+[194/824] [32mPASS[0m: TestSuite lte-spectrum-value-helper
+[195/824] [32mPASS[0m: TestSuite lte-tdbet-ff-mac-scheduler
+[196/824] [32mPASS[0m: TestSuite lte-tdmt-ff-mac-scheduler
+[197/824] [32mPASS[0m: TestSuite lte-tdtbfq-ff-mac-scheduler
+[198/824] [32mPASS[0m: TestSuite lte-tta-ff-mac-scheduler
+[199/824] [32mPASS[0m: TestSuite lte-ue-measurements
+[200/824] [32mPASS[0m: TestSuite lte-secondary-cell-selection
+[201/824] [32mPASS[0m: TestSuite lte-ue-measurements-piecewise-1
+[202/824] [32mPASS[0m: TestSuite lte-ue-measurements-piecewise-3
+[203/824] [32mPASS[0m: TestSuite lte-ue-measurements-piecewise-2
+[204/824] [32mPASS[0m: TestSuite lte-ue-measurements-handover
+[205/824] [32mPASS[0m: TestSuite lte-uplink-sinr
+[206/824] [32mPASS[0m: TestSuite test-asn1-encoding
+[207/824] [32mPASS[0m: TestSuite eps-tft-classifier
+[208/824] [32mPASS[0m: TestSuite lte-uplink-power-control
+[209/824] [32mPASS[0m: TestSuite lte-antenna
+[210/824] [32mPASS[0m: TestSuite lte-epc-e2e-data
+[211/824] [32mPASS[0m: TestSuite lte-handover-failure
+[212/824] [32mPASS[0m: TestSuite lte-handover-spectrum-model
+[213/824] [32mPASS[0m: TestSuite lte-handover-target
+[214/824] [32mPASS[0m: TestSuite lte-rlc-header
+[215/824] [32mPASS[0m: TestSuite lte-rrc
+[216/824] [32mPASS[0m: TestSuite lte-handover-delay
+[217/824] [32mPASS[0m: TestSuite lte-x2-handover
+[218/824] [32mPASS[0m: TestSuite devices-mesh-dot11s
+[219/824] [32mPASS[0m: TestSuite devices-mesh-dot11s-regression
+[220/824] [32mPASS[0m: TestSuite devices-mesh-flame
+[221/824] [32mPASS[0m: TestSuite devices-mesh-flame-regression
+[222/824] [32mPASS[0m: TestSuite devices-mesh
+[223/824] [32mPASS[0m: TestSuite leo-mobility
+[224/824] [32mPASS[0m: TestSuite box-line-intersection
+[225/824] [32mPASS[0m: TestSuite geo-to-cartesian
+[226/824] [32mPASS[0m: TestSuite geographic-topocentric-test
+[227/824] [32mPASS[0m: TestSuite geocentric-elevation-angle
+[228/824] [32mPASS[0m: TestSuite mobility
+[229/824] [32mPASS[0m: TestSuite mobility-trace
+[230/824] [32mPASS[0m: TestSuite mobility-ns2-trace-helper
+[231/824] [32mPASS[0m: TestSuite rand-cart-around-geo
+[232/824] [32mPASS[0m: TestSuite rectangle-closest-border
+[233/824] [32mPASS[0m: TestSuite steady-state-rwp-mobility-model
+[234/824] [32mPASS[0m: TestSuite waypoint-mobility-model
+[235/824] [32mPASS[0m: TestSuite animation-interface
+[236/824] [32mPASS[0m: TestSuite address
+[237/824] [32mPASS[0m: TestSuite bit-serializer
+[238/824] [32mPASS[0m: TestSuite buffer
+[239/824] [32mPASS[0m: TestSuite drop-tail-queue
+[240/824] [32mPASS[0m: TestSuite error-model
+[241/824] [32mPASS[0m: TestSuite ipv6-address
+[242/824] [32mPASS[0m: TestSuite lollipop-counter
+[243/824] [32mPASS[0m: TestSuite packet-metadata
+[244/824] [32mPASS[0m: TestSuite packet-socket-apps
+[245/824] [32mPASS[0m: TestSuite lte-x2-handover-measures
+[246/824] [32mPASS[0m: TestSuite packetbb-test-suite
+[247/824] [32mPASS[0m: TestSuite pcap-file
+[248/824] [32mPASS[0m: TestSuite sequence-number
+[249/824] [32mPASS[0m: TestSuite data-rate
+[250/824] [32mPASS[0m: TestSuite nix-vector-routing
+[251/824] [32mPASS[0m: TestSuite routing-olsr-regression
+[252/824] [32mPASS[0m: TestSuite routing-olsr-header
+[253/824] [32mPASS[0m: TestSuite routing-olsr
+[254/824] [32mPASS[0m: TestSuite devices-point-to-point
+[255/824] [32mPASS[0m: TestSuite lte-frequency-reuse
+[256/824] [32mPASS[0m: TestSuite itu-r-1411-los
+[257/824] [32mPASS[0m: TestSuite itu-r-1411-nlos-over-rooftop
+[258/824] [32mPASS[0m: TestSuite kun-2600-mhz
+[259/824] [32mPASS[0m: TestSuite okumura-hata
+[260/824] [32mPASS[0m: TestSuite packet
+[261/824] [32mPASS[0m: TestSuite propagation-loss-model
+[262/824] [32mPASS[0m: TestSuite tcp-bbr-v3-appendix-a
+[263/824] [32mPASS[0m: TestSuite three-gpp-ntn-propagation-loss-model
+[264/824] [32mPASS[0m: TestSuite sixlowpan-example-ping-lr-wpan
+[265/824] [32mPASS[0m: TestSuite sixlowpan-fragmentation
+[266/824] [32mPASS[0m: TestSuite sixlowpan-hc1
+[267/824] [32mPASS[0m: TestSuite sixlowpan-iphc-stateful
+[268/824] [32mPASS[0m: TestSuite sixlowpan-iphc
+[269/824] [32mPASS[0m: TestSuite sixlowpan-nd-packet-test
+[270/824] [32mPASS[0m: TestSuite sixlowpan-nd-reg-test
+[271/824] [32mPASS[0m: TestSuite sixlowpan-nd-binding-table-test
+[272/824] [32mPASS[0m: TestSuite three-gpp-propagation-loss-model
+[273/824] [32mPASS[0m: TestSuite sixlowpan-nd-rovr-test
+[274/824] [32mPASS[0m: TestSuite spectrum-interference
+[275/824] [32mPASS[0m: TestSuite spectrum-value
+[276/824] [32mPASS[0m: TestSuite spectrum-ideal-phy
+[277/824] [32mPASS[0m: TestSuite spectrum-converter
+[278/824] [32mPASS[0m: TestSuite waveform-generator
+[279/824] [32mPASS[0m: TestSuite tv-helper-distribution
+[280/824] [32mPASS[0m: TestSuite three-gpp-channel
+[281/824] [32mPASS[0m: TestSuite tv-spectrum-transmitter
+[282/824] [32mPASS[0m: TestSuite wraparound-model
+[283/824] [32mPASS[0m: TestSuite average
+[284/824] [32mPASS[0m: TestSuite basic-data-calculators
+[285/824] [32mPASS[0m: TestSuite double-probe
+[286/824] [32mPASS[0m: TestSuite histogram
+[287/824] [32mPASS[0m: TestSuite rocketfuel-topology-reader
+[288/824] [32mPASS[0m: TestSuite adaptive-red-queue-disc
+[289/824] [32mPASS[0m: TestSuite cobalt-queue-disc
+[290/824] [32mPASS[0m: TestSuite codel-queue-disc
+[291/824] [32mPASS[0m: TestSuite probabilistic-v2v-channel-condition-model
+[292/824] [32mPASS[0m: TestSuite fifo-queue-disc
+[293/824] [32mPASS[0m: TestSuite prio-queue-disc
+[294/824] [32mPASS[0m: TestSuite pie-queue-disc
+[295/824] [32mPASS[0m: TestSuite queue-disc-traces
+[296/824] [32mPASS[0m: TestSuite red-queue-disc
+[297/824] [32mPASS[0m: TestSuite tbf-queue-disc
+[298/824] [32mPASS[0m: TestSuite tc-flow-control
+[299/824] [32mPASS[0m: TestSuite uan-energy-model
+[300/824] [32mPASS[0m: TestSuite devices-uan
+[301/824] [32mPASS[0m: TestSuite wifi-devices-dcf
+[302/824] [32mPASS[0m: TestSuite wifi-block-ack
+[303/824] [32mPASS[0m: TestSuite wifi-devices-edca
+[304/824] [32mPASS[0m: TestSuite wifi-channel-access-manager
+[305/824] [32mPASS[0m: TestSuite wifi-power-rate-adaptation
+[306/824] [32mPASS[0m: TestSuite wifi-power-save
+[307/824] [32mPASS[0m: TestSuite wifi-inter-bss
+[308/824] [32mPASS[0m: TestSuite propagation-channel-condition-model
+[309/824] [32mPASS[0m: TestSuite wifi-devices-tx-duration
+[310/824] [32mPASS[0m: TestSuite wifi-spectrum-phy
+[311/824] [32mPASS[0m: TestSuite wifi-aggregation
+[312/824] [32mPASS[0m: TestSuite wifi-co-trace-helper
+[313/824] [32mPASS[0m: TestSuite wifi-eht-info-elems
+[314/824] [32mPASS[0m: TestSuite two-ray-splm-suite
+[315/824] [32mPASS[0m: TestSuite wifi-emlsr-enabling
+[316/824] [32mPASS[0m: TestSuite wifi-dynamic-bw-op
+[317/824] [32mPASS[0m: TestSuite wifi-error-rate-models
+[318/824] [32mPASS[0m: TestSuite wifi-fils-frame
+[319/824] [32mPASS[0m: TestSuite wifi-emlsr-basic-exchanges
+[320/824] [32mPASS[0m: TestSuite wifi-he-info-elems
+[321/824] [32mPASS[0m: TestSuite wifi-ie-fragment
+[322/824] [32mPASS[0m: TestSuite wifi-emlsr-link-switch
+[323/824] [32mPASS[0m: TestSuite wifi-mac-queue
+[324/824] [32mPASS[0m: TestSuite wifi-channel-settings
+[325/824] [32mPASS[0m: TestSuite wifi-mlo
+[326/824] [32mPASS[0m: TestSuite wifi-phy-reception
+[327/824] [32mPASS[0m: TestSuite wifi-phy-rx-trace-helper
+[328/824] [32mPASS[0m: TestSuite wifi-phy-thresholds
+[329/824] [32mPASS[0m: TestSuite wifi-phy-ofdma
+[330/824] [32mPASS[0m: TestSuite wifi-probe-exchange
+[331/824] [32mPASS[0m: TestSuite wifi-protection
+[332/824] [32mPASS[0m: TestSuite wifi-queue-scheduler
+[333/824] [32mPASS[0m: TestSuite wifi-retransmit
+[334/824] [32mPASS[0m: TestSuite wifi-ru-allocation
+[335/824] [32mPASS[0m: TestSuite wifi-channel-switching
+[336/824] [32mPASS[0m: TestSuite wifi-static-emlsr-test
+[337/824] [32mPASS[0m: TestSuite wifi-static-infra-bss-test
+[338/824] [32mPASS[0m: TestSuite wifi-devices
+[339/824] [32mPASS[0m: TestSuite wifi-transmit-mask
+[340/824] [32mPASS[0m: TestSuite wifi-txop
+[341/824] [32mPASS[0m: TestSuite wifi-phy-cca
+[342/824] [32mPASS[0m: TestSuite wifi-non-ht-dup
+[343/824] [32mPASS[0m: TestSuite wifi-phy-mu-mimo
+[344/824] [32mPASS[0m: TestSuite wifi-primary-channels
+[345/824] [32mPASS[0m: TestSuite wifi-operating-channel
+[346/824] [32mPASS[0m: TestSuite wifi-tx-stats-helper
+[347/824] [32mPASS[0m: TestSuite wifi-ac-mapping
+[348/824] [32mPASS[0m: TestSuite wifi-issue-211
+[349/824] [32mPASS[0m: TestSuite wifi-msdu-aggregator
+[350/824] [32mPASS[0m: TestSuite zigbee-rreq-test
+[351/824] [32mPASS[0m: TestSuite zigbee-aps-data-test
+[352/824] [32mPASS[0m: TestSuite wifi-gcr
+[353/824] [32mPASS[0m: TestSuite ns3-tcp-loss
+[354/824] [32mPASS[0m: TestSuite ns3-tcp-no-delay
+[355/824] [32mPASS[0m: TestSuite ns3-tcp-socket
+[356/824] [32mPASS[0m: TestSuite ns3-tcp-state
+[357/824] [32mPASS[0m: TestSuite csma-system
+[358/824] [32mPASS[0m: TestSuite traced-callback-typedef
+[359/824] [32mPASS[0m: TestSuite traced-value-callback
+[360/824] [32mPASS[0m: TestSuite fq-cobalt-queue-disc
+[361/824] [32mPASS[0m: TestSuite fq-codel-queue-disc
+[362/824] [32mPASS[0m: TestSuite fq-pie-queue-disc
+[363/824] [32mPASS[0m: TestSuite pfifo-fast-queue-disc
+[364/824] [32mPASS[0m: TestSuite wifi-mlo-udp
+[365/824] [32mPASS[0m: Example examples/wireless/mixed-wired-wireless
+[366/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::AarfcdWifiManager
+[367/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::AmrrWifiManager
+[368/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::CaraWifiManager
+[369/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::IdealWifiManager
+[370/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::MinstrelWifiManager
+[371/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::OnoeWifiManager
+[372/824] [32mPASS[0m: Example examples/wireless/wifi-multirate --totalTime=0.3s --rateManager=ns3::RraaWifiManager
+[373/824] [32mPASS[0m: Example examples/wireless/wifi-simple-adhoc
+[374/824] [32mPASS[0m: Example examples/wireless/wifi-simple-adhoc-grid
+[375/824] [32mPASS[0m: Example examples/wireless/wifi-simple-infra
+[376/824] [32mPASS[0m: Example examples/wireless/wifi-simple-interference
+[377/824] [32mPASS[0m: Example examples/wireless/wifi-ap --verbose=0
+[378/824] [32mPASS[0m: Example examples/wireless/wifi-wired-bridging
+[379/824] [32mPASS[0m: Example examples/wireless/wifi-blockack
+[380/824] [32mPASS[0m: Example examples/wireless/wifi-sleep
+[381/824] [32mPASS[0m: Example examples/wireless/wifi-timing-attributes --simulationTime=1s
+[382/824] [32mPASS[0m: Example examples/wireless/wifi-power-adaptation-distance --manager=ns3::AparfWifiManager --outputFileName=aparf --steps=5 --stepsSize=10
+[383/824] [32mPASS[0m: Example examples/wireless/wifi-power-adaptation-distance --manager=ns3::ParfWifiManager --outputFileName=parf --steps=5 --stepsSize=10
+[384/824] [32mPASS[0m: Example examples/wireless/wifi-rate-adaptation-distance --standard=802.11a --staManager=ns3::MinstrelWifiManager --apManager=ns3::MinstrelWifiManager --outputFileName=minstrel --stepsSize=50 --stepsTime=0.1
+[385/824] [32mPASS[0m: Example examples/wireless/wifi-rate-adaptation-distance --standard=802.11a --staManager=ns3::MinstrelWifiManager --apManager=ns3::MinstrelWifiManager --outputFileName=minstrel --stepsSize=50 --stepsTime=0.1 --STA1_x=-200
+[386/824] [32mPASS[0m: Example examples/wireless/wifi-rate-adaptation-distance --staManager=ns3::MinstrelHtWifiManager --apManager=ns3::MinstrelHtWifiManager --outputFileName=minstrelHt --shortGuardInterval=true --channelWidth=40 --stepsSize=50 --stepsTime=0.1
+[387/824] [32mPASS[0m: Example examples/wireless/wifi-power-adaptation-distance --manager=ns3::RrpaaWifiManager --outputFileName=rrpaa --steps=5 --stepsSize=10
+[388/824] [32mPASS[0m: Example examples/wireless/wifi-dsss-validation
+[389/824] [32mPASS[0m: Example examples/wireless/wifi-ofdm-validation
+[390/824] [32mPASS[0m: Example examples/wireless/wifi-ofdm-ht-validation
+[391/824] [32mPASS[0m: Example examples/wireless/wifi-ofdm-vht-validation
+[392/824] [32mPASS[0m: Example examples/wireless/wifi-ofdm-he-validation
+[393/824] [32mPASS[0m: Example examples/wireless/wifi-error-models-comparison
+[394/824] [32mPASS[0m: Example examples/wireless/wifi-power-adaptation-interference --simuTime=5
+[395/824] [32mPASS[0m: Example examples/wireless/wifi-ht-network --simulationTime=0.2s --frequency=5 --useRts=0 --minExpectedThroughput=5 --maxExpectedThroughput=135
+[396/824] [32mPASS[0m: Example examples/wireless/wifi-ht-network --simulationTime=0.2s --frequency=5 --useRts=1 --minExpectedThroughput=5 --maxExpectedThroughput=132
+[397/824] [32mPASS[0m: Example examples/wireless/wifi-80211n-mimo --simulationTime=0.1s --step=10
+[398/824] [32mPASS[0m: Example examples/wireless/wifi-ht-network --simulationTime=0.2s --frequency=2.4 --useRts=0 --minExpectedThroughput=5 --maxExpectedThroughput=132
+[399/824] [32mPASS[0m: Example examples/wireless/wifi-ht-network --simulationTime=0.2s --frequency=2.4 --useRts=1 --minExpectedThroughput=5 --maxExpectedThroughput=129
+[400/824] [32mPASS[0m: TestSuite wifi-mac-ofdma
+[401/824] [32mPASS[0m: Example examples/wireless/wifi-vht-network --simulationTime=0.2s --useRts=1 --minExpectedThroughput=5 --maxExpectedThroughput=565
+[402/824] [32mPASS[0m: Example examples/wireless/wifi-vht-network --simulationTime=0.2s --useRts=0 --minExpectedThroughput=5 --maxExpectedThroughput=630
+[403/824] [32mPASS[0m: Example examples/wireless/wifi-vht-network --simulationTime=0.2s --useRts=0 --use80Plus80=1 --minExpectedThroughput=5 --maxExpectedThroughput=630
+[404/824] [32mPASS[0m: TestSuite ns3-tcp-cubic
+[405/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.25s --frequency=5 --useRts=0 --minExpectedThroughput=6 --maxExpectedThroughput=844
+[406/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.25s --frequency=2.4 --useRts=0 --minExpectedThroughput=6 --maxExpectedThroughput=238
+[407/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --frequency=5 --useRts=0 --useExtendedBlockAck=1 --minExpectedThroughput=6 --maxExpectedThroughput=1033
+[408/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --frequency=5 --useRts=1 --minExpectedThroughput=6 --maxExpectedThroughput=745
+[409/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --frequency=2.4 --useRts=1 --minExpectedThroughput=6 --maxExpectedThroughput=223
+[410/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.25s --frequency=5 --useRts=0 --use80Plus80=1 --minExpectedThroughput=6 --maxExpectedThroughput=844
+[411/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --frequency=2.4 --udp=0 --downlink=1 --useRts=1 --nStations=5 --dlAckType=MU-BAR --enableUlOfdma=1 --enableBsrp=1 --mcs=5 --minExpectedThroughput=21 --maxExpectedThroughput=56
+[412/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --udp=0 --downlink=1 --useRts=0 --nStations=4 --dlAckType=ACK-SU-FORMAT --enableUlOfdma=1 --enableBsrp=0 --mcs=4 --minExpectedThroughput=20 --maxExpectedThroughput=212
+[413/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --udp=1 --downlink=0 --useRts=1 --nStations=5 --dlAckType=AGGR-MU-BAR --enableUlOfdma=1 --enableBsrp=1 --mcs=5 --muSchedAccessReqInterval=50ms --minExpectedThroughput=46 --maxExpectedThroughput=327
+[414/824] [32mPASS[0m: Example examples/wireless/wifi-he-network --simulationTime=0.3s --udp=0 --downlink=1 --useRts=0 --nStations=5 --dlAckType=AGGR-MU-BAR --enableUlOfdma=1 --enableBsrp=0 --mcs=6 --muSchedAccessReqInterval=50ms --minExpectedThroughput=31 --maxExpectedThroughput=290
+[415/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.1s --frequency=5 --useRts=0 --minExpectedThroughput=6 --maxExpectedThroughput=760
+[416/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.1s --frequency=5 --useRts=0 --use80Plus80=1 --minExpectedThroughput=6 --maxExpectedThroughput=760
+[417/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.1s --frequency=2.4 --useRts=0 --mpduBufferSize=512 --frequency2=5 --minExpectedThroughput=7 --maxExpectedThroughput=512
+[418/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.1s --frequency=2.4 --useRts=1 --minExpectedThroughput=5 --maxExpectedThroughput=240
+[419/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.25s --frequency=2.4 --udp=0 --downlink=1 --useRts=0 --nStations=5 --dlAckType=MU-BAR --enableUlOfdma=1 --enableBsrp=1 --mcs=5 --frequency2=5 --mpduBufferSize=1024 --minExpectedThroughput=50 --maxExpectedThroughput=120
+[420/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.3s --udp=0 --downlink=1 --useRts=1 --nStations=5 --dlAckType=AGGR-MU-BAR --enableUlOfdma=1 --enableBsrp=0 --mcs=6 --muSchedAccessReqInterval=50ms --frequency2=2.4 --minExpectedThroughput=50 --maxExpectedThroughput=140
+[421/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.23s --udp=0 --downlink=1 --useRts=0 --nStations=4 --dlAckType=ACK-SU-FORMAT --enableUlOfdma=1 --enableBsrp=0 --mcs=6 --frequency2=6 --minExpectedThroughput=35 --maxExpectedThroughput=404
+[422/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.1s --frequency=5 --useRts=0 --mpduBufferSize=1024 --frequency2=6 --minExpectedThroughput=7 --maxExpectedThroughput=1444
+[423/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.2s --frequency=2.4 --frequency2=5 --guardInterval=1600 --udp=0 --downlink=1 --useRts=0 --mpduBufferSize=512 --emlsrLinks=0,1 --emlsrPaddingDelay=32 --emlsrTransitionDelay=32 --channelSwitchDelay=32us --emlsrAuxSwitch=True --emlsrAuxTxCapable=True --minExpectedThroughput=5 --maxExpectedThroughput=200
+[424/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.1s --frequency=6 --useRts=1 --minExpectedThroughput=5 --maxExpectedThroughput=800
+[425/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.2s --frequency=2.4 --frequency2=5 --guardInterval=1600 --udp=0 --downlink=1 --useRts=1 --mpduBufferSize=512 --emlsrLinks=0,1 --emlsrPaddingDelay=64 --emlsrTransitionDelay=64 --channelSwitchDelay=64us --emlsrMgrTypeId=ns3::AdvancedEmlsrManager --emlsrAuxSwitch=False --emlsrAuxTxCapable=True --minExpectedThroughput=5 --maxExpectedThroughput=190
+[426/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.2s --frequency=2.4 --frequency2=5 --guardInterval=1600 --udp=0 --downlink=0 --useRts=0 --mpduBufferSize=512 --emlsrLinks=0,1 --emlsrPaddingDelay=0 --emlsrTransitionDelay=0 --channelSwitchDelay=1ns --emlsrMgrTypeId=ns3::AdvancedEmlsrManager --emlsrAuxSwitch=False --emlsrAuxTxCapable=False --minExpectedThroughput=5 --maxExpectedThroughput=40 --RngRun=9
+[427/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.25s --udp=0 --downlink=0 --useRts=0 --nStations=4 --dlAckType=AGGR-MU-BAR --enableUlOfdma=1 --enableBsrp=1 --mpduBufferSize=1024 --mcs=8 --muSchedAccessReqInterval=45ms --frequency2=6 --minExpectedThroughput=50 --maxExpectedThroughput=550 --RngRun=6
+[428/824] [32mPASS[0m: Example examples/wireless/wifi-simple-ht-hidden-stations --simulationTime=1s --enableRts=0 --nMpdus=32 --minExpectedThroughput=59 --maxExpectedThroughput=60
+[429/824] [32mPASS[0m: Example examples/wireless/wifi-simple-ht-hidden-stations --simulationTime=1s --enableRts=1 --nMpdus=32 --minExpectedThroughput=56 --maxExpectedThroughput=57
+[430/824] [32mPASS[0m: Example examples/wireless/wifi-mixed-network --simulationTime=1s
+[431/824] [32mPASS[0m: Example examples/wireless/wifi-aggregation --simulationTime=1s --verifyResults=1
+[432/824] [32mPASS[0m: Example examples/wireless/wifi-txop-aggregation --simulationTime=1s --verifyResults=1
+[433/824] [32mPASS[0m: Example examples/wireless/wifi-80211e-txop --simulationTime=1s --verifyResults=1
+[434/824] [32mPASS[0m: Example examples/wireless/wifi-multi-tos --simulationTime=1s --nWifi=16 --useRts=1 --useShortGuardInterval=1
+[435/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.3s --frequency=2.4 --frequency2=5 --frequency3=6 --guardInterval=1600 --udp=0 --downlink=0 --useRts=1 --mpduBufferSize=512 --emlsrLinks=0,1,2 --emlsrPaddingDelay=64 --emlsrTransitionDelay=64 --channelSwitchDelay=64us --emlsrAuxSwitch=False --emlsrAuxTxCapable=True --nStations=4 --dlAckType=MU-BAR --enableUlOfdma=1 --enableBsrp=1 --mcs=1,4,8,11,13 --minExpectedThroughput=10 --maxExpectedThroughput=260
+[436/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Arf
+[437/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Aarf
+[438/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Aarfcd
+[439/824] [32mPASS[0m: Example examples/wireless/wifi-tcp
+[440/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Onoe
+[441/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Amrr
+[442/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.3s --frequency=2.4 --frequency2=5 --frequency3=6 --guardInterval=1600 --udp=0 --downlink=0 --useRts=1 --mpduBufferSize=512 --emlsrLinks=0,1,2 --emlsrPaddingDelay=0 --emlsrTransitionDelay=0 --channelSwitchDelay=1ns --emlsrMgrTypeId=ns3::AdvancedEmlsrManager --emlsrAuxSwitch=False --emlsrAuxTxCapable=False --nStations=4 --dlAckType=ACK-SU-FORMAT --enableUlOfdma=1 --enableBsrp=1 --mcs=1,5,8,11 --minExpectedThroughput=30 --maxExpectedThroughput=333
+[443/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Cara
+[444/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Minstrel
+[445/824] [32mPASS[0m: Example examples/wireless/wifi-spectrum-per-example --distance=52 --index=3 --wifiType=ns3::SpectrumWifiPhy --simulationTime=1s
+[446/824] [32mPASS[0m: Example examples/wireless/wifi-spectrum-per-example --distance=24 --index=31 --wifiType=ns3::YansWifiPhy --simulationTime=1s
+[447/824] [32mPASS[0m: Example examples/wireless/wifi-spectrum-per-interference --distance=24 --index=31 --simulationTime=1s --waveformPower=0.1
+[448/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Rraa
+[449/824] [32mPASS[0m: Example examples/wireless/wifi-hidden-terminal --wifiManager=Rrpaa
+[450/824] [32mPASS[0m: Example examples/wireless/wifi-spectrum-saturation-example --simulationTime=1s --index=63
+[451/824] [32mPASS[0m: Example examples/wireless/wifi-backward-compatibility --apVersion=80211a --staVersion=80211n_5GHZ --simulationTime=1s
+[452/824] [32mPASS[0m: Example examples/wireless/wifi-backward-compatibility --apVersion=80211a --staVersion=80211n_5GHZ --apRaa=Ideal --staRaa=Ideal --simulationTime=1s
+[453/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --minExpectedPackets=10
+[454/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrUr --minExpectedPackets=10
+[455/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrUr --multicastFrameErrorRate=0.2 --minExpectedPackets=10
+[456/824] [32mPASS[0m: Example examples/wireless/wifi-backward-compatibility --apVersion=80211a --staVersion=80211ac --simulationTime=1s
+[457/824] [32mPASS[0m: Example examples/wireless/wifi-backward-compatibility --apVersion=80211a --staVersion=80211ac --apRaa=Ideal --staRaa=Ideal --simulationTime=1s
+[458/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrBlockAck --minExpectedPackets=10
+[459/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrBlockAck --multicastFrameErrorRate=0.2 --minExpectedPackets=10
+[460/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrUr --maxAmpduLength=65535 --maxPackets=0 --nStations=4 --dataRate=50Mbps --gcrProtection=Cts-To-Self --simulationTime=1 --minExpectedThroughput=40 --maxExpectedThroughput=45
+[461/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrUr --maxAmpduLength=65535 --maxPackets=0 --nStations=4 --dataRate=50Mbps --gcrProtection=Rts-Cts --rtsThreshold=0 --simulationTime=1 --minExpectedThroughput=35 --maxExpectedThroughput=40
+[462/824] [32mPASS[0m: Example examples/wireless/wifi-ps-mode --dlLoad=10Mbps --ulLoad=25Mbps --simulationTime=500ms --nStas=2 --staticSetup=1 --psMode=0:true,1:true --channels=36,0,BAND_5GHZ,0:100,0,BAND_5GHZ,0
+[463/824] [32mPASS[0m: Example examples/udp/udp-echo
+[464/824] [32mPASS[0m: Example examples/tutorial/first
+[465/824] [32mPASS[0m: Example examples/tutorial/hello-simulator
+[466/824] [32mPASS[0m: Example examples/tutorial/second
+[467/824] [32mPASS[0m: Example examples/tutorial/third
+[468/824] [32mPASS[0m: Example examples/tutorial/fourth
+[469/824] [32mPASS[0m: Example examples/tutorial/fifth
+[470/824] [32mPASS[0m: Example examples/tutorial/sixth
+[471/824] [32mPASS[0m: Example examples/tutorial/seventh
+[472/824] [32mPASS[0m: Example examples/traffic-control/red-vs-nlred
+[473/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrBlockAck --maxAmpduLength=65535 --maxPackets=0 --nStations=4 --dataRate=100Mbps --gcrProtection=Rts-Cts --rtsThreshold=0 --simulationTime=1s --minExpectedThroughput=100 --maxExpectedThroughput=100
+[474/824] [32mPASS[0m: Example examples/traffic-control/red-vs-fengadaptive
+[475/824] [32mPASS[0m: Example examples/tcp/star
+[476/824] [32mPASS[0m: Example examples/tcp/tcp-large-transfer
+[477/824] [32mPASS[0m: Example examples/tcp/tcp-star-server
+[478/824] [32mPASS[0m: Example examples/traffic-control/queue-discs-benchmark --simDuration=10
+[479/824] [32mPASS[0m: Example examples/wireless/wifi-multicast --gcrRetransmissionPolicy=GcrBlockAck --maxAmpduLength=65535 --maxPackets=0 --nStations=4 --dataRate=100Mbps --gcrProtection=Cts-To-Self --simulationTime=1s --minExpectedThroughput=100 --maxExpectedThroughput=100
+[480/824] [32mPASS[0m: Example examples/tcp/tcp-variants-comparison
+[481/824] [32mPASS[0m: Example examples/tcp/tcp-validation --firstTcpType=dctcp --linkRate=50Mbps --baseRtt=10ms --queueUseEcn=1 --stopTime=15s --validate=dctcp-10ms
+[482/824] [32mPASS[0m: Example examples/tcp/tcp-validation --firstTcpType=cubic --linkRate=50Mbps --baseRtt=50ms --queueUseEcn=0 --stopTime=20s --validate=cubic-50ms-no-ecn
+[483/824] [32mPASS[0m: Example examples/tcp/tcp-ecn-example --stopTime=20s
+[484/824] [32mPASS[0m: Example examples/stats/wifi-example-sim
+[485/824] [32mPASS[0m: Example examples/routing/dynamic-global-routing
+[486/824] [32mPASS[0m: Example examples/routing/global-injection-slash32
+[487/824] [32mPASS[0m: Example examples/routing/global-routing-slash32
+[488/824] [32mPASS[0m: Example examples/routing/mixed-global-routing
+[489/824] [32mPASS[0m: Example examples/routing/simple-alternate-routing
+[490/824] [32mPASS[0m: Example examples/routing/simple-global-routing
+[491/824] [32mPASS[0m: Example examples/routing/simple-routing-ping6
+[492/824] [32mPASS[0m: Example examples/routing/static-routing-slash32
+[493/824] [32mPASS[0m: Example examples/tcp/tcp-validation --firstTcpType=dctcp --linkRate=50Mbps --baseRtt=80ms --queueUseEcn=1 --stopTime=40s --validate=dctcp-80ms
+[494/824] [32mPASS[0m: Example examples/naming/object-names
+[495/824] [32mPASS[0m: Example examples/ipv6/icmpv6-redirect
+[496/824] [32mPASS[0m: Example examples/ipv6/radvd-two-prefix
+[497/824] [32mPASS[0m: Example examples/ipv6/test-ipv6
+[498/824] [32mPASS[0m: Example examples/error-model/simple-error-model
+[499/824] [32mPASS[0m: Example examples/energy/energy-model-example
+[500/824] [32mPASS[0m: Example examples/energy/energy-model-with-harvesting-example
+[501/824] [32mPASS[0m: Example examples/channel-models/three-gpp-v2v-channel-example
+[502/824] [32mPASS[0m: Example examples/tcp/tcp-validation --firstTcpType=cubic --linkRate=50Mbps --baseRtt=50ms --queueUseEcn=1 --stopTime=20s --validate=cubic-50ms-ecn
+[503/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=0
+[504/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=1
+[505/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=2
+[506/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=3
+[507/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=4
+[508/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=5
+[509/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=6
+[510/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=7
+[511/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=8
+[512/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=9
+[513/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=10
+[514/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=11
+[515/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=12
+[516/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=13
+[517/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=14
+[518/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=15
+[519/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=16
+[520/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=17
+[521/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=18
+[522/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=19
+[523/824] [32mPASS[0m: Example src/wifi/examples/wifi-phy-configuration --testCase=20
+[524/824] [32mPASS[0m: Example examples/realtime/realtime-udp-echo
+[525/824] [32mPASS[0m: Example examples/channel-models/three-gpp-v2v-channel-example --updatePeriodMs=1
+[526/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11a --stepTime=0.1
+[527/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[528/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[529/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[530/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11g --stepTime=0.1
+[531/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11p-5MHz --stepTime=0.1
+[532/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarf --standard=802.11p-10MHz --stepTime=0.1
+[533/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11a --stepTime=0.1
+[534/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[535/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[536/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[537/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11p-5MHz --stepTime=0.1
+[538/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11p-10MHz --stepTime=0.1
+[539/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Aarfcd --standard=802.11g --stepTime=0.1
+[540/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11a --stepTime=0.1
+[541/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[542/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[543/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11g --stepTime=0.1
+[544/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[545/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11p-10MHz --stepTime=0.1
+[546/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Amrr --standard=802.11p-5MHz --stepTime=0.1
+[547/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11a --stepTime=0.1
+[548/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[549/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[550/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[551/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11p-10MHz --stepTime=0.1
+[552/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11p-5MHz --stepTime=0.1
+[553/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Arf --standard=802.11g --stepTime=0.1
+[554/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11a --stepTime=0.1
+[555/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[556/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[557/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[558/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11p-5MHz --stepTime=0.1
+[559/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11p-10MHz --stepTime=0.1
+[560/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Cara --standard=802.11g --stepTime=0.1
+[561/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11a --stepTime=0.1
+[562/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[563/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[564/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11g --stepTime=0.1
+[565/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[566/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11p-5MHz --stepTime=0.1
+[567/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Onoe --standard=802.11p-10MHz --stepTime=0.1
+[568/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11a --stepTime=0.1
+[569/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[570/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[571/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[572/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11p-5MHz --stepTime=0.1
+[573/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11p-10MHz --stepTime=0.1
+[574/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Rraa --standard=802.11g --stepTime=0.1
+[575/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11a --stepTime=0.1
+[576/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[577/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11a --rtsThreshold=0 --stepTime=0.1
+[578/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11a --maxRetryCount=1 --stepTime=0.1
+[579/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11p-5MHz --stepTime=0.1
+[580/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11g --stepTime=0.1
+[581/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[582/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Minstrel --standard=802.11p-10MHz --stepTime=0.1
+[583/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11p-10MHz --stepTime=0.1
+[584/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11g --stepTime=0.1
+[585/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11a --stepTime=0.1
+[586/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11p-5MHz --stepTime=0.1
+[587/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[588/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[589/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[590/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[591/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[592/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[593/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[594/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=4 --clientNss=4 --stepTime=0.1
+[595/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11n-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=4 --clientNss=4 --stepTime=0.1
+[596/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[597/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[598/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[599/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[600/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[601/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11a --stepTime=0.1
+[602/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11b --serverChannelWidth=22 --clientChannelWidth=22 --stepTime=0.1
+[603/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11g --stepTime=0.1
+[604/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11p-10MHz --stepTime=0.1
+[605/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11p-5MHz --stepTime=0.1
+[606/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[607/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[608/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[609/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[610/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[611/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[612/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ac --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[613/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[614/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[615/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=4 --clientNss=4 --stepTime=0.1
+[616/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11n-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=4 --clientNss=4 --stepTime=0.1
+[617/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[618/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[619/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[620/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[621/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[622/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[623/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[624/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[625/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[626/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ac --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=400 --clientShortGuardInterval=400 --serverNss=1 --clientNss=1 --stepTime=0.1
+[627/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[628/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[629/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[630/824] [32mPASS[0m: Example examples/wireless/wifi-eht-network --simulationTime=0.3s --frequency=2.4 --frequency2=5 --frequency3=6 --guardInterval=1600 --udp=0 --downlink=1 --useRts=0 --mpduBufferSize=512 --emlsrLinks=0,1,2 --emlsrPaddingDelay=32 --emlsrTransitionDelay=32 --channelSwitchDelay=32us --emlsrAuxSwitch=True --emlsrAuxTxCapable=True --nStations=4 --dlAckType=AGGR-MU-BAR --enableUlOfdma=1 --enableBsrp=0 --mcs=0,3,5,9,10 --minExpectedThroughput=8 --maxExpectedThroughput=300
+[631/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[632/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[633/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[634/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[635/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[636/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[637/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[638/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[639/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[640/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[641/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[642/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[643/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[644/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[645/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[646/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[647/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[648/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[649/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[650/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[651/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[652/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=4 --clientNss=4 --stepTime=0.1
+[653/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[654/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[655/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=4 --clientNss=4 --stepTime=0.1
+[656/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[657/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[658/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[659/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[660/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[661/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[662/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[663/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[664/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[665/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[666/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[667/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[668/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[669/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[670/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=4 --clientNss=4 --stepTime=0.1
+[671/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[672/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=4 --clientNss=4 --stepTime=0.1
+[673/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[674/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[675/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[676/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[677/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[678/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[679/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[680/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[681/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-2.4GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[682/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[683/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[684/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[685/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[686/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[687/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=40 --clientChannelWidth=40 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[688/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=4 --clientNss=4 --stepTime=0.1
+[689/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-5GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=4 --clientNss=4 --stepTime=0.1
+[690/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[691/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[692/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=80 --clientChannelWidth=80 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[693/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=20 --clientChannelWidth=20 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=2 --clientNss=2 --stepTime=0.1
+[694/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=800 --clientShortGuardInterval=800 --serverNss=1 --clientNss=1 --stepTime=0.1
+[695/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[696/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=1 --clientNss=1 --stepTime=0.1
+[697/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=4 --clientNss=4 --stepTime=0.1
+[698/824] [32mPASS[0m: Example src/wifi/examples/wifi-test-interference-helper --enableCapture=0 --txPowerA=5 --txPowerB=15 --delay=10us --txModeA=OfdmRate6Mbps --txModeB=OfdmRate6Mbps --checkResults=1 --expectRxASuccessful=0 --expectRxBSuccessful=0
+[699/824] [32mPASS[0m: Example src/wifi/examples/wifi-test-interference-helper --enableCapture=0 --txPowerA=5 --txPowerB=15  --delay=17us --standard=WIFI_PHY_STANDARD_80211ac --preamble=WIFI_PREAMBLE_VHT_SU --txModeA=VhtMcs0 --txModeB=VhtMcs0 --checkResults=1 --expectRxASuccessful=0 --expectRxBSuccessful=0
+[700/824] [32mPASS[0m: Example src/wifi/examples/wifi-test-interference-helper --enableCapture=0 --txPowerA=5 --txPowerB=15  --delay=20us --standard=WIFI_PHY_STANDARD_80211ac --preamble=WIFI_PREAMBLE_VHT_SU --txModeA=VhtMcs0 --txModeB=VhtMcs0 --checkResults=1 --expectRxASuccessful=0 --expectRxBSuccessful=0
+[701/824] [32mPASS[0m: Example src/wifi/examples/wifi-test-interference-helper --enableCapture=0 --txPowerA=5 --txPowerB=15  --delay=27us --standard=WIFI_PHY_STANDARD_80211ac --preamble=WIFI_PREAMBLE_VHT_SU --txModeA=VhtMcs0 --txModeB=VhtMcs0 --checkResults=1 --expectRxASuccessful=0 --expectRxBSuccessful=0
+[702/824] [32mPASS[0m: Example src/wifi/examples/wifi-test-interference-helper --enableCapture=1 --txPowerA=5 --txPowerB=15 --delay=10us --txModeA=OfdmRate6Mbps --txModeB=OfdmRate6Mbps --checkResults=1 --expectRxASuccessful=0 --expectRxBSuccessful=1
+[703/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11be-6GHz --serverChannelWidth=320 --clientChannelWidth=320 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[704/824] [32mPASS[0m: Example src/uan/examples/uan-rc-example
+[705/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=MinstrelHt --standard=802.11ax-6GHz --serverChannelWidth=160 --clientChannelWidth=160 --serverShortGuardInterval=3200 --clientShortGuardInterval=3200 --serverNss=4 --clientNss=4 --stepTime=0.1
+[706/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=1
+[707/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=2
+[708/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=3
+[709/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=4
+[710/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=6
+[711/824] [32mPASS[0m: Example src/uan/examples/uan-cw-example
+[712/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=7
+[713/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=8
+[714/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=9
+[715/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=10
+[716/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=11
+[717/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=13
+[718/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=14
+[719/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=12
+[720/824] [32mPASS[0m: Example src/traffic-control/examples/adaptive-red-tests --testNumber=15
+[721/824] [32mPASS[0m: Example src/traffic-control/examples/codel-vs-pfifo-asymmetric --routerWanQueueDiscType=PfifoFast --simDuration=10
+[722/824] [32mPASS[0m: Example src/traffic-control/examples/codel-vs-pfifo-basic-test --queueDiscType=PfifoFast --simDuration=10
+[723/824] [32mPASS[0m: Example src/traffic-control/examples/codel-vs-pfifo-basic-test --queueDiscType=CoDel --simDuration=10
+[724/824] [32mPASS[0m: Example src/traffic-control/examples/codel-vs-pfifo-asymmetric --routerWanQueueDiscType=CoDel --simDuration=10
+[725/824] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=PfifoFast
+[726/824] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=PfifoFast --modeBytes=1
+[727/824] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=RED
+[728/824] [32mPASS[0m: Example src/traffic-control/examples/pfifo-vs-red --queueDiscType=RED --modeBytes=1
+[729/824] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=1
+[730/824] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=3
+[731/824] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=4
+[732/824] [32mPASS[0m: Example src/traffic-control/examples/red-tests --testNumber=5
+[733/824] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=RED
+[734/824] [32mPASS[0m: Example src/wifi/examples/wifi-manager-example --wifiManager=Ideal --standard=802.11be-6GHz --serverChannelWidth=320 --clientChannelWidth=320 --serverShortGuardInterval=1600 --clientShortGuardInterval=1600 --serverNss=1 --clientNss=1 --stepTime=0.1
+[735/824] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=RED --modeBytes=true
+[736/824] [32mPASS[0m: Example src/stats/examples/double-probe-example
+[737/824] [32mPASS[0m: Example src/stats/examples/file-aggregator-example
+[738/824] [32mPASS[0m: Example src/stats/examples/file-helper-example
+[739/824] [32mPASS[0m: Example src/stats/examples/gnuplot-aggregator-example
+[740/824] [32mPASS[0m: Example src/stats/examples/gnuplot-helper-example
+[741/824] [32mPASS[0m: Example src/spectrum/examples/adhoc-aloha-ideal-phy
+[742/824] [32mPASS[0m: Example src/spectrum/examples/adhoc-aloha-ideal-phy-with-microwave-oven
+[743/824] [32mPASS[0m: Example src/spectrum/examples/adhoc-aloha-ideal-phy-matrix-propagation-loss-model
+[744/824] [32mPASS[0m: Example src/spectrum/examples/three-gpp-channel-example
+[745/824] [32mPASS[0m: Example src/propagation/examples/main-propagation-loss --test
+[746/824] [32mPASS[0m: Example src/point-to-point/examples/main-attribute-value
+[747/824] [32mPASS[0m: Example src/olsr/examples/simple-point-to-point-olsr
+[748/824] [32mPASS[0m: Example src/nix-vector-routing/examples/nix-simple
+[749/824] [32mPASS[0m: Example src/network/examples/main-packet-header
+[750/824] [32mPASS[0m: Example src/network/examples/main-packet-tag
+[751/824] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=ARED
+[752/824] [32mPASS[0m: Example src/netanim/examples/star-animation
+[753/824] [32mPASS[0m: Example src/traffic-control/examples/red-vs-ared --queueDiscType=ARED --modeBytes=true
+[754/824] [32mPASS[0m: Example src/netanim/examples/grid-animation
+[755/824] [32mPASS[0m: Example src/mobility/examples/main-grid-topology
+[756/824] [32mPASS[0m: Example src/mobility/examples/main-random-topology
+[757/824] [32mPASS[0m: Example src/mobility/examples/main-random-walk
+[758/824] [32mPASS[0m: Example src/mobility/examples/reference-point-group-mobility-example --useHelper=0
+[759/824] [32mPASS[0m: Example src/mobility/examples/reference-point-group-mobility-example --useHelper=1
+[760/824] [32mPASS[0m: Example src/lte/examples/lena-cqi-threshold
+[761/824] [32mPASS[0m: Example src/netanim/examples/dumbbell-animation
+[762/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --simTime=0.0 --nApartmentsX=1 --homeEnbDeploymentRatio=0.5 --nMacroEnbSites=0 --macroUeDensity=0 --nBlocks=1
+[763/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --epc=1 --simTime=0.0 --nApartmentsX=1 --homeEnbDeploymentRatio=0.5 --nMacroEnbSites=0 --macroUeDensity=0 --nBlocks=1
+[764/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --simTime=0.01
+[765/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --epc=1 --simTime=0.01
+[766/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --epc=1 --useUdp=0 --simTime=0.01
+[767/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --epc=1 --fadingTrace=../../src/lte/model/fading-traces/fading_trace_EPA_3kmph.fad --simTime=0.01
+[768/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --nBlocks=1  --nMacroEnbSites=0 --macroUeDensity=0 --homeEnbDeploymentRatio=1 --homeEnbActivationRatio=1 --homeUesHomeEnbRatio=2 --macroEnbTxPowerDbm=0 --simTime=0.01
+[769/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe --nMacroEnbSites=0 --macroUeDensity=0 --nBlocks=1 --nApartmentsX=4 --nMacroEnbSitesX=0 --homeEnbDeploymentRatio=1 --homeEnbActivationRatio=1 --macroEnbTxPowerDbm=0 --epcDl=1 --epcUl=0 --epc=1 --numBearersPerUe=4 --homeUesHomeEnbRatio=15 --simTime=0.01
+[770/824] [32mPASS[0m: Example src/lte/examples/lena-fading
+[771/824] [32mPASS[0m: Example src/lte/examples/lena-intercell-interference --simTime=0.1
+[772/824] [32mPASS[0m: Example src/lte/examples/lena-pathloss-traces
+[773/824] [32mPASS[0m: Example src/lte/examples/lena-profiling
+[774/824] [32mPASS[0m: Example src/lte/examples/lena-profiling --simTime=0.1 --nUe=2 --nEnb=5 --nFloors=0
+[775/824] [32mPASS[0m: Example src/lte/examples/lena-profiling --simTime=0.1 --nUe=3 --nEnb=6 --nFloors=1
+[776/824] [32mPASS[0m: Example src/lte/examples/lena-rlc-traces
+[777/824] [32mPASS[0m: Example src/netanim/examples/wireless-animation
+[778/824] [32mPASS[0m: Example src/lte/examples/lena-rem
+[779/824] [32mPASS[0m: Example src/lte/examples/lena-simple
+[780/824] [32mPASS[0m: Example src/lte/examples/lena-rem-sector-antenna
+[781/824] [32mPASS[0m: Example src/lte/examples/lena-x2-handover
+[782/824] [32mPASS[0m: Example src/lte/examples/lena-simple-epc
+[783/824] [32mPASS[0m: Example src/lte/examples/lena-dual-stripe
+[784/824] [32mPASS[0m: Example src/lte/examples/lena-ipv6-addr-conf
+[785/824] [32mPASS[0m: Example src/lte/examples/lena-ipv6-ue-rh
+[786/824] [32mPASS[0m: Example src/lte/examples/lena-ipv6-ue-ue
+[787/824] [32mPASS[0m: Example src/wifi/examples/wifi-bianchi --validate --phyMode=OfdmRate6Mbps --nMinStas=5 --nMaxStas=10 --duration=15
+[788/824] [32mPASS[0m: Example src/lte/examples/lena-radio-link-failure --numberOfEnbs=1 --simTime=17
+[789/824] [32mPASS[0m: Example src/lr-wpan/examples/lr-wpan-data
+[790/824] [32mPASS[0m: Example src/lte/examples/lena-radio-link-failure --numberOfEnbs=1 --useIdealRrc=0 --simTime=17
+[791/824] [32mPASS[0m: Example src/lr-wpan/examples/lr-wpan-error-model-plot
+[792/824] [32mPASS[0m: Example src/lr-wpan/examples/lr-wpan-packet-print
+[793/824] [32mPASS[0m: Example src/lr-wpan/examples/lr-wpan-phy-test
+[794/824] [32mPASS[0m: Example src/internet-apps/examples/dhcp6-example
+[795/824] [32mPASS[0m: Example src/internet-apps/examples/dhcp-example
+[796/824] [32mPASS[0m: Example src/internet-apps/examples/ping-example
+[797/824] [32mPASS[0m: Example src/lte/examples/lena-radio-link-failure --numberOfEnbs=2 --interSiteDistance=700 --simTime=17
+[798/824] [32mPASS[0m: Example src/internet/examples/main-simple
+[799/824] [32mPASS[0m: Example src/fd-net-device/examples/dummy-network
+[800/824] [32mPASS[0m: Example src/fd-net-device/examples/fd2fd-onoff
+[801/824] [32mPASS[0m: Example src/internet-apps/examples/traceroute-example
+[802/824] [32mPASS[0m: Example src/energy/examples/rv-battery-model-test
+[803/824] [32mPASS[0m: Example src/energy/examples/basic-energy-model-test
+[804/824] [32mPASS[0m: Example src/csma/examples/csma-multicast
+[805/824] [32mPASS[0m: Example src/csma/examples/csma-broadcast
+[806/824] [32mPASS[0m: Example src/csma/examples/csma-packet-socket
+[807/824] [32mPASS[0m: Example src/csma/examples/csma-one-subnet
+[808/824] [32mPASS[0m: Example src/csma/examples/csma-ping
+[809/824] [32mPASS[0m: Example src/core/examples/main-callback
+[810/824] [32mPASS[0m: Example src/csma/examples/csma-raw-ip-socket
+[811/824] [32mPASS[0m: Example src/core/examples/main-ptr
+[812/824] [32mPASS[0m: Example src/core/examples/sample-simulator
+[813/824] [32mPASS[0m: Example src/core/examples/system-path-examples
+[814/824] [32mPASS[0m: Example src/core/examples/templated-classes
+[815/824] [32mPASS[0m: Example src/core/examples/sample-random-variable
+[816/824] [32mPASS[0m: Example src/config-store/examples/config-store-save
+[817/824] [32mPASS[0m: Example src/core/examples/test-string-value-formatting
+[818/824] [32mPASS[0m: Example src/buildings/examples/buildings-pathloss-profiler
+[819/824] [32mPASS[0m: Example src/buildings/examples/outdoor-group-mobility-example --useHelper=0
+[820/824] [32mPASS[0m: Example src/buildings/examples/outdoor-group-mobility-example --useHelper=1
+[821/824] [32mPASS[0m: Example src/bridge/examples/csma-bridge
+[822/824] [32mPASS[0m: Example src/bridge/examples/csma-bridge-one-hop
+[823/824] [32mPASS[0m: Example src/lr-wpan/examples/lr-wpan-error-distance-plot
+[824/824] [32mPASS[0m: Example src/lte/examples/lena-radio-link-failure --numberOfEnbs=2 --useIdealRrc=0 --interSiteDistance=700 --simTime=17
+824 of 824 tests passed (824 passed, 0 skipped, 0 failed, 0 crashed, 0 valgrind errors)
+TESTPY EXIT 0

@@ -1,0 +1,10 @@
+CPU benchmark, Dec 31 2026, gavin-bbrv3-a (c3-highcpu-4), idle VM, one run at a time,
+optimized build, 2 flows x 45 s (second joins at 12 s), bbrInfoInterval off for all,
+2 repeats (they differ by at most 3 s). Cell: wall s (mean) / ms of wall time per MB received.
+
+model                           bw100_rtt25_buf1     bw100_rtt100_buf1      bw500_rtt25_buf1  ms/MB vs this work, 500/25
+This work (TcpBbrV3)              17.0 s /  24.9        30.0 s /  49.3       160.0 s /  46.4                       1.00x
+Aruuni (TcpBbr3)                  18.0 s /  26.1        25.0 s /  39.8       157.5 s /  46.1                       0.99x
+Piotrowska (TcpBbrPiot)           24.5 s /  35.0        52.0 s /  76.3       430.5 s / 128.2                       2.76x
+ns-3 TcpBbr (v1)                  21.0 s /  30.1        44.0 s /  64.6       322.0 s /  92.2                       1.99x
+ns-3 TcpCubic                     16.5 s /  23.4        23.0 s /  33.8       121.0 s /  37.4                       0.81x

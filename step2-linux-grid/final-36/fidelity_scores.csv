@@ -1,0 +1,6 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.38,18.7,0.69,0.66,0.72,1,,36
+clean_ietf,"Clean port, draft-07 constants (seed 1 with zero-pacing fix)",3,8.03,106,6.29,5.29,7.54,12.3,2.92,36
+clean_lnx,"Clean port, Linux constants",3,8.2,112.7,6.47,6.02,6.82,13.6,2.61,36
+linux_port,Linux-shaped port with ns-3 core changes (Nov 12),3,3.0,36.3,0.97,0.72,1.24,1.9,0.84,36
+aug31,First port (Aug 31),3,3.11,61.7,3.2,2.79,3.66,11.8,2.48,36

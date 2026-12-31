@@ -1,0 +1,184 @@
+diff -ru a/src/internet/model/tcp-rate-ops.cc b/src/internet/model/tcp-rate-ops.cc
+--- a/src/internet/model/tcp-rate-ops.cc	2026-12-30 17:00:48.672376346 -0600
++++ b/src/internet/model/tcp-rate-ops.cc	2026-12-30 17:01:02.455678508 -0600
+@@ -176,7 +176,11 @@
+     m_rate.m_delivered += skb->GetSeqSize();
+     m_rate.m_deliveredTime = Simulator::Now();
+ 
+-    if (m_rateSample.m_priorDelivered == 0 || skbInfo.m_delivered > m_rateSample.m_priorDelivered)
++    // P is the most recently sent packet this ACK delivers (Linux
++    // tcp_rate_skb_delivered() with tcp_skb_sent_after()).
++    if (m_rateSample.m_priorTime.IsZero() || skb->GetLastSent() > m_rate.m_firstSentTime ||
++        (skb->GetLastSent() == m_rate.m_firstSentTime &&
++         skbInfo.m_delivered >= m_rateSample.m_priorDelivered))
+     {
+         m_rateSample.m_ackElapsed = Simulator::Now() - skbInfo.m_deliveredTime;
+         m_rateSample.m_priorDelivered = skbInfo.m_delivered;
+@@ -198,6 +202,17 @@
+ }
+ 
+ void
++TcpRateLinux::StartSample()
++{
++    NS_LOG_FUNCTION(this);
++    m_rateSample.m_priorDelivered = 0;
++    m_rateSample.m_priorTime = Seconds(0);
++    m_rateSample.m_sendElapsed = Seconds(0);
++    m_rateSample.m_ackElapsed = Seconds(0);
++    m_rateSample.m_isAppLimited = false;
++}
++
++void
+ TcpRateLinux::SkbSent(TcpTxItem* skb, bool isStartOfTransmission)
+ {
+     NS_LOG_FUNCTION(this << skb << isStartOfTransmission);
+diff -ru a/src/internet/model/tcp-rate-ops.h b/src/internet/model/tcp-rate-ops.h
+--- a/src/internet/model/tcp-rate-ops.h	2026-12-30 17:00:48.701144289 -0600
++++ b/src/internet/model/tcp-rate-ops.h	2026-12-30 17:01:02.460835783 -0600
+@@ -64,6 +64,17 @@
+     virtual void SkbDelivered(TcpTxItem* skb) = 0;
+ 
+     /**
++     * @brief Start the rate sample of a new ACK.
++     *
++     * Linux builds a fresh rate sample for every ACK (tcp_ack()). Without this
++     * call the previous ACK's P stays selected when the packets this ACK
++     * delivers share its P.delivered.
++     */
++    virtual void StartSample()
++    {
++    }
++
++    /**
+      * @brief If a gap is detected between sends, it means we are app-limited.
+      * TODO What the Linux kernel is setting in tp->app_limited?
+      * https://elixir.bootlin.com/linux/latest/source/net/ipv4/tcp_rate.c#L177
+@@ -199,6 +210,7 @@
+ 
+     void SkbSent(TcpTxItem* skb, bool isStartOfTransmission) override;
+     void SkbDelivered(TcpTxItem* skb) override;
++    void StartSample() override;
+     void CalculateAppLimited(uint32_t cWnd,
+                              uint32_t in_flight,
+                              uint32_t segmentSize,
+diff -ru a/src/internet/model/tcp-socket-base.cc b/src/internet/model/tcp-socket-base.cc
+--- a/src/internet/model/tcp-socket-base.cc	2026-12-30 17:00:48.716193620 -0600
++++ b/src/internet/model/tcp-socket-base.cc	2026-12-30 17:00:48.759888814 -0600
+@@ -1941,7 +1941,8 @@
+     NS_ASSERT(0 != (tcpHeader.GetFlags() & TcpHeader::ACK));
+     NS_ASSERT(m_tcb->m_segmentSize > 0);
+ 
+-    uint32_t previousLost = m_txBuffer->GetLost();
++    uint64_t previousLost = m_txBuffer->GetTotalLost();
++    m_rateOps->StartSample();
+     uint32_t priorInFlight = m_tcb->m_bytesInFlight.Get();
+ 
+     // RFC 6675, Section 5, 1st paragraph:
+@@ -2033,9 +2034,8 @@
+ 
+     if (m_congestionControl->HasCongControl())
+     {
+-        uint32_t currentLost = m_txBuffer->GetLost();
+-        uint32_t lost =
+-            (currentLost > previousLost) ? currentLost - previousLost : previousLost - currentLost;
++        // Bytes newly marked lost by this ACK (repairs are not losses).
++        auto lost = static_cast<uint32_t>(m_txBuffer->GetTotalLost() - previousLost);
+         auto rateSample = m_rateOps->GenerateSample(currentDelivered,
+                                                     lost,
+                                                     false,
+diff -ru a/src/internet/model/tcp-tx-buffer.cc b/src/internet/model/tcp-tx-buffer.cc
+--- a/src/internet/model/tcp-tx-buffer.cc	2026-12-30 17:00:48.630154149 -0600
++++ b/src/internet/model/tcp-tx-buffer.cc	2026-12-30 17:00:48.755387143 -0600
+@@ -136,6 +136,12 @@
+     return m_retrans;
+ }
+ 
++uint64_t
++TcpTxBuffer::GetTotalLost() const
++{
++    return m_totalLost;
++}
++
+ uint32_t
+ TcpTxBuffer::GetLost() const
+ {
+@@ -907,6 +913,8 @@
+             {
+                 item->m_lost = true;
+                 m_lostOut += item->m_packet->GetSize();
++            m_totalLost += item->m_packet->GetSize();
++                m_totalLost += item->m_packet->GetSize();
+             }
+         }
+         beginOfCurrentPacket -= item->m_packet->GetSize();
+@@ -919,6 +927,7 @@
+         {
+             item->m_lost = true;
+             m_lostOut += item->m_packet->GetSize();
++            m_totalLost += item->m_packet->GetSize();
+         }
+     }
+     NS_LOG_INFO("Status after the update: " << *this);
+@@ -946,6 +955,8 @@
+             {
+                 item->m_lost = true;
+                 m_lostOut += item->m_packet->GetSize();
++            m_totalLost += item->m_packet->GetSize();
++                m_totalLost += item->m_packet->GetSize();
+             }
+             NS_LOG_INFO("Retransmission of segment " << *item << " deemed lost");
+         }
+@@ -1308,6 +1319,7 @@
+     if (resetSack)
+     {
+         m_sackedOut = 0;
++        m_totalLost += m_sentSize - std::min(m_sentSize, m_lostOut);
+         m_lostOut = m_sentSize;
+         m_sackSeen = false;
+         m_highestSack = std::make_pair(m_sentList.end(), SequenceNumber32(0));
+@@ -1336,6 +1348,7 @@
+                 // Packet is not marked lost, nor is sacked. Then it becomes lost.
+                 (*it)->m_lost = true;
+                 m_lostOut += (*it)->m_packet->GetSize();
++                m_totalLost += (*it)->m_packet->GetSize();
+             }
+         }
+ 
+@@ -1402,6 +1415,7 @@
+         {
+             m_sentList.front()->m_lost = true;
+             m_lostOut += m_sentList.front()->m_packet->GetSize();
++            m_totalLost += m_sentList.front()->m_packet->GetSize();
+         }
+     }
+     ConsistencyCheck();
+diff -ru a/src/internet/model/tcp-tx-buffer.h b/src/internet/model/tcp-tx-buffer.h
+--- a/src/internet/model/tcp-tx-buffer.h	2026-12-30 17:00:48.651374406 -0600
++++ b/src/internet/model/tcp-tx-buffer.h	2026-12-30 17:00:48.753267738 -0600
+@@ -208,6 +208,18 @@
+     uint32_t GetLost() const;
+ 
+     /**
++     * @brief Total bytes ever marked lost (never decreases).
++     *
++     * GetLost() is the lost data still outstanding: it drops when a lost
++     * segment is repaired. A per-ACK difference of GetLost() therefore counts
++     * repairs as losses; the difference of GetTotalLost() counts only the
++     * segments newly marked lost.
++     *
++     * @return bytes marked lost since the connection started
++     */
++    uint64_t GetTotalLost() const;
++
++    /**
+      * @brief Get the number of segments that have been explicitly sacked by the receiver.
+      * @return the number of sacked segment.
+      */
+@@ -624,6 +636,7 @@
+         m_firstByteSeq; //!< Sequence number of the first byte in data (SND.UNA)
+     std::pair<PacketList::const_iterator, SequenceNumber32> m_highestSack; //!< Highest SACK byte
+ 
++    uint64_t m_totalLost{0}; //!< Bytes ever marked lost
+     uint32_t m_lostOut{0};   //!< Number of lost bytes
+     uint32_t m_sackedOut{0}; //!< Number of sacked bytes
+     uint32_t m_retrans{0};   //!< Number of retransmitted bytes

@@ -1,0 +1,1602 @@
+# 1798698100.158336
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+# 1798698100.258326
+State Recv-Q Send-Q Local Address:Port   Peer Address:Port Process                                          
+ESTAB 0      46336    192.168.0.1:10001 192.168.3.100:10001 timer:(on,050ms,0) rto:0.22 cwnd:10 reordering:0
+ESTAB 0      78192    192.168.0.1:10000 192.168.3.100:10000 timer:(on,050ms,0) rto:0.22 cwnd:10 reordering:0
+# 1798698100.358322
+State Recv-Q Send-Q Local Address:Port   Peer Address:Port Process                                          
+ESTAB 0      363448   192.168.0.1:10001 192.168.3.100:10001 timer:(on,040ms,0) rto:0.22 cwnd:80 reordering:0
+ESTAB 0      392408   192.168.0.1:10000 192.168.3.100:10000 timer:(on,050ms,0) rto:0.22 cwnd:63 reordering:0
+# 1798698100.458310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      1471168   192.168.0.1:10001 192.168.3.100:10001 timer:(on,100ms,0) rto:0.25 cwnd:333 ssthresh:321 reordering:0
+ESTAB 0      932512    192.168.0.1:10000 192.168.3.100:10000 timer:(on,090ms,0) rto:0.24 cwnd:209 reordering:0             
+# 1798698100.558320
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      1404560   192.168.0.1:10001 192.168.3.100:10001 timer:(on,130ms,0) rto:0.26 cwnd:356 ssthresh:321 reordering:0
+ESTAB 0      1494336   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.26 cwnd:239 ssthresh:90 reordering:0 
+# 1798698100.658285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      1172880   192.168.0.1:10001 192.168.3.100:10001 timer:(on,130ms,0) rto:0.26 cwnd:384 ssthresh:321 reordering:0
+ESTAB 0      1122200   192.168.0.1:10000 192.168.3.100:10000 timer:(on,130ms,0) rto:0.26 cwnd:239 ssthresh:90 reordering:0 
+# 1798698100.758308
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      1582664   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:413 ssthresh:321 reordering:0
+ESTAB 0      1336504   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:239 ssthresh:90 reordering:0 
+# 1798698100.858310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      1481304   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:439 ssthresh:321 reordering:0
+ESTAB 0      1482752   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.27 cwnd:239 ssthresh:90 reordering:0 
+# 1798698100.958304
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      1423384   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:465 ssthresh:321 reordering:0
+ESTAB 0      1058488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.28 cwnd:239 ssthresh:90 reordering:0 
+# 1798698101.058316
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2132904   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:493 ssthresh:321 reordering:0
+ESTAB 0      1239488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:239 ssthresh:90 reordering:0 
+# 1798698101.158321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2112632   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:520 ssthresh:321 reordering:0
+ESTAB 0      1437864   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:239 ssthresh:90 reordering:0 
+# 1798698101.258312
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2138696   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:549 ssthresh:321 reordering:0
+ESTAB 0      1068624   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:239 ssthresh:90 reordering:0 
+# 1798698101.358304
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2213992   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:578 ssthresh:321 reordering:0
+ESTAB 0      1290168   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:239 ssthresh:90 reordering:0 
+# 1798698101.458286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2277704   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:607 ssthresh:321 reordering:0
+ESTAB 0      1529088   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:187 ssthresh:90 reordering:0 
+# 1798698101.558316
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2394992   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:637 ssthresh:321 reordering:0
+ESTAB 0      1194600   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:187 ssthresh:90 reordering:0 
+# 1798698101.658325
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2509384   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:669 ssthresh:321 reordering:0
+ESTAB 0      1511712   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:187 ssthresh:90 reordering:0
+# 1798698101.758321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2620880   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:701 ssthresh:321 reordering:0
+ESTAB 0      1246728   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:187 ssthresh:90 reordering:0 
+# 1798698101.858314
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2794640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:733 ssthresh:321 reordering:0
+ESTAB 0      1581216   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:187 ssthresh:90 reordering:0 
+# 1798698101.958328
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3008944   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:766 ssthresh:321 reordering:0
+ESTAB 0      1342296   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:187 ssthresh:90 reordering:0 
+# 1798698102.058327
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3275376   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:800 ssthresh:321 reordering:0
+ESTAB 0      1120752   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:186 ssthresh:90 reordering:0 
+# 1798698102.158309
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3604072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:833 ssthresh:321 reordering:0
+ESTAB 0      1485648   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:186 ssthresh:90 reordering:0 
+# 1798698102.258326
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2602056   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:868 ssthresh:321 reordering:0
+ESTAB 0      1284376   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.32 cwnd:186 ssthresh:90 reordering:0 
+# 1798698102.358305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3259448   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:824 ssthresh:625 reordering:0
+ESTAB 0      1094688   192.168.0.1:10000 192.168.3.100:10000 timer:(on,300ms,0) rto:0.32 cwnd:186 ssthresh:90 reordering:0 
+# 1798698102.458332
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3259448   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:625 ssthresh:625 reordering:0
+ESTAB 0      1582664   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:135 ssthresh:90 reordering:0 
+# 1798698102.558343
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3911048   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:625 ssthresh:625 reordering:0
+ESTAB 0      1148264   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:137 ssthresh:90 reordering:0 
+# 1798698102.658320
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2916272   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:630 ssthresh:625 reordering:0
+ESTAB 0      1537776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.29 cwnd:137 ssthresh:90 reordering:0 
+# 1798698102.758330
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3281168   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:638 ssthresh:625 reordering:0
+ESTAB 0      1340848   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.29 cwnd:137 ssthresh:90 reordering:0 
+# 1798698102.858318
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3647512   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:647 ssthresh:625 reordering:0
+ESTAB 0      1143920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.29 cwnd:137 ssthresh:90 reordering:0 
+# 1798698102.958326
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2652736   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:655 ssthresh:625 reordering:0
+ESTAB 0      1533432   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.29 cwnd:190 ssthresh:90 reordering:0 
+# 1798698103.058293
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3098720   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:663 ssthresh:625 reordering:0
+ESTAB 0      1261208   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.3 cwnd:214 ssthresh:90 reordering:0 
+# 1798698103.158288
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3579456   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:671 ssthresh:625 reordering:0
+ESTAB 0      1540672   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.3 cwnd:214 ssthresh:90 reordering:0 
+# 1798698103.258306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2688936   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:678 ssthresh:625 reordering:0
+ESTAB 0      1233696   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.3 cwnd:217 ssthresh:90 reordering:0 
+# 1798698103.358290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3172568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:686 ssthresh:625 reordering:0
+ESTAB 0      1505920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:193 ssthresh:90 reordering:0 
+# 1798698103.458300
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3628688   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:693 ssthresh:625 reordering:0
+ESTAB 0      1229352   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698103.558313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2661424   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:701 ssthresh:625 reordering:0
+ESTAB 0      1581216   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698103.658312
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3058176   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:708 ssthresh:625 reordering:0
+ESTAB 0      1361120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698103.758319
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3444792   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:715 ssthresh:625 reordering:0
+ESTAB 0      1141024   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698103.858303
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3837200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:722 ssthresh:625 reordering:0
+ESTAB 0      1514608   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698103.958310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2852560   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:729 ssthresh:625 reordering:0
+ESTAB 0      1297408   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698104.058310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3237728   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:736 ssthresh:625 reordering:0
+ESTAB 0      1087448   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:168 ssthresh:90 reordering:0 
+# 1798698104.158286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3651856   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:742 ssthresh:625 reordering:0
+ESTAB 0      1442208   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:168 ssthresh:90 reordering:0 
+# 1798698104.258315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2670112   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:748 ssthresh:625 reordering:0
+ESTAB 0      1216320   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.358319
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3040800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:754 ssthresh:625 reordering:0
+ESTAB 0      1023736   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.458299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3434656   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:760 ssthresh:625 reordering:0
+ESTAB 0      1394424   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.558310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3816928   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:765 ssthresh:625 reordering:0
+ESTAB 0      1180120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.658298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2855456   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:771 ssthresh:625 reordering:0
+ESTAB 0      1539224   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.758277
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3252208   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:776 ssthresh:625 reordering:0
+ESTAB 0      1311888   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.858301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3602624   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:781 ssthresh:625 reordering:0
+ESTAB 0      1126544   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:159 ssthresh:90 reordering:0 
+# 1798698104.958298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3954488   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:787 ssthresh:625 reordering:0
+ESTAB 0      1537776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.058292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2956816   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:791 ssthresh:625 reordering:0
+ESTAB 0      1335056   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.158292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3347776   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:796 ssthresh:625 reordering:0
+ESTAB 0      1129440   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.258265
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3701088   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:801 ssthresh:625 reordering:0
+ESTAB 0      1533432   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.358298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2710656   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:805 ssthresh:625 reordering:0
+ESTAB 0      1319128   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:39 ssthresh:90 reordering:0  
+# 1798698105.458319
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2940888   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:810 ssthresh:625 reordering:0
+ESTAB 0      1268448   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:39 ssthresh:90 reordering:0  
+# 1798698105.558270
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3166776   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:814 ssthresh:625 reordering:0
+ESTAB 0      1211976   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.658299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3473752   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:818 ssthresh:625 reordering:0
+ESTAB 0      1090344   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.3 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.758289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3812584   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:821 ssthresh:625 reordering:0
+ESTAB 0      1497232   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.858315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2810568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:825 ssthresh:625 reordering:0
+ESTAB 0      1311888   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698105.958279
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3213112   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.31 cwnd:829 ssthresh:625 reordering:0
+ESTAB 0      1080208   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.31 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.058291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3611312   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:832 ssthresh:625 reordering:0
+ESTAB 0      1434968   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.158296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3973312   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:835 ssthresh:625 reordering:0
+ESTAB 0      1252520   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:159 ssthresh:90 reordering:0 
+# 1798698106.258338
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2930752   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:839 ssthresh:625 reordering:0
+ESTAB 0      1091792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.358311
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3276824   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:842 ssthresh:625 reordering:0
+ESTAB 0      1504472   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.458302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3631584   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:845 ssthresh:625 reordering:0
+ESTAB 0      1327816   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.558314
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2662872   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:848 ssthresh:625 reordering:0
+ESTAB 0      1096136   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.658298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3066864   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.32 cwnd:851 ssthresh:625 reordering:0
+ESTAB 0      1450896   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.758310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3405696   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:854 ssthresh:625 reordering:0
+ESTAB 0      1291616   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.858289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3738736   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:856 ssthresh:625 reordering:0
+ESTAB 0      1132336   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698106.958300
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2699072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:859 ssthresh:625 reordering:0
+ESTAB 0      1559496   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.058284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3087136   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.32 cwnd:861 ssthresh:625 reordering:0
+ESTAB 0      1342296   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.158273
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3492576   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:863 ssthresh:625 reordering:0
+ESTAB 0      1110616   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.258298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3848784   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:865 ssthresh:625 reordering:0
+ESTAB 0      1511712   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.358276
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2814912   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:867 ssthresh:625 reordering:0
+ESTAB 0      1352432   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.458295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3143608   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:869 ssthresh:625 reordering:0
+ESTAB 0      1196048   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.558312
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3512848   192.168.0.1:10001 192.168.3.100:10001 timer:(on,250ms,0) rto:0.32 cwnd:871 ssthresh:625 reordering:0
+ESTAB 0      1588456   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.658321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3916840   192.168.0.1:10001 192.168.3.100:10001 timer:(on,250ms,0) rto:0.32 cwnd:872 ssthresh:625 reordering:0
+ESTAB 0      1356776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.32 cwnd:160 ssthresh:90 reordering:0 
+# 1798698107.758298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2914824   192.168.0.1:10001 192.168.3.100:10001 timer:(on,250ms,0) rto:0.32 cwnd:874 ssthresh:625 reordering:0
+ESTAB 0      1159848   192.168.0.1:10000 192.168.3.100:10000 timer:(on,250ms,0) rto:0.32 cwnd:182 ssthresh:90 reordering:0 
+# 1798698107.858294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3779280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:755 ssthresh:612 reordering:0
+ESTAB 0      1600040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:184 ssthresh:90 reordering:0 
+# 1798698107.958299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3331848   192.168.0.1:10001 192.168.3.100:10001 timer:(on,310ms,0) rto:0.31 cwnd:612 ssthresh:612 reordering:0
+ESTAB 0      1600040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,310ms,0) rto:0.31 cwnd:185 ssthresh:90 reordering:0 
+# 1798698108.058353
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3242072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:614 ssthresh:612 reordering:0
+ESTAB 0      1097584   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:198 ssthresh:90 reordering:0 
+# 1798698108.158294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3705432   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:618 ssthresh:612 reordering:0
+ESTAB 0      1387184   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:200 ssthresh:90 reordering:0 
+# 1798698108.258298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2806224   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:623 ssthresh:612 reordering:0
+ESTAB 0      1094688   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:202 ssthresh:90 reordering:0 
+# 1798698108.358299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3272480   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:629 ssthresh:612 reordering:0
+ESTAB 0      1385736   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:180 ssthresh:90 reordering:0 
+# 1798698108.458237
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3718464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:634 ssthresh:612 reordering:0
+ESTAB 0      1113512   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:130 ssthresh:90 reordering:0  
+# 1798698108.558291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2775816   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:639 ssthresh:612 reordering:0
+ESTAB 0      1443656   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698108.658322
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3145056   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:644 ssthresh:612 reordering:0
+ESTAB 0      1248176   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698108.758303
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3537464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:648 ssthresh:612 reordering:0
+ESTAB 0      1033872   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698108.858298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3924080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:653 ssthresh:612 reordering:0
+ESTAB 0      1411800   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698108.958309
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2935096   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:657 ssthresh:612 reordering:0
+ESTAB 0      1203288   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698109.058322
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3305784   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:661 ssthresh:612 reordering:0
+ESTAB 0      1578320   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698109.158318
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3690952   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:665 ssthresh:612 reordering:0
+ESTAB 0      1369808   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698109.258320
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2704864   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:669 ssthresh:612 reordering:0
+ESTAB 0      1167088   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698109.358326
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3078448   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:673 ssthresh:612 reordering:0
+ESTAB 0      1550808   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:136 ssthresh:90 reordering:0 
+# 1798698109.458327
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3449136   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:677 ssthresh:612 reordering:0
+ESTAB 0      1348088   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698109.558282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3796656   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:680 ssthresh:612 reordering:0
+ESTAB 0      1180120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698109.658333
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2762784   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:684 ssthresh:612 reordering:0
+ESTAB 0      1598592   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698109.758324
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3100168   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:687 ssthresh:612 reordering:0
+ESTAB 0      1442208   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698109.858320
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3430312   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:690 ssthresh:612 reordering:0
+ESTAB 0      1282928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698109.958316
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3767696   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:693 ssthresh:612 reordering:0
+ESTAB 0      1117856   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698110.058325
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2726584   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:696 ssthresh:612 reordering:0
+ESTAB 0      1542120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698110.158310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3066864   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:699 ssthresh:612 reordering:0
+ESTAB 0      1385736   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:108 ssthresh:90 reordering:0 
+# 1798698110.258312
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3402800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:702 ssthresh:612 reordering:0
+ESTAB 0      1223560   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:110 ssthresh:90 reordering:0 
+# 1798698110.358317
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3731496   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:705 ssthresh:612 reordering:0
+ESTAB 0      1055592   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.29 cwnd:226 ssthresh:90 reordering:0 
+# 1798698110.458313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2797536   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:707 ssthresh:612 reordering:0
+ESTAB 0      2231368   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:379 ssthresh:90 reordering:0 
+# 1798698110.558321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3256552   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:710 ssthresh:612 reordering:0
+ESTAB 0      1947560   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:379 ssthresh:90 reordering:0 
+# 1798698110.658321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3728600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:712 ssthresh:612 reordering:0
+ESTAB 0      1655064   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698110.758291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2826496   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:714 ssthresh:612 reordering:0
+ESTAB 0      2271912   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698110.858284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3295648   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:716 ssthresh:612 reordering:0
+ESTAB 0      1976520   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698110.958296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3764800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:718 ssthresh:612 reordering:0
+ESTAB 0      1678232   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698111.058282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2867040   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:719 ssthresh:612 reordering:0
+ESTAB 0      2295080   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698111.158322
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3330400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:721 ssthresh:612 reordering:0
+ESTAB 0      1996792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698111.258282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3808240   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:723 ssthresh:612 reordering:0
+ESTAB 0      1701400   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698111.358287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2901792   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:725 ssthresh:612 reordering:0
+ESTAB 0      2315352   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698111.458297
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3373840   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:726 ssthresh:612 reordering:0
+ESTAB 0      2017064   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:386 ssthresh:90 reordering:0 
+# 1798698111.558286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3842992   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:728 ssthresh:612 reordering:0
+ESTAB 0      2699072   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:429 ssthresh:90 reordering:0 
+# 1798698111.658295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2984328   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:730 ssthresh:612 reordering:0
+ESTAB 0      2357344   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.32 cwnd:481 ssthresh:90 reordering:0 
+# 1798698111.758278
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3848784   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:655 ssthresh:511 reordering:0
+ESTAB 0      3229040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:518 ssthresh:90 reordering:0 
+# 1798698111.858284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3695296   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:511 ssthresh:511 reordering:0
+ESTAB 0      3229040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:325 ssthresh:90 reordering:0 
+# 1798698111.958288
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3861816   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:511 ssthresh:511 reordering:0
+ESTAB 0      2325488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.058301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3069760   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:514 ssthresh:511 reordering:0
+ESTAB 0      3158088   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.158255
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3643168   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:519 ssthresh:511 reordering:0
+ESTAB 0      2758440   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.258268
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2856904   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:523 ssthresh:511 reordering:0
+ESTAB 0      2358792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.358285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3418728   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:528 ssthresh:511 reordering:0
+ESTAB 0      3197184   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.458285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3992136   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:532 ssthresh:511 reordering:0
+ESTAB 0      2794640   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.558289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3204424   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:536 ssthresh:511 reordering:0
+ESTAB 0      2397888   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.658320
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3772040   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:540 ssthresh:511 reordering:0
+ESTAB 0      3236280   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.758313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2979984   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:544 ssthresh:511 reordering:0
+ESTAB 0      2836632   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.858310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3547600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:548 ssthresh:511 reordering:0
+ESTAB 0      2438432   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.29 cwnd:277 ssthresh:90 reordering:0 
+# 1798698112.958298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2755544   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:552 ssthresh:511 reordering:0
+ESTAB 0      3273928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.058311
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3327504   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:556 ssthresh:511 reordering:0
+ESTAB 0      2878624   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.158307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3902360   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:559 ssthresh:511 reordering:0
+ESTAB 0      2480424   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.258296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3098720   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:562 ssthresh:511 reordering:0
+ESTAB 0      3317368   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.358314
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3670680   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:566 ssthresh:511 reordering:0
+ESTAB 0      2922064   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.458307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2867040   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:569 ssthresh:511 reordering:0
+ESTAB 0      2529656   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.558318
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3425968   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:572 ssthresh:511 reordering:0
+ESTAB 0      3372392   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.658319
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3990688   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:575 ssthresh:511 reordering:0
+ESTAB 0      2985776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:127 ssthresh:90 reordering:0 
+# 1798698113.758307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3037904   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:578 ssthresh:511 reordering:0
+ESTAB 0      2738168   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:119 ssthresh:90 reordering:0 
+# 1798698113.858286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3439000   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:581 ssthresh:511 reordering:0
+ESTAB 0      2516624   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:277 ssthresh:90 reordering:0 
+# 1798698113.958314
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3831408   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:583 ssthresh:511 reordering:0
+ESTAB 0      2293632   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.058333
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3006048   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:585 ssthresh:511 reordering:0
+ESTAB 0      3160984   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.158276
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3572216   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:588 ssthresh:511 reordering:0
+ESTAB 0      2777264   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.258283
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2758440   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:590 ssthresh:511 reordering:0
+ESTAB 0      2393544   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.358291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3313024   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:592 ssthresh:511 reordering:0
+ESTAB 0      3247864   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.458296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3860368   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:594 ssthresh:511 reordering:0
+ESTAB 0      2868488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.558309
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3043696   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:596 ssthresh:511 reordering:0
+ESTAB 0      2490560   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.658333
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3596832   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:598 ssthresh:511 reordering:0
+ESTAB 0      3344880   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.758332
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2783056   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:599 ssthresh:511 reordering:0
+ESTAB 0      2964056   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.858289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3336192   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:601 ssthresh:511 reordering:0
+ESTAB 0      2591920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698114.958302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3884984   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:603 ssthresh:511 reordering:0
+ESTAB 0      3454928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.058313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3059624   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:604 ssthresh:511 reordering:0
+ESTAB 0      3075552   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.158282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3612760   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:606 ssthresh:511 reordering:0
+ESTAB 0      2700520   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.258314
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2794640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:607 ssthresh:511 reordering:0
+ESTAB 0      2325488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.358281
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3353568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:608 ssthresh:511 reordering:0
+ESTAB 0      3182704   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.458292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3899464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:609 ssthresh:511 reordering:0
+ESTAB 0      2804776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.558290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3081344   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:610 ssthresh:511 reordering:0
+ESTAB 0      2429744   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.658305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3627240   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:611 ssthresh:511 reordering:0
+ESTAB 0      3297096   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.758298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2801880   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:612 ssthresh:511 reordering:0
+ESTAB 0      2922064   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.858292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3353568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:613 ssthresh:511 reordering:0
+ESTAB 0      2549928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698115.958301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3896568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:614 ssthresh:511 reordering:0
+ESTAB 0      3415832   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:277 ssthresh:90 reordering:0 
+# 1798698116.058302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3071208   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:615 ssthresh:511 reordering:0
+ESTAB 0      3043696   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:325 ssthresh:90 reordering:0 
+# 1798698116.158297
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3621448   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.3 cwnd:616 ssthresh:511 reordering:0
+ESTAB 0      2661424   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:325 ssthresh:90 reordering:0 
+# 1798698116.258307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2832288   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:617 ssthresh:511 reordering:0
+ESTAB 0      3492576   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:325 ssthresh:90 reordering:0 
+# 1798698116.358295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3395560   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:617 ssthresh:511 reordering:0
+ESTAB 0      3101616   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:325 ssthresh:90 reordering:0 
+# 1798698116.458316
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3966072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:618 ssthresh:511 reordering:0
+ESTAB 0      2699072   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:325 ssthresh:90 reordering:0 
+# 1798698116.558286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3188496   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:618 ssthresh:511 reordering:0
+ESTAB 0      3522984   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:328 ssthresh:90 reordering:0 
+# 1798698116.658307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3774936   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:618 ssthresh:511 reordering:0
+ESTAB 0      3101616   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:332 ssthresh:90 reordering:0 
+# 1798698116.758304
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3001704   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:619 ssthresh:511 reordering:0
+ESTAB 0      2690384   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:338 ssthresh:90 reordering:0 
+# 1798698116.858314
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3614208   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:619 ssthresh:511 reordering:0
+ESTAB 0      3504160   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:349 ssthresh:90 reordering:0 
+# 1798698116.958323
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2835184   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:619 ssthresh:511 reordering:0
+ESTAB 0      3071208   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:368 ssthresh:90 reordering:0 
+# 1798698117.058322
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3441896   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:620 ssthresh:511 reordering:0
+ESTAB 0      2636808   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.31 cwnd:398 ssthresh:90 reordering:0 
+# 1798698117.158315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2704864   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:620 ssthresh:511 reordering:0
+ESTAB 0      3418728   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.32 cwnd:451 ssthresh:90 reordering:0 
+# 1798698117.258283
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3606968   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:560 ssthresh:434 reordering:0
+ESTAB 0      3077000   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:563 ssthresh:90 reordering:0 
+# 1798698117.358297
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3543256   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:434 ssthresh:434 reordering:0
+ESTAB 0      2974192   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:446 ssthresh:90 reordering:0 
+# 1798698117.458327
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3867608   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:434 ssthresh:434 reordering:0
+ESTAB 0      3155192   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:446 ssthresh:90 reordering:0 
+# 1798698117.558311
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3185600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:439 ssthresh:434 reordering:0
+ESTAB 0      2646944   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698117.658315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3874848   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:434 reordering:0
+ESTAB 0      3498368   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698117.758313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3197184   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:451 ssthresh:434 reordering:0
+ESTAB 0      2985776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698117.858280
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3882088   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:458 ssthresh:434 reordering:0
+ESTAB 0      3841544   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698117.958304
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3200080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:464 ssthresh:434 reordering:0
+ESTAB 0      3321712   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.058299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3895120   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:470 ssthresh:434 reordering:0
+ESTAB 0      2807672   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.158298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3207320   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:476 ssthresh:434 reordering:0
+ESTAB 0      3656200   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.258296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3899464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:482 ssthresh:434 reordering:0
+ESTAB 0      3146504   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.358305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3221800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:488 ssthresh:434 reordering:0
+ESTAB 0      2625224   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.458294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3911048   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:494 ssthresh:434 reordering:0
+ESTAB 0      3480992   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.558289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3226144   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:499 ssthresh:434 reordering:0
+ESTAB 0      2961160   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.658312
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3921184   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:504 ssthresh:434 reordering:0
+ESTAB 0      3814032   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.758306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3236280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:509 ssthresh:434 reordering:0
+ESTAB 0      3298544   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698118.858279
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3924080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:514 ssthresh:434 reordering:0
+ESTAB 0      2790296   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:147 ssthresh:90 reordering:0 
+# 1798698118.958305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3189944   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:519 ssthresh:434 reordering:0
+ESTAB 0      3696744   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:147 ssthresh:90 reordering:0 
+# 1798698119.058315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3572216   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:525 ssthresh:434 reordering:0
+ESTAB 0      3483888   192.168.0.1:10000 192.168.3.100:10000 timer:(on,130ms,0) rto:0.28 cwnd:146 ssthresh:90 reordering:0 
+# 1798698119.158299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      4006616   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:530 ssthresh:434 reordering:0
+ESTAB 0      3224696   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.28 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.258282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3237728   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:534 ssthresh:434 reordering:0
+ESTAB 0      2806224   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.358313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3906704   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:537 ssthresh:434 reordering:0
+ESTAB 0      3675024   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.458302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3205872   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:541 ssthresh:434 reordering:0
+ESTAB 0      3175464   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.558289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3873400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:545 ssthresh:434 reordering:0
+ESTAB 0      2684592   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.658315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3168224   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:549 ssthresh:434 reordering:0
+ESTAB 0      3562080   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.758306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3837200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:552 ssthresh:434 reordering:0
+ESTAB 0      3066864   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.858330
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3121888   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:556 ssthresh:434 reordering:0
+ESTAB 0      2584680   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698119.958321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3779280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:559 ssthresh:434 reordering:0
+ESTAB 0      3470856   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.058305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3062520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:563 ssthresh:434 reordering:0
+ESTAB 0      2990120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.158304
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3715568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:566 ssthresh:434 reordering:0
+ESTAB 0      3879192   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.258307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2998808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:570 ssthresh:434 reordering:0
+ESTAB 0      3392664   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.358299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3656200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:573 ssthresh:434 reordering:0
+ESTAB 0      2914824   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.458301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2943784   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:576 ssthresh:434 reordering:0
+ESTAB 0      3809688   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.558308
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3591040   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:578 ssthresh:434 reordering:0
+ESTAB 0      3327504   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.658291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2859800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:581 ssthresh:434 reordering:0
+ESTAB 0      2858352   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.758292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3508504   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:583 ssthresh:434 reordering:0
+ESTAB 0      3753216   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.858291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2772920   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:586 ssthresh:434 reordering:0
+ESTAB 0      3284064   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698120.958290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3424520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:588 ssthresh:434 reordering:0
+ESTAB 0      2823600   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.058289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2700520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:591 ssthresh:434 reordering:0
+ESTAB 0      3709776   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.158310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3330400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:593 ssthresh:434 reordering:0
+ESTAB 0      3249312   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.258275
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2613640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:594 ssthresh:434 reordering:0
+ESTAB 0      2771472   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.358284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3258000   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:596 ssthresh:434 reordering:0
+ESTAB 0      3679368   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.458264
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3887880   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:598 ssthresh:434 reordering:0
+ESTAB 0      3216008   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.558287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3149400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:599 ssthresh:434 reordering:0
+ESTAB 0      2758440   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.658278
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3786520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:601 ssthresh:434 reordering:0
+ESTAB 0      3657648   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:380 ssthresh:90 reordering:0 
+# 1798698121.758284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3063968   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:603 ssthresh:434 reordering:0
+ESTAB 0      3192840   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.31 cwnd:446 ssthresh:90 reordering:0 
+# 1798698121.858310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3737288   192.168.0.1:10001 192.168.3.100:10001 timer:(on,250ms,0) rto:0.32 cwnd:604 ssthresh:434 reordering:0
+ESTAB 0      2688936   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.32 cwnd:446 ssthresh:90 reordering:0 
+# 1798698121.958294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3686608   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:465 ssthresh:422 reordering:0
+ESTAB 0      2646944   192.168.0.1:10000 192.168.3.100:10000 timer:(on,320ms,0) rto:0.32 cwnd:444 ssthresh:90 reordering:0 
+# 1798698122.058287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3842992   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:422 ssthresh:422 reordering:0
+ESTAB 0      2988672   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.158303
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3188496   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:426 ssthresh:422 reordering:0
+ESTAB 0      3818376   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.258285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3844440   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:429 ssthresh:422 reordering:0
+ESTAB 0      3331848   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.358295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3113200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:433 ssthresh:422 reordering:0
+ESTAB 0      2877176   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.458284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3740184   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:437 ssthresh:422 reordering:0
+ESTAB 0      3787968   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.558306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2994464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:422 reordering:0
+ESTAB 0      3336192   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.658298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3625792   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:445 ssthresh:422 reordering:0
+ESTAB 0      2884416   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.758288
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2880072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:448 ssthresh:422 reordering:0
+ESTAB 0      3805344   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.858315
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3501264   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:452 ssthresh:422 reordering:0
+ESTAB 0      3344880   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698122.958283
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2759888   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:455 ssthresh:422 reordering:0
+ESTAB 0      2897448   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.058289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3379632   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:459 ssthresh:422 reordering:0
+ESTAB 0      3809688   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.158266
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3021848   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:462 ssthresh:422 reordering:0
+ESTAB 0      3362256   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.258262
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3269584   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:465 ssthresh:422 reordering:0
+ESTAB 0      2906136   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.358293
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3890776   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:468 ssthresh:422 reordering:0
+ESTAB 0      3822720   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.458266
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3149400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:471 ssthresh:422 reordering:0
+ESTAB 0      3375288   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.558279
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3770592   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:474 ssthresh:422 reordering:0
+ESTAB 0      2923512   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.658237
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3029216   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:476 ssthresh:422 reordering:0
+ESTAB 0      3835752   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.758321
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3653304   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:478 ssthresh:422 reordering:0
+ESTAB 0      3383976   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.858286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2913376   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:481 ssthresh:422 reordering:0
+ESTAB 0      2933648   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698123.958274
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3541808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:483 ssthresh:422 reordering:0
+ESTAB 0      3848784   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698124.058303
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2798984   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:485 ssthresh:422 reordering:0
+ESTAB 0      3392664   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:441 ssthresh:90 reordering:0 
+# 1798698124.158296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3427416   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:487 ssthresh:422 reordering:0
+ESTAB 0      2940888   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:128 ssthresh:90 reordering:0 
+# 1798698124.258282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3898016   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:489 ssthresh:422 reordering:0
+ESTAB 0      2635360   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:128 ssthresh:90 reordering:0 
+# 1798698124.358313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2977088   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:491 ssthresh:422 reordering:0
+ESTAB 0      3722808   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:121 ssthresh:90 reordering:0 
+# 1798698124.458323
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3327504   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:493 ssthresh:422 reordering:0
+ESTAB 0      3544704   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:380 ssthresh:90 reordering:0 
+# 1798698124.558241
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3922632   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:494 ssthresh:422 reordering:0
+ESTAB 0      3127680   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698124.658279
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3214560   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:496 ssthresh:422 reordering:0
+ESTAB 0      2649840   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.29 cwnd:380 ssthresh:90 reordering:0 
+# 1798698124.758271
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3876296   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:497 ssthresh:422 reordering:0
+ESTAB 0      3518640   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698124.858305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3185600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:499 ssthresh:422 reordering:0
+ESTAB 0      3014736   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698124.958284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3873400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:500 ssthresh:422 reordering:0
+ESTAB 0      3876296   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.058316
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3185600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:501 ssthresh:422 reordering:0
+ESTAB 0      3359360   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.158298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3873400   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:502 ssthresh:422 reordering:0
+ESTAB 0      2846768   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.258239
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3189944   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:503 ssthresh:422 reordering:0
+ESTAB 0      3701088   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.358277
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3880640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:504 ssthresh:422 reordering:0
+ESTAB 0      3189944   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.458286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3200080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:505 ssthresh:422 reordering:0
+ESTAB 0      2677352   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.558366
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3880640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:506 ssthresh:422 reordering:0
+ESTAB 0      3531672   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.658305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3192840   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:507 ssthresh:422 reordering:0
+ESTAB 0      3019080   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.758301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3880640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:508 ssthresh:422 reordering:0
+ESTAB 0      3874848   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.858302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3200080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:509 ssthresh:422 reordering:0
+ESTAB 0      3362256   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698125.958290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3887880   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:509 ssthresh:422 reordering:0
+ESTAB 0      2854008   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.058285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3192840   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:510 ssthresh:422 reordering:0
+ESTAB 0      3705432   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.158291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3880640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:511 ssthresh:422 reordering:0
+ESTAB 0      3201528   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.258313
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3194288   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:511 ssthresh:422 reordering:0
+ESTAB 0      2688936   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.358293
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3874848   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:511 ssthresh:422 reordering:0
+ESTAB 0      3549048   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.458290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3185600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:512 ssthresh:422 reordering:0
+ESTAB 0      3040800   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.558301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3870504   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:512 ssthresh:422 reordering:0
+ESTAB 0      3900912   192.168.0.1:10000 192.168.3.100:10000 timer:(on,210ms,0) rto:0.3 cwnd:380 ssthresh:90 reordering:0 
+# 1798698126.658298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3178360   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:512 ssthresh:422 reordering:0
+ESTAB 0      3392664   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:446 ssthresh:90 reordering:0 
+# 1798698126.758291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3866160   192.168.0.1:10001 192.168.3.100:10001 timer:(on,210ms,0) rto:0.3 cwnd:512 ssthresh:422 reordering:0
+ESTAB 0      2880072   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:446 ssthresh:90 reordering:0 
+# 1798698126.858268
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3200080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3721360   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:446 ssthresh:90 reordering:0 
+# 1798698126.958274
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3903808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3191392   192.168.0.1:10000 192.168.3.100:10000 timer:(on,220ms,0) rto:0.31 cwnd:446 ssthresh:90 reordering:0 
+# 1798698127.058287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3236280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,220ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      2665768   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:446 ssthresh:90 reordering:0 
+# 1798698127.158270
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3964624   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3475200   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:448 ssthresh:90 reordering:0 
+# 1798698127.258266
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3323160   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      2926408   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.31 cwnd:450 ssthresh:90 reordering:0 
+# 1798698127.358290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2671560   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3750320   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:453 ssthresh:90 reordering:0 
+# 1798698127.458290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3410040   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3181256   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:460 ssthresh:90 reordering:0 
+# 1798698127.558290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2780160   192.168.0.1:10001 192.168.3.100:10001 timer:(on,230ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      2613640   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:473 ssthresh:90 reordering:0 
+# 1798698127.658302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3533120   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.31 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3401352   192.168.0.1:10000 192.168.3.100:10000 timer:(on,230ms,0) rto:0.31 cwnd:498 ssthresh:90 reordering:0 
+# 1798698127.758305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2932200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      2803328   192.168.0.1:10000 192.168.3.100:10000 timer:(on,240ms,0) rto:0.32 cwnd:560 ssthresh:387 reordering:0
+# 1798698127.858298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3706880   192.168.0.1:10001 192.168.3.100:10001 timer:(on,240ms,0) rto:0.32 cwnd:513 ssthresh:422 reordering:0
+ESTAB 0      3576560   192.168.0.1:10000 192.168.3.100:10000 timer:(on,250ms,0) rto:0.32 cwnd:670 ssthresh:387 reordering:0
+# 1798698127.958297
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3673576   192.168.0.1:10001 192.168.3.100:10001 timer:(on,320ms,0) rto:0.32 cwnd:359 ssthresh:359 reordering:0
+ESTAB 0      3546152   192.168.0.1:10000 192.168.3.100:10000 timer:(on,010ms,0) rto:0.32 cwnd:540 ssthresh:387 reordering:0
+# 1798698128.058259
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3058176   192.168.0.1:10001 192.168.3.100:10001 timer:(on,300ms,0) rto:0.3 cwnd:359 ssthresh:359 reordering:0
+ESTAB 0      4593056   192.168.0.1:10000 192.168.3.100:10000 timer:(on,300ms,0) rto:0.3 cwnd:540 ssthresh:387 reordering:0
+# 1798698128.158287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3618552   192.168.0.1:10001 192.168.3.100:10001 timer:(on,290ms,0) rto:0.29 cwnd:275 ssthresh:251 reordering:0
+ESTAB 0      3205872   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:540 ssthresh:387 reordering:0
+# 1798698128.258284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3137816   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:253 ssthresh:251 reordering:0
+ESTAB 0      4122456   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.358307
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3987792   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:256 ssthresh:251 reordering:0
+ESTAB 0      3444792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.458310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3467960   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:259 ssthresh:251 reordering:0
+ESTAB 0      4396128   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.558298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2953920   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:261 ssthresh:251 reordering:0
+ESTAB 0      3730048   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.658290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3792312   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:264 ssthresh:251 reordering:0
+ESTAB 0      4678488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.758305
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3269584   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:267 ssthresh:251 reordering:0
+ESTAB 0      4003720   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.858280
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2749752   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:270 ssthresh:251 reordering:0
+ESTAB 0      3331848   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698128.958293
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3592488   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:272 ssthresh:251 reordering:0
+ESTAB 0      4288976   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698129.058289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3074104   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:274 ssthresh:251 reordering:0
+ESTAB 0      3617104   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698129.158291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3916840   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:276 ssthresh:251 reordering:0
+ESTAB 0      4571336   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698129.258285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3398456   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:278 ssthresh:251 reordering:0
+ESTAB 0      3896568   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698129.358262
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2874280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:280 ssthresh:251 reordering:0
+ESTAB 0      3221800   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:460 ssthresh:387 reordering:0
+# 1798698129.458274
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3721360   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:282 ssthresh:251 reordering:0
+ESTAB 0      4178928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:163 ssthresh:387 reordering:0
+# 1798698129.558252
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2930752   192.168.0.1:10001 192.168.3.100:10001 timer:(on,090ms,0) rto:0.24 cwnd:284 ssthresh:251 reordering:0
+ESTAB 0      3786520   192.168.0.1:10000 192.168.3.100:10000 timer:(on,090ms,0) rto:0.24 cwnd:106 ssthresh:387 reordering:0
+# 1798698129.658301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3443344   192.168.0.1:10001 192.168.3.100:10001 timer:(on,090ms,0) rto:0.24 cwnd:286 ssthresh:251 reordering:0
+ESTAB 0      3430312   192.168.0.1:10000 192.168.3.100:10000 timer:(on,090ms,0) rto:0.24 cwnd:437 ssthresh:387 reordering:0
+# 1798698129.758288
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2700520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,120ms,0) rto:0.26 cwnd:288 ssthresh:251 reordering:0
+ESTAB 0      4607536   192.168.0.1:10000 192.168.3.100:10000 timer:(on,130ms,0) rto:0.26 cwnd:437 ssthresh:387 reordering:0
+# 1798698129.858267
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3504160   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:289 ssthresh:251 reordering:0
+ESTAB 0      3976208   192.168.0.1:10000 192.168.3.100:10000 timer:(on,140ms,0) rto:0.27 cwnd:438 ssthresh:387 reordering:0
+# 1798698129.958294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2962608   192.168.0.1:10001 192.168.3.100:10001 timer:(on,150ms,0) rto:0.27 cwnd:290 ssthresh:251 reordering:0
+ESTAB 0      3321712   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.058277
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3809688   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:291 ssthresh:251 reordering:0
+ESTAB 0      4278840   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.28 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.158299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3291304   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:293 ssthresh:251 reordering:0
+ESTAB 0      3601176   192.168.0.1:10000 192.168.3.100:10000 timer:(on,160ms,0) rto:0.28 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.258290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2783056   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:294 ssthresh:251 reordering:0
+ESTAB 0      4549616   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.358309
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3644616   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:295 ssthresh:251 reordering:0
+ESTAB 0      3863264   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.458292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3133472   192.168.0.1:10001 192.168.3.100:10001 timer:(on,160ms,0) rto:0.28 cwnd:296 ssthresh:251 reordering:0
+ESTAB 0      3168224   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.558336
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3992136   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:297 ssthresh:251 reordering:0
+ESTAB 0      4107976   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:438 ssthresh:387 reordering:0
+# 1798698130.658334
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3483888   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:298 ssthresh:251 reordering:0
+ESTAB 0      3424520   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698130.758294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2977088   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:299 ssthresh:251 reordering:0
+ESTAB 0      4364272   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698130.858267
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3837200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:300 ssthresh:251 reordering:0
+ESTAB 0      3677920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698130.958306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3336192   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:300 ssthresh:251 reordering:0
+ESTAB 0      4617672   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.058284
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2829392   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:301 ssthresh:251 reordering:0
+ESTAB 0      3925528   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.158258
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3690952   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:302 ssthresh:251 reordering:0
+ESTAB 0      3236280   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.258301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3179808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:302 ssthresh:251 reordering:0
+ESTAB 0      4181824   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.358310
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2678800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:303 ssthresh:251 reordering:0
+ESTAB 0      3492576   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.458288
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3541808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:303 ssthresh:251 reordering:0
+ESTAB 0      4432328   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.558253
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3030664   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:303 ssthresh:251 reordering:0
+ESTAB 0      3737288   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.658295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3893672   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:304 ssthresh:251 reordering:0
+ESTAB 0      3048040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.758240
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3389768   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:304 ssthresh:251 reordering:0
+ESTAB 0      3987792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.858280
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2888760   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:304 ssthresh:251 reordering:0
+ESTAB 0      3304336   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:436 ssthresh:387 reordering:0
+# 1798698131.958243
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3747424   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4238296   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:435 ssthresh:387 reordering:0
+# 1798698132.058288
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3242072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3549048   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:435 ssthresh:387 reordering:0
+# 1798698132.158306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2736720   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4483008   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:490 ssthresh:387 reordering:0
+# 1798698132.258302
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3631584   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3766248   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:519 ssthresh:387 reordering:0
+# 1798698132.358254
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3184152   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4646632   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:479 ssthresh:387 reordering:0
+# 1798698132.458294
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2719344   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3913944   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:485 ssthresh:387 reordering:0
+# 1798698132.558218
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3605520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3201528   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:540 ssthresh:387 reordering:0
+# 1798698132.658273
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3160984   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4087704   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:541 ssthresh:387 reordering:0
+# 1798698132.758295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2723688   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3315920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:544 ssthresh:387 reordering:0
+# 1798698132.858301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3661992   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4181824   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:549 ssthresh:387 reordering:0
+# 1798698132.958298
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3236280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3411488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:551 ssthresh:387 reordering:0
+# 1798698133.058290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2810568   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4268704   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:551 ssthresh:387 reordering:0
+# 1798698133.158278
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3753216   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3508504   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:551 ssthresh:387 reordering:0
+# 1798698133.258282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3327504   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4367168   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:491 ssthresh:387 reordering:0
+# 1798698133.358261
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2871384   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3625792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:491 ssthresh:387 reordering:0
+# 1798698133.458261
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3770592   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4530792   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:489 ssthresh:387 reordering:0
+# 1798698133.558295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3275376   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3829960   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:489 ssthresh:387 reordering:0
+# 1798698133.658233
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2784504   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3123336   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:489 ssthresh:387 reordering:0
+# 1798698133.758265
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3650408   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4057296   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:489 ssthresh:387 reordering:0
+# 1798698133.858266
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3156640   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3356464   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:489 ssthresh:387 reordering:0
+# 1798698133.958283
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2654184   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4296216   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:482 ssthresh:387 reordering:0
+# 1798698134.058303
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3520088   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3601176   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:482 ssthresh:387 reordering:0
+# 1798698134.158290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3023424   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4540928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:482 ssthresh:387 reordering:0
+# 1798698134.258286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3889328   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3840096   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:482 ssthresh:387 reordering:0
+# 1798698134.358280
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3389768   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3145056   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:481 ssthresh:387 reordering:0
+# 1798698134.458252
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2885864   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4081912   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:481 ssthresh:387 reordering:0
+# 1798698134.558293
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3754664   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      3386872   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.28 cwnd:481 ssthresh:387 reordering:0
+# 1798698134.658297
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3258000   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:305 ssthresh:251 reordering:0
+ESTAB 0      4323728   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:119 ssthresh:387 reordering:0
+# 1798698134.758267
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3934216   192.168.0.1:10001 192.168.3.100:10001 timer:(on,100ms,0) rto:0.25 cwnd:306 ssthresh:251 reordering:0
+ESTAB 0      3815480   192.168.0.1:10000 192.168.3.100:10000 timer:(on,110ms,0) rto:0.25 cwnd:119 ssthresh:387 reordering:0
+# 1798698134.858280
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3103064   192.168.0.1:10001 192.168.3.100:10001 timer:(on,100ms,0) rto:0.25 cwnd:306 ssthresh:251 reordering:0
+ESTAB 0      3453480   192.168.0.1:10000 192.168.3.100:10000 timer:(on,100ms,0) rto:0.25 cwnd:110 ssthresh:387 reordering:0
+# 1798698134.958268
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3598280   192.168.0.1:10001 192.168.3.100:10001 timer:(on,100ms,0) rto:0.25 cwnd:306 ssthresh:251 reordering:0
+ESTAB 0      3120440   192.168.0.1:10000 192.168.3.100:10000 timer:(on,100ms,0) rto:0.25 cwnd:443 ssthresh:387 reordering:0
+# 1798698135.058306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3004600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,140ms,0) rto:0.27 cwnd:307 ssthresh:251 reordering:0
+ESTAB 0      4145624   192.168.0.1:10000 192.168.3.100:10000 timer:(on,150ms,0) rto:0.27 cwnd:444 ssthresh:387 reordering:0
+# 1798698135.158260
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3853128   192.168.0.1:10001 192.168.3.100:10001 timer:(on,170ms,0) rto:0.28 cwnd:307 ssthresh:251 reordering:0
+ESTAB 0      3482440   192.168.0.1:10000 192.168.3.100:10000 timer:(on,170ms,0) rto:0.28 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.258259
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3365152   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:308 ssthresh:251 reordering:0
+ESTAB 0      4401920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.358277
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2875728   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:308 ssthresh:251 reordering:0
+ESTAB 0      3699640   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.458276
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3744528   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:309 ssthresh:251 reordering:0
+ESTAB 0      4619120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.558280
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3259448   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:309 ssthresh:251 reordering:0
+ESTAB 0      3906704   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.658281
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2771472   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:310 ssthresh:251 reordering:0
+ESTAB 0      3208768   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.758306
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3653304   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:311 ssthresh:251 reordering:0
+ESTAB 0      4121008   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.858286
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3166776   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:311 ssthresh:251 reordering:0
+ESTAB 0      3414384   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698135.958236
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2680248   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:312 ssthresh:251 reordering:0
+ESTAB 0      4336760   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:445 ssthresh:387 reordering:0
+# 1798698136.058274
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3557736   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:313 ssthresh:251 reordering:0
+ESTAB 0      3634480   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.158257
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3063968   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:314 ssthresh:251 reordering:0
+ESTAB 0      4561200   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.258289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3928424   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:315 ssthresh:251 reordering:0
+ESTAB 0      3858920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.358271
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3434656   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:316 ssthresh:251 reordering:0
+ESTAB 0      3158088   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.458275
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2939440   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:317 ssthresh:251 reordering:0
+ESTAB 0      4092048   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.558278
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3809688   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:318 ssthresh:251 reordering:0
+ESTAB 0      3392664   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.658287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3314472   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:319 ssthresh:251 reordering:0
+ESTAB 0      4315040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.758274
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2817808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:320 ssthresh:251 reordering:0
+ESTAB 0      3627240   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.858289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3685160   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:322 ssthresh:251 reordering:0
+ESTAB 0      4558304   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698136.958267
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3192840   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:323 ssthresh:251 reordering:0
+ESTAB 0      3858920   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.058257
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2684592   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:325 ssthresh:251 reordering:0
+ESTAB 0      3168224   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.158291
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3553392   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:327 ssthresh:251 reordering:0
+ESTAB 0      4102184   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.258301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3053832   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:328 ssthresh:251 reordering:0
+ESTAB 0      3410040   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.358290
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3905256   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:330 ssthresh:251 reordering:0
+ESTAB 0      4351240   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.458301
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3402800   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:332 ssthresh:251 reordering:0
+ESTAB 0      3666336   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.558279
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2887312   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:334 ssthresh:251 reordering:0
+ESTAB 0      4611880   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.658292
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3743080   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:337 ssthresh:251 reordering:0
+ESTAB 0      3928424   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.758272
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3234832   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:339 ssthresh:251 reordering:0
+ESTAB 0      3240624   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:446 ssthresh:387 reordering:0
+# 1798698137.858278
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2717896   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:341 ssthresh:251 reordering:0
+ESTAB 0      4191960   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:502 ssthresh:387 reordering:0
+# 1798698137.958235
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3604072   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:343 ssthresh:251 reordering:0
+ESTAB 0      3482440   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:505 ssthresh:387 reordering:0
+# 1798698138.058277
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3114648   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:346 ssthresh:251 reordering:0
+ESTAB 0      4397576   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:507 ssthresh:387 reordering:0
+# 1798698138.158247
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      2632464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:349 ssthresh:251 reordering:0
+ESTAB 0      3683712   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:452 ssthresh:387 reordering:0
+# 1798698138.258257
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3475200   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:352 ssthresh:251 reordering:0
+ESTAB 0      4643736   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.358269
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2917720   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:355 ssthresh:251 reordering:0
+ESTAB 0      4010960   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.458262
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3727152   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:358 ssthresh:251 reordering:0
+ESTAB 0      3375288   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.558285
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3165328   192.168.0.1:10001 192.168.3.100:10001 timer:(on,180ms,0) rto:0.29 cwnd:361 ssthresh:251 reordering:0
+ESTAB 0      4367168   192.168.0.1:10000 192.168.3.100:10000 timer:(on,180ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.658269
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3982000   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:364 ssthresh:251 reordering:0
+ESTAB 0      3730048   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.758273
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3424520   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:367 ssthresh:251 reordering:0
+ESTAB 0      3092928   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.858295
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2861248   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:370 ssthresh:251 reordering:0
+ESTAB 0      4081912   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698138.958299
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3679368   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:374 ssthresh:251 reordering:0
+ESTAB 0      3447688   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:420 ssthresh:387 reordering:0
+# 1798698139.058289
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3103064   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:378 ssthresh:251 reordering:0
+ESTAB 0      4442464   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.158296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3903808   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:382 ssthresh:251 reordering:0
+ESTAB 0      3827064   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.258275
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3336192   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:386 ssthresh:251 reordering:0
+ESTAB 0      3200080   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.358276
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2754096   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:390 ssthresh:251 reordering:0
+ESTAB 0      4215128   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.458300
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3537464   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:394 ssthresh:251 reordering:0
+ESTAB 0      3596832   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.558229
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2951024   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:399 ssthresh:251 reordering:0
+ESTAB 0      4619120   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.658287
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3728600   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:404 ssthresh:251 reordering:0
+ESTAB 0      4009512   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.758268
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3140712   192.168.0.1:10001 192.168.3.100:10001 timer:(on,190ms,0) rto:0.29 cwnd:408 ssthresh:251 reordering:0
+ESTAB 0      3411488   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.858268
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3908152   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.29 cwnd:413 ssthresh:251 reordering:0
+ESTAB 0      4436672   192.168.0.1:10000 192.168.3.100:10000 timer:(on,190ms,0) rto:0.29 cwnd:411 ssthresh:387 reordering:0
+# 1798698139.958296
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                       
+ESTAB 0      3310128   192.168.0.1:10001 192.168.3.100:10001 timer:(on,200ms,0) rto:0.3 cwnd:418 ssthresh:251 reordering:0
+ESTAB 0      3838648   192.168.0.1:10000 192.168.3.100:10000 timer:(on,200ms,0) rto:0.3 cwnd:102 ssthresh:387 reordering:0
+# 1798698140.058263
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      3845888   192.168.0.1:10001 192.168.3.100:10001 timer:(on,130ms,0) rto:0.26 cwnd:425 ssthresh:251 reordering:0
+ESTAB 0      3473752   192.168.0.1:10000 192.168.3.100:10000 timer:(on,120ms,0) rto:0.26 cwnd:102 ssthresh:387 reordering:0
+# 1798698140.158282
+State Recv-Q Send-Q  Local Address:Port   Peer Address:Port Process                                                        
+ESTAB 0      2842424   192.168.0.1:10001 192.168.3.100:10001 timer:(on,130ms,0) rto:0.26 cwnd:431 ssthresh:251 reordering:0
+ESTAB 0      3285512   192.168.0.1:10000 192.168.3.100:10000 timer:(on,120ms,0) rto:0.26 cwnd:102 ssthresh:387 reordering:0

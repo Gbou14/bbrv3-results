@@ -1,0 +1,5 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.58,18.7,0.76,0.72,0.79,1,,29
+clean_ietf,"This work, stock ns-3",3,9.6,102,7.61,6.32,9.2,12.3,3.55,29
+cleancore,This work + core-fixes.patch (Fix A + Fix B),3,6.38,120.7,4.45,4.11,4.98,10.6,2.11,29
+aruuni,"Aruuni (TcpBbr3), stock ns-3",3,5.54,65,3.26,2.62,4.22,7.2,2.59,29

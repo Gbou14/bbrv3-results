@@ -1,0 +1,6 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=3286203 rxPackets=3285632 lostPackets=571 txBytes=4926290204 rxBytes=4925433704 forwardedPkts=6571264
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=1650608 rxPackets=1650608 lostPackets=0 txBytes=86254916 rxBytes=86254916 forwardedPkts=3301216
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=571 retx_drops=142 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=0,0,0,0,0,0,0,0
+Wrote /root/lab/ns3out_step3cap/cap_bbr/run.csv
+wall_s=1103

@@ -1,0 +1,4 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.4,18.7,0.7,0.67,0.73,1,,35
+clean_ietf,"This work, stock ns-3",3,8.19,103.3,6.43,5.39,7.74,12.3,2.99,35
+cleancore,This work + core-fixes.patch (Fix A + Fix B),3,5.48,121.7,3.82,3.54,4.24,10.6,1.8,35

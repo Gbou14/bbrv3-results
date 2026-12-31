@@ -1,0 +1,181 @@
+parsing key bw
+looking at env var with key bw, val 100
+parsing key rtt
+looking at env var with key rtt, val 25
+parsing key buf
+looking at env var with key buf, val 206
+parsing key loss
+looking at env var with key loss, val 0
+parsing key policer
+no env var with key policer
+parsing key cc
+looking at env var with key cc, val cubic:2
+parsing key interval
+looking at env var with key interval, val 5
+parsing key dur
+looking at env var with key dur, val 40
+parsing key outdir
+looking at env var with key outdir, val /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1/
+parsing key qdisc
+looking at env var with key qdisc, val 
+parsing key cmd
+looking at env var with key cmd, val 
+parsing key pcap
+looking at env var with key pcap, val 128
+parsing key ecn_low
+no env var with key ecn_low
+parsing key mem
+no env var with key mem
+{'bw': 100.0, 'rtt': 25.0, 'buf': 206.0, 'loss': 0.0, 'policer': 0, 'cc': ['cubic', 'cubic'], 'interval': 5.0, 'dur': 40.0, 'outdir': '/root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1/', 'qdisc': '', 'cmd': '', 'pcap': 128.0, 'ecn_low': 0, 'mem': 0}
+running: |( ip netns exec cli ip link del dev cli.l;   ip netns exec cli ip link del dev cli.r;   ip netns del cli ) 2> /dev/null|
+running: |( ip netns exec crt ip link del dev crt.l;   ip netns exec crt ip link del dev crt.r;   ip netns del crt ) 2> /dev/null|
+running: |( ip netns exec mid ip link del dev mid.l;   ip netns exec mid ip link del dev mid.r;   ip netns del mid ) 2> /dev/null|
+running: |( ip netns exec srt ip link del dev srt.l;   ip netns exec srt ip link del dev srt.r;   ip netns del srt ) 2> /dev/null|
+running: |( ip netns exec srv ip link del dev srv.l;   ip netns exec srv ip link del dev srv.r;   ip netns del srv ) 2> /dev/null|
+running: |logrotate -f /etc/logrotate.conf|
+running: |ip netns add cli|
+running: |ip netns add crt|
+running: |ip netns add mid|
+running: |ip netns add srt|
+running: |ip netns add srv|
+running: |ip netns exec cli ifconfig lo up|
+running: |ip netns exec crt ifconfig lo up|
+running: |ip netns exec mid ifconfig lo up|
+running: |ip netns exec srt ifconfig lo up|
+running: |ip netns exec srv ifconfig lo up|
+running: |ip link add srv.r type veth peer name srt.l
+ip link add srt.r type veth peer name mid.l
+ip link add mid.r type veth peer name crt.l
+ip link add crt.r type veth peer name cli.l
+ip link set dev srv.r netns srv
+ip link set dev srt.r netns srt
+ip link set dev srt.l netns srt
+ip link set dev mid.r netns mid
+ip link set dev mid.l netns mid
+ip link set dev crt.l netns crt
+ip link set dev crt.r netns crt
+ip link set dev cli.l netns cli
+ip netns exec srv ip link set srv.r up
+ip netns exec srt ip link set srt.r up
+ip netns exec srt ip link set srt.l up
+ip netns exec mid ip link set mid.r up
+ip netns exec mid ip link set mid.l up
+ip netns exec crt ip link set crt.r up
+ip netns exec crt ip link set crt.l up
+ip netns exec cli ip link set cli.l up
+ip netns exec srt ethtool -K srt.r tso off gso off gro off
+ip netns exec mid ethtool -K mid.l tso off gso off gro off
+ip netns exec mid ethtool -K mid.r tso off gso off gro off
+ip netns exec crt ethtool -K crt.l tso off gso off gro off
+ip netns exec srv ip addr add 192.168.0.1/24 dev srv.r
+ip netns exec srt ip addr add 192.168.0.100/24 dev srt.l
+ip netns exec srt ip addr add 192.168.1.1/24   dev srt.r
+ip netns exec mid ip addr add 192.168.1.100/24 dev mid.l
+ip netns exec mid ip addr add 192.168.2.1/24   dev mid.r
+ip netns exec crt ip addr add 192.168.2.100/24 dev crt.l
+ip netns exec crt ip addr add 192.168.3.1/24   dev crt.r
+ip netns exec cli ip addr add 192.168.3.100/24 dev cli.l
+|
+running: |h=srv
+ip=/root/iproute2/iproute2/ip/ip
+tc=/root/iproute2/iproute2/tc/tc
+ip netns exec $h $tc qdisc add dev $h.r root fq
+ip netns exec $h $ip route add default via 192.168.0.100 dev $h.r
+echo $h =================== ; ip netns exec $h $ip route show
+h=srt
+ip netns exec $h ip route add default via 192.168.1.100 dev $h.r
+echo $h =================== ; ip netns exec $h $ip route show
+h=mid
+ip netns exec $h ip route add 192.168.3.0/24 via 192.168.2.100
+ip netns exec $h ip route add default via 192.168.1.1 dev $h.l
+echo $h =================== ; ip netns exec $h $ip route show
+h=crt
+ip netns exec $h ip route add default via 192.168.2.1 dev $h.l
+echo $h =================== ; ip netns exec $h $ip route show
+h=cli
+ip netns exec $h ip route add default via 192.168.3.1 dev $h.l
+echo $h =================== ; ip netns exec $h $ip route show
+|
+srv ===================
+default via 192.168.0.100 dev srv.r 
+192.168.0.0/24 dev srv.r proto kernel scope link src 192.168.0.1 
+srt ===================
+default via 192.168.1.100 dev srt.r 
+192.168.0.0/24 dev srt.l proto kernel scope link src 192.168.0.100 
+192.168.1.0/24 dev srt.r proto kernel scope link src 192.168.1.1 
+mid ===================
+default via 192.168.1.1 dev mid.l 
+192.168.1.0/24 dev mid.l proto kernel scope link src 192.168.1.100 
+192.168.2.0/24 dev mid.r proto kernel scope link src 192.168.2.1 
+192.168.3.0/24 via 192.168.2.100 dev mid.r 
+crt ===================
+default via 192.168.2.1 dev crt.l 
+192.168.2.0/24 dev crt.l proto kernel scope link src 192.168.2.100 
+192.168.3.0/24 dev crt.r proto kernel scope link src 192.168.3.1 
+cli ===================
+default via 192.168.3.1 dev cli.l 
+192.168.3.0/24 dev cli.l proto kernel scope link src 192.168.3.100 
+running: |ip netns exec cli sysctl -q -w net.ipv4.ip_forward=1 net.ipv6.conf.all.forwarding=1|
+running: |ip netns exec crt sysctl -q -w net.ipv4.ip_forward=1 net.ipv6.conf.all.forwarding=1|
+running: |ip netns exec mid sysctl -q -w net.ipv4.ip_forward=1 net.ipv6.conf.all.forwarding=1|
+running: |ip netns exec srt sysctl -q -w net.ipv4.ip_forward=1 net.ipv6.conf.all.forwarding=1|
+running: |ip netns exec srv sysctl -q -w net.ipv4.ip_forward=1 net.ipv6.conf.all.forwarding=1|
+running: |ip netns exec crt /root/iproute2/iproute2/tc/tc qdisc add dev crt.r root netem limit 310.0 delay 12.5ms 0ms loss random 0.0% rate 100.0Mbit
+ip netns exec crt /root/iproute2/iproute2/tc/tc qdisc add dev crt.l root netem limit 2041 delay 12.5ms 0ms loss random 0% rate 1000Mbit
+ip netns exec crt /root/iproute2/iproute2/tc/tc -stat qdisc show
+|
+qdisc noqueue 0: dev lo root refcnt 2 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 812f: dev crt.l root refcnt 5 limit 2041 delay 12.5ms rate 1Gbit
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 812e: dev crt.r root refcnt 5 limit 310 delay 12.5ms rate 100Mbit
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+command: ['./nsperf.py', 'stream']
+running: |uname -a; date; uptime|
+Linux gavin-bbrv3-a 6.13.7-bbrv3-gce #1 SMP PREEMPT Wed Sep 23 14:20:12 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Thu Dec 31 06:15:07 UTC 2026
+ 06:15:07 up 28 days,  2:48,  1 user,  load average: 0.60, 0.32, 0.25
+running: |ip netns exec srv bash -c ""|
+running: |ip netns exec cli bash -c ""|
+running: |pkill -f netserver|
+running: |ip netns exec cli /usr/bin/netserver -N|
+Starting netserver with host 'IN(6)ADDR_ANY' port '12865' and family AF_UNSPEC
+running: |mkdir -p /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1/|
+running: |ip netns exec srv tcpdump -i srv.r -s 128 -w /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1/out.pcap &|
+tcpdump: listening on srv.r, link-type EN10MB (Ethernet), snapshot length 128 bytes
+num_conns = 2
+running: |ip netns exec srv /usr/bin/netperf -l 40 -H 192.168.3.100 -- -k THROUGHPUT -K cubic -P 10000 > /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//netperf.out.0.txt &|
+running: |ip netns exec srv /usr/bin/netperf -l 40 -H 192.168.3.100 -- -k THROUGHPUT -K cubic -P 10001 > /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//netperf.out.1.txt |
+running: |killall tcpdump|
+sh: 1: killall: not found
+running: |ls -l /tmp/*.gz|
+ls: cannot access '/tmp/*.gz': No such file or directory
+running: |cp -af /var/log/kern-debug.log /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1/|
+cp: cannot stat '/var/log/kern-debug.log': No such file or directory
+running: |rm -f /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//*.gz|
+running: |ls -l /tmp/*.gz|
+ls: cannot access '/tmp/*.gz': No such file or directory
+running: |gzip /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//kern-debug.log|
+gzip: /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//kern-debug.log: No such file or directory
+running: |gzip  /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//out.pcap|
+running: |ls -l /tmp/*gz|
+-rw-r--r-- 1 root root  2655405 Dec 31 02:14 /tmp/aruuni_all.tgz
+-rw-r--r-- 1 root root 17091308 Dec 31 00:45 /tmp/clean_all.tgz
+-rw-r--r-- 1 root root  5507824 Dec 30 23:11 /tmp/clean_s1.tgz
+-rw-rw-r-- 1 GB   GB   50796880 Dec  3 22:36 /tmp/ns3clean.tgz
+-rw-r--r-- 1 root root 14716132 Dec 31 04:01 /tmp/step4.tgz
+-rw-rw-r-- 1 GB   GB       8830 Dec 31 00:47 /tmp/step6a.tgz
+-rw-rw-r-- 1 GB   GB       2953 Dec 31 00:58 /tmp/tp.tgz
+running: |( ip netns exec cli ip link del dev cli.l;   ip netns exec cli ip link del dev cli.r;   ip netns del cli ) 2> /dev/null|
+running: |( ip netns exec crt ip link del dev crt.l;   ip netns exec crt ip link del dev crt.r;   ip netns del crt ) 2> /dev/null|
+running: |( ip netns exec mid ip link del dev mid.l;   ip netns exec mid ip link del dev mid.r;   ip netns del mid ) 2> /dev/null|
+running: |( ip netns exec srt ip link del dev srt.l;   ip netns exec srt ip link del dev srt.r;   ip netns del srt ) 2> /dev/null|
+tcpdump: pcap_loop: The interface disappeared
+280535 packets captured
+280664 packets received by filter
+0 packets dropped by kernel
+running: |( ip netns exec srv ip link del dev srv.l;   ip netns exec srv ip link del dev srv.r;   ip netns del srv ) 2> /dev/null|
+error 256 executing: ( ip netns exec cli ip link del dev cli.l;   ip netns exec cli ip link del dev cli.r;   ip netns del cli ) 2> /dev/nullerror 256 executing: ( ip netns exec crt ip link del dev crt.l;   ip netns exec crt ip link del dev crt.r;   ip netns del crt ) 2> /dev/nullerror 256 executing: ( ip netns exec mid ip link del dev mid.l;   ip netns exec mid ip link del dev mid.r;   ip netns del mid ) 2> /dev/nullerror 256 executing: ( ip netns exec srt ip link del dev srt.l;   ip netns exec srt ip link del dev srt.r;   ip netns del srt ) 2> /dev/nullerror 256 executing: ( ip netns exec srv ip link del dev srv.l;   ip netns exec srv ip link del dev srv.r;   ip netns del srv ) 2> /dev/nullerror 15 executing: pkill -f netservererror 32512 executing: killall tcpdumperror 512 executing: ls -l /tmp/*.gzerror 256 executing: cp -af /var/log/kern-debug.log /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1/error 512 executing: ls -l /tmp/*.gzerror 256 executing: gzip /root/lab/linux_step4/step4-buffer_s1/buf_cubic_b1//kern-debug.log
