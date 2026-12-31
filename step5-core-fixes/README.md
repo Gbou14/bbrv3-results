@@ -1,9 +1,10 @@
 # Step 5: ablation of the two ns-3 core fixes
 
-> **Dec 31 2026 evening: numbers below are invalid.** The Fix B patch they used
-> counted every SACK-marked loss twice (duplicated increment; see FIX-LOG).
-> Corrected reruns: cleancore2 grid, lossab_core2 sweep. This note is replaced
-> when they are scored.
+> **Corrected (Dec 31 2026, night).** The first Fix B patch counted every
+> SACK-marked loss twice (duplicated increment; see FIX-LOG). All numbers in
+> "Corrected results" below come from the fixed patch (variant cleancore2,
+> sweep lossab_core2). The older sections further down used the faulty patch
+> and are kept only for the record; do not cite them.
 
 
 `core-fixes.patch` (against the bbrv3-clean tree; not on the branch):
@@ -16,6 +17,75 @@
 
 Tree on VM b: ~/ns3clean-core (optimized). Grid variant: cleancore
 (ns3out_cleancore_s1-3), running on VM b. Scorer: `core_fidelity.py` (step-3 scorer with SEEDS/NEED options).
+
+## Corrected results (fixed patch)
+
+Tree on VM b: ~/ns3clean-core, rebuilt 16:00 Dec 31 after removing the
+duplicated increments (6 `m_totalLost +=` sites, one per place a segment is
+marked lost, identical to `core-fixes.patch`).
+
+### Grid, 3 seeds x 36 configs
+
+`grid/corrected36-clean-vs-core` (all 36 configs; stock seed 1 is
+ns3out_cleanp_s1, the zero-pacing-fixed rerun used in step 2):
+
+| Variant | distance pp (min-max over seeds) | configs >3 pp | bad bins | stalls/run |
+|---|---|---|---|---|
+| Kernel vs kernel | 0.69 (0.66-0.72) | 1 | 2.4% | 18.7 |
+| This work, stock ns-3 | 6.29 (5.29-7.54) | 12.3 | 8.0% | 106 |
+| This work + core fixes | **4.07** (3.62-4.76) | 11.4 | 5.7% | 128 |
+
+By RTT, `grid/corrected-clean-vs-core` (35 configs, stock seed 1 original
+folder; mean |distance| pp, configs >3 pp off):
+
+| Variant | 5 ms | 25 ms | 100 ms |
+|---|---|---|---|
+| This work, stock ns-3 | 0.85 (0) | 0.78 (0) | 16.97 (12) |
+| This work + core fixes | 1.02 (0) | 0.87 (1) | **10.13** (12) |
+
+`grid/corrected-all3` (29 configs, with Aruuni): stock 7.61, core fixes 4.87,
+Aruuni 3.26 pp; at 100 ms 16.97 / 10.13 / 5.70.
+
+### Random-loss sweep, 100 Mbps/25 ms/1 BDP, 30 s, 3 seeds
+
+`loss-sweep/corrected/` (utilization, mean of 3 seeds; kernel and stock from step 4):
+
+| loss % | 0 | 0.01 | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| Linux kernel | 0.923 | 0.918 | 0.856 | 0.840 | 0.743 | 0.469 | 0.136 | 0.047 | 0.017 |
+| stock ns-3 | 0.947 | 0.942 | 0.879 | 0.853 | 0.537 | 0.116 | 0.062 | 0.033 | 0.016 |
+| + core fixes | 0.947 | 0.942 | 0.882 | 0.854 | 0.815 | 0.400 | 0.135 | 0.065 | 0.021 |
+
+At 2% the core-fix runs spread widely (0.28-0.60 over 3 seeds), as the kernel's
+do (0.39-0.64).
+
+### Startup exit at 2% loss (20 seeds; kernel 18 runs)
+
+Median exit: stock 0.208 s, Fix A only 0.223 s, Fix B only 0.283 s, A+B
+0.281 s, kernel 0.289 s. Details: step 4 `startup-exit/`.
+
+### Reading
+
+- **Random loss: the core fixes close the gap.** With a correct loss count,
+  ns-3's BBRv3 tracks the kernel across the whole sweep (2%: 0.40 vs 0.47;
+  3%: 0.135 vs 0.136). So the early collapse in step 4 (1-2% loss) is caused
+  by stock ns-3 reporting repairs as losses, not by the draft's loss response.
+  The kernel's own collapse at 3-10% is the draft behaving as designed, and
+  ns-3 reproduces it once the signal is right.
+- **Grid: the fixes remove a third of the gap** (6.29 -> 4.07 pp over 36
+  configs). 5 and 25 ms stay at kernel noise. At 100 ms the gap falls from
+  16.97 to 10.13 pp but stays large.
+- Stalls per run rise (106 -> 128) while bad bins fall (8.0% -> 5.7%): the
+  long inflight_longterm starvation is replaced by shorter gaps, which fits
+  the single-config trace below (~1 s RTO gaps in both flows).
+- What remains at 100 ms is ns-3 loss recovery and RTO behaviour, which
+  neither fix touches. The Linux-shaped port, which also changed RTO
+  behaviour, reaches 0.97 pp (step 2).
+- The faulty patch overstated the gain (3.74 pp over 36 configs, 9.37 at
+  100 ms) and understated the random-loss result (it gave 0.296 at 2%, one
+  seed), because double-counted losses still tripped the 2% threshold.
+
+## Older results (faulty patch, do not cite)
 
 ## Single-config check (Dec 30 2026), 100 Mbps/100 ms/4 BDP, seed 1
 

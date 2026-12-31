@@ -1,4 +1,6 @@
 Random loss, 100 Mbps/25 ms/1 BDP, 1 flow, 30 s: utilization, mean of 3 seeds
+
+NOTE: the Piotrowska rows here are BBRv1 mode (harness never set BBR V3). See ../ports-loss-piotv3-fixc/summary.txt for BBR V3 mode.
 | loss % | 0 | 0.01 | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10 |
 | Linux BBRv3 | 0.923 | 0.918 | 0.856 | 0.840 | 0.743 | 0.469 | 0.136 | 0.047 | 0.017 |
 | This work | 0.947 | 0.942 | 0.879 | 0.853 | 0.537 | 0.116 | 0.062 | 0.033 | 0.016 |

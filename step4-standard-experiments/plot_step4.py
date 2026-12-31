@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Step 4 figures: Linux kernel vs ns-3 on the loss, coexistence and buffer
 matrices. Reads step4_runs.csv (ns-3), linux/linux_step4_runs.csv (kernel)
-and ../step5-core-fixes/loss-sweep/summary.txt. Writes figures/*.png.
+and ../step5-core-fixes/loss-sweep/summary.txt (3 seeds, corrected patch). Writes figures/*.png.
 
 Colors: categorical slots 1-3 of the dataviz reference palette, fixed order
 (Linux, ns-3, ns-3 + core fixes). ns-3 BBRv3 is this port; BBRv1 and Cubic are the stock ns-3 models. Identity is also carried by marker and
@@ -72,20 +72,19 @@ xm = lambda x: x if x > 0 else ZERO  # noqa: E731
 core = []
 for line in open(os.path.join(HERE, "..", "step5-core-fixes", "loss-sweep", "summary.txt")):
     parts = [p.strip() for p in line.split("|")]
-    if len(parts) == 3:
+    if len(parts) in (3, 5):
         try:
             x, y = float(parts[0]), float(parts[2])
+            lo, hi = (float(parts[3]), float(parts[4])) if len(parts) == 5 else (y, y)
         except ValueError:
             continue
-        core.append((x, y, y, y))
+        core.append((x, y, lo, hi))
 
 fig, axes = plt.subplots(1, 3, figsize=(9, 3), sharey=True)
 for ax, (prefix, title) in zip(axes, [("loss_v3", "BBRv3"), ("loss_v1", "BBRv1"), ("loss_cubic", "Cubic")]):
     draw(ax, series(L, "step4-loss", prefix, "loss_cfg", "util"), "Linux kernel", xm)
     draw(ax, series(N, "step4-loss", prefix, "loss_cfg", "util"), "ns-3", xm)
-    # Core-fix line held back until the corrected step-5 rerun is scored
-    # (the first patch double counted losses).
-    if prefix == "loss_v3" and os.environ.get("PLOT_CORE") == "1":
+    if prefix == "loss_v3":
         draw(ax, core, "ns-3 + core fixes", xm)
     ax.set_xscale("log")
     ax.set_xticks([ZERO, 0.01, 0.1, 1, 10])

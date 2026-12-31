@@ -31,7 +31,7 @@ def seeds(prefix, need=36):
 
 fd.VARIANTS = [v for v in [
     ("clean_ietf", "This work, stock ns-3", seeds("clean")),
-    ("cleancore", "This work + core-fixes.patch (Fix A + Fix B)", seeds("cleancore")),
+    ("cleancore2", "This work + core-fixes.patch (Fix A + Fix B, corrected)", seeds("cleancore2")),
     ("aruuni", "Aruuni (TcpBbr3), stock ns-3", seeds("aruuni")),
 ] if v[2]]
 # PORTS=clean,piot restricts the comparison (the scorer keeps only configs every

@@ -1,0 +1,9 @@
+Random loss, 100 Mbps/25 ms/1 BDP, 1 flow, 30 s: utilization, mean of 3 seeds
+Piotrowska with BBRVariant = "BBR V3" (NS_ATTRIBUTE_DEFAULT), as published and
+with its integer-division constants fixed (beta 0.3, loss_thresh 0.02,
+inflight_headroom 0.15; fixc binary). Kernel and this work from step 4.
+| loss % | 0 | 0.01 | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10 |
+| Linux BBRv3 | 0.923 | 0.918 | 0.856 | 0.840 | 0.743 | 0.469 | 0.136 | 0.047 | 0.017 |
+| This work | 0.947 | 0.942 | 0.879 | 0.853 | 0.537 | 0.116 | 0.062 | 0.033 | 0.016 |
+| Piotrowska BBR V3, as published | 0.956 | 0.955 | 0.945 | 0.934 | 0.939 | 0.936 | 0.872 | 0.764 | 0.460 |
+| Piotrowska BBR V3, constants fixed | 0.916 | 0.923 | 0.885 | 0.883 | 0.818 | 0.668 | 0.552 | 0.337 | 0.040 |

@@ -32,7 +32,8 @@ def seeds(prefix):
 fd.VARIANTS = [v for v in [
     ("clean_ietf", "This work (TcpBbrV3, draft-07)", seeds("clean")),
     ("aruuni", "Aruuni (TcpBbr3)", seeds("aruuni")),
-    ("piot", "Piotrowska (TcpBbrPiot, BBR_V3)", seeds("piot")),
+    ("piot", "Piotrowska (TcpBbrPiot, default BBRv1 mode; invalid as BBRv3)", seeds("piot")),
+    ("piotv3", "Piotrowska (TcpBbrPiot, BBRVariant=BBR V3)", seeds("piotv3")),
 ] if v[2]]
 # PORTS=clean,piot restricts the comparison (the scorer keeps only configs every
 # listed run completed, so leaving out a crashing port widens the config set).

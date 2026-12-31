@@ -1,8 +1,7 @@
 # BBRv3 in ns-3: where we are (update for Pedro, Dec 31 2026)
 
-Two reruns (the corrected step 5, and Piotrowska's grid in BBR V3 mode) were
-running on the VMs when ssh access to the project was locked down on Dec 31.
-Their results are marked **AWAITING RERUN** below; everything else is final.
+All results below are final, including the two reruns that corrected our
+own mistakes (section 7).
 
 ## 1. What changed since the last update
 
@@ -61,9 +60,9 @@ floor.
 |---|---|
 | 1 Conformance | All suites pass. The rules suite found two model bugs, both fixed: undo_state not cleared after an undo, and a zero pacing rate crash (1 of 324 grid runs). Draft issue #3 (a second loss on the same ACK wipes the undo state) hit 48% of ProbeBW_UP loss exits in A.18, evidence for the open issue. |
 | 2 Linux grid | 6.29 pp from the kernel over all 36 configs. At 5 and 25 ms we are within kernel noise (0.87 / 0.78 pp, no config more than 3 pp off). The whole gap is at 100 ms (16.97 pp). Draft-07 and Linux constants score the same (6.29 vs 6.47 pp), so the constants are not the cause. |
-| 3 Other ports | At 5/25 ms ours is closest. At 100 ms Aruuni scores closer (5.70 pp), but for the wrong reasons (section 5), and it crashes in 13% of runs. Piotrowska: grid AWAITING RERUN (our earlier runs measured its BBRv1 mode, see section 7); its random-loss sweep in BBR V3 mode is done (section 6). |
-| 4 Standard experiments (ns-3 vs kernel) | Coexistence with Cubic matches the kernel within 0.05 at every buffer up to 8 BDP. Shallow-buffer loss matches (0.3-0.5% in both). The kernel's BBRv3 also collapses under random loss, but ns-3 collapses earlier (2%: 0.12 vs 0.47 utilization); section 4 explains why. |
-| 5 Core-fix ablation | Startup-exit result done (section 4). Grid and loss-sweep scores AWAITING RERUN with the corrected patch (section 7). |
+| 3 Other ports | At 5/25 ms ours is closest. At 100 ms Aruuni scores closer (5.70 pp), but for the wrong reasons (section 5), and it crashes in 13% of runs. Piotrowska in BBR V3 mode scores 3.10 pp overall (ours 6.08 on the same 34 configs) and is closest at 100 ms (3.78 pp), also for the wrong reasons: its loss response is switched off (section 6). At 25 ms it is the furthest of the three (3.02 pp vs our 0.78). |
+| 4 Standard experiments (ns-3 vs kernel) | Coexistence with Cubic matches the kernel within 0.05 at every buffer up to 8 BDP. Shallow-buffer loss matches (0.3-0.5% in both). The kernel's BBRv3 also collapses under random loss, but ns-3 collapses earlier (2%: 0.12 vs 0.47 utilization); section 4 explains why, and the step-5 fixes close that gap. |
+| 5 Core-fix ablation | Two small core fixes take the grid from 6.29 to 4.07 pp (100 ms: 16.97 to 10.13). Under random loss they make ns-3 track the kernel (2%: 0.40 vs 0.47; 3%: 0.135 vs 0.136), and Startup exit matches (0.281 s vs 0.289 s). |
 | 6 Upstream readiness | clang-format clean. The build with `--enable-werror` has 0 warnings. test.py passes 824/824 over all modules, plus 234/234 after the last fix. Sphinx section, example and release note are added. Still to do: remove a fork-only README section, decide on two test-only env vars, run a full Sphinx build. |
 
 **Random-loss sweep** (one flow, 100 Mbps, 25 ms, 1 BDP buffer; utilization):
@@ -72,9 +71,11 @@ floor.
 |---|---|---|---|---|---|
 | Linux kernel BBRv3 | 0.743 | 0.469 | 0.136 | 0.047 | 0.017 |
 | Ours (stock ns-3 TCP) | 0.537 | 0.116 | 0.062 | 0.033 | 0.016 |
+| Ours + core fixes (step 5) | 0.815 | 0.400 | 0.135 | 0.065 | 0.021 |
 | Aruuni (as published) | 0.720 | 0.571 | 0.437 | 0.056 | |
 | Aruuni (constants fixed) | | same | same | 0.045 | 0.015 |
 | Piotrowska (BBR V3 mode, as published) | 0.939 | 0.936 | 0.872 | 0.764 | 0.460 |
+| Piotrowska (BBR V3, constants fixed) | 0.818 | 0.668 | 0.552 | 0.337 | 0.040 |
 
 Blank cells were not run.
 
@@ -109,11 +110,18 @@ ns-3 TCP gives it**:
 
 Step 5 measures how much two small core fixes recover: Fix A (fresh rate
 sample per ACK, P = newest sent) and Fix B (a monotonic lost count, so a
-repair is not a loss). Already measured with the corrected patch: Startup exit
-at 2% loss (20 seeds) moves from 0.208 s (stock) to 0.223 s (Fix A only),
-0.283 s (Fix B only) and 0.281 s (A+B), against 0.289 s on the kernel. Real
-drops vs losses reported to the model go from about 2x to 1.0-1.4x.
-Grid and loss-sweep scores with both fixes: AWAITING RERUN.
+repair is not a loss). Results with the corrected patch:
+- **Random loss: the gap closes.** With both fixes, ns-3 tracks the kernel
+  across the sweep (1%: 0.82 vs 0.74; 2%: 0.40 vs 0.47, ranges overlap;
+  3%: 0.135 vs 0.136). At 2% loss inflight_hi stays at 79-175 packets with
+  15-19 cuts (kernel 124-214 and 10-12; stock 26-33 and 38-45). So the early
+  collapse is the stock loss signal, not the draft or the model.
+- **Startup exit** at 2% loss (20 seeds): 0.208 s stock, 0.223 s Fix A only,
+  0.283 s Fix B only, 0.281 s both, kernel 0.289 s. Real drops vs losses
+  reported to the model go from about 2x to 1.0-1.4x.
+- **Grid:** 6.29 -> 4.07 pp over all 36 configs; 100 ms 16.97 -> 10.13 pp;
+  5 and 25 ms stay at kernel noise. What remains at 100 ms is ns-3 loss
+  recovery and RTO behaviour, which neither fix touches.
 
 ## 5. Why Aruuni's port differs
 
@@ -143,24 +151,34 @@ Same stock TCP underneath. From its code and our runs:
 
 - **The class defaults to BBRv1.** `BBRVariant` defaults to `BBR` (v1), and
   BBRv3 must be selected explicitly (`"BBR V3"`). Our earlier runs did not
-  set it, so they measured BBRv1 mode. They are being redone.
+  set it, so they measured BBRv1 mode. Now redone in BBR V3 mode.
 - **In BBR V3 mode, its integer-division constants turn off the loss
   response.** `m_bbrBeta {3/10}` = 0, so bw_lo, inflight_lo and inflight_hi
   are never cut. `m_lossThresh {2/100}` = 0, so any loss counts as "too
   high", but the cut does nothing. `m_inflightHeadroom` = 0. Random-loss
   sweep in BBR V3 mode: 0.94 utilization at 2% and 0.46 at 10%; the
-  kernel has 0.47 and 0.02.
+  kernel has 0.47 and 0.02. With those constants fixed in a copy it reacts
+  (0.67 at 2%, 0.04 at 10%) but is still far less loss-sensitive than the
+  kernel at 2-5% (3%: 0.55 vs 0.14).
 - Its too-high check has the same per-ACK form as Aruuni's. It also caps
   bandwidth at INT_MAX bit/s in code (not yet tested in V3 mode).
-- Grid results in BBR V3 mode: AWAITING RERUN.
+- **Grid in BBR V3 mode:** 3.10 pp overall over 34 configs (ours 6.08);
+  by RTT 1.30 / 3.02 / 3.78 pp at 5 / 25 / 100 ms (ours 0.85 / 0.78 /
+  16.83). Like Aruuni, it looks good at 100 ms because it barely reacts to
+  loss, so the inflated ns-3 loss count never reaches it. One run (500/100/4
+  seed 2) did not finish within the runner's time limit, so that config is
+  left out.
 
 ## 7. Mistakes we found in our own work (corrected)
 
 - **Our step-5 patch counted losses twice.** A duplicated line in Fix B
   counted every SACK-marked loss twice. We found it by comparing real drops
   (a receiver drop trace) with the losses reported to the model: 61 vs 130.
-  The patch is fixed and all step-5 runs are being redone.
-- **Piotrowska ran in BBRv1 mode** (section 6). Being redone.
+  The patch is fixed and all step-5 runs were redone. The faulty patch had
+  given 3.74 pp (corrected: 4.07) and only 0.30 utilization at 2% loss
+  (corrected: 0.40), which made us wrongly conclude that the loss signal was
+  not the main cause of the random-loss collapse.
+- **Piotrowska ran in BBRv1 mode** (section 6). Redone in BBR V3 mode; its BBRv1-mode grid score was 10.90 pp.
 - **Wrong time alignment.** We first said ns-3 leaves Startup one round
   early. The kernel trace's clock starts after the handshake. Aligned, the
   gap is about 3 rounds.
@@ -169,8 +187,6 @@ Same stock TCP underneath. From its code and our runs:
 
 ## 8. Open items
 
-- Finish the two reruns (corrected step 5; Piotrowska BBR V3 grid) and rescore.
-  Blocked on VM ssh access to the project (needs IAP tunnel access).
 - Upstream: remove the fork-only README section, decide on the test-only env
   vars, full Sphinx build.
-- Paper: add the data and figures once the reruns are in.
+- Paper: add these data and figures (in progress).

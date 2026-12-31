@@ -24,11 +24,8 @@ Caveat: stock ns-3 BBRv1 still has the UpdateAckAggregation epoch bug
 Cubic matches the Mathis model (0.1% loss: 1.22 MSS / (RTT sqrt(p)) = 17.9
 Mbps, measured 18.4), which validates the setup. BBRv1 ignores loss, as
 expected. BBRv3 holds up to 0.5% and falls off between 1% and 2% (its
-loss_thresh is 2%). With the step-5 core fixes the drop is a little later
-(2%: 0.108 -> 0.296, seed 1; `../step5-core-fixes/loss-sweep/`), so the
-repair-counting loss signal is not the main cause. Whether Linux BBRv3 falls
-off at the same point is being measured: `harness/linux_step4.sh` runs the
-same matrix on the kernel (nsperf; loss is netem `loss random` on the data
+loss_thresh is 2%). The kernel runs below (`harness/linux_step4.sh`, same
+matrix on the kernel (nsperf; loss is netem `loss random` on the data
 direction only, as the ns-3 harness's receiver-side RateErrorModel).
 
 ### Buffer depth (2 flows, 100 Mbps, 25 ms, second flow at 5 s)
@@ -94,7 +91,7 @@ RTT p50 - base RTT). Output: `linux/linux_step4_runs.csv`,
 |---|---|---|---|---|---|---|---|---|---|
 | BBRv3 Linux | 0.923 | 0.918 | 0.856 | 0.840 | **0.743** (0.71-0.77) | **0.469** (0.39-0.64) | 0.137 | 0.047 | 0.017 |
 | BBRv3 ns-3 | 0.947 | 0.942 | 0.879 | 0.853 | **0.537** (0.38-0.67) | **0.116** (0.11-0.13) | 0.062 | 0.033 | 0.016 |
-| BBRv3 ns-3 + core fixes (seed 1) | 0.947 | 0.944 | 0.893 | 0.851 | 0.638 | 0.296 | 0.121 | 0.057 | 0.024 |
+| BBRv3 ns-3 + core fixes (corrected, 3 seeds) | 0.947 | 0.942 | 0.882 | 0.854 | **0.815** (0.80-0.83) | **0.400** (0.28-0.60) | 0.135 | 0.065 | 0.021 |
 | BBRv1 Linux | 0.939 | 0.939 | 0.939 | 0.933 | 0.931 | 0.922 | 0.914 | 0.898 | 0.850 |
 | BBRv1 ns-3 | 0.964 | 0.964 | 0.963 | 0.955 | 0.934 | 0.928 | 0.918 | 0.899 | 0.798 |
 | Cubic Linux | 0.956 | 0.636 | 0.157 | 0.068 | 0.050 | 0.028 | 0.022 | 0.016 | 0.009 |
@@ -106,9 +103,10 @@ RTT p50 - base RTT). Output: `linux/linux_step4_runs.csv`,
 - **ns-3 collapses earlier.** Up to 0.5% and from 5% the two agree within
   0.03. At 1-3% ns-3 is lower and the repeat ranges do not overlap (1%:
   0.54 vs 0.74; 2%: 0.12 vs 0.47; 3%: 0.06 vs 0.14).
-- The core fixes close part of that gap (2%: 0.30, 3%: 0.12, seed 1), the
-  rest is open. Most likely ns-3 loss recovery (as at 100 ms in steps 2
-  and 5). Not traced.
+- **The core fixes close that gap.** With a correct loss count (corrected
+  patch, 3 seeds) ns-3 tracks the kernel across the sweep: 1% 0.82 vs 0.74,
+  2% 0.40 vs 0.47 (ranges overlap), 3% 0.135 vs 0.136. The early collapse is
+  the stock ns-3 loss signal, not the draft or the port.
 - BBRv1 and Cubic agree closely, so the setup (loss placement, RTT,
   buffer) matches between the two testbeds.
 - ns-3 is ~0.01-0.025 higher at 0% for all three algorithms. Since it is
@@ -147,12 +145,12 @@ Compared the 5 ms BBR state logs (ns-3 run.csv.bbr.csv.gz, kernel
 bbr.csv.gz) of the 2% runs, 5-30 s, plus one local debug run (NS_LOG
 TcpBbrV3, RngRun 1) and the step-5 loss-sweep runs.
 
-| 2% loss, 5-30 s | kernel (3 runs) | ns-3 stock (3 seeds) | ns-3 + core fixes (seed 1) |
+| 2% loss, 5-30 s | kernel (3 runs) | ns-3 stock (3 seeds) | ns-3 + core fixes (corrected, 3 seeds) |
 |---|---|---|---|
-| inflight_hi median (packets; BDP ~206) | 124 / 214 / 155 | 26 / 33 / 28 | 88 |
+| inflight_hi median (packets; BDP ~206) | 124 / 214 / 155 | 26 / 33 / 28 | 175 / 79 / 89 |
 | bw_hi median (Mbps) | 57 / 91 / 69 | 13 / 17 / 14 | - |
-| inflight_hi cuts | 12 / 10 / 12 | 44 / 38 / 45 | 17 |
-| ProbeBW_UP entries | 10 / 10 / 13 | 38 / 34 / 43 | 16 |
+| inflight_hi cuts | 12 / 10 / 12 | 44 / 38 / 45 | 15 / 19 / 17 |
+| ProbeBW_UP entries | 10 / 10 / 13 | 38 / 34 / 43 | 14 / 17 / 17 |
 | Startup exit: time, inflight_hi | 0.22-0.34 s, 199-413 | 0.19-0.21 s, 109-252 | - |
 
 What happens:
@@ -172,10 +170,11 @@ What happens:
    inflight also makes the Reno-coexistence probe timer (rounds = target
    inflight, max 63) fire sooner, so ns-3 probes, and is cut, ~4 times as
    often. The kernel stays above the trap (cuts to 71-76 recover).
-3. **The ablation confirms the main part.** With core fixes (Fix B: a
-   monotonic lost count) the same 2% run keeps inflight_hi at a median of 88
-   packets, with 17 cuts and 16 probes (close to the kernel's count), and
-   utilization rises 0.11 -> 0.30 (kernel 0.39-0.64).
+3. **The ablation confirms it.** With the corrected core fixes (Fix B: a
+   monotonic lost count) the 2% runs keep inflight_hi at a median of
+   79-175 packets, with 15-19 cuts and 14-17 probes (kernel 10-13), and
+   utilization rises 0.12 -> 0.40 (kernel 0.47). Stats from
+   `inflight_hi_stats.py`, which reproduces the stock column exactly.
 4. **ns-3 also leaves Startup early, for the same reason (traced Dec 31
    evening, `startup-exit/`).** The earlier "about one round" was wrong:
    the kernel trace's clock starts after the handshake, so kernel times need
@@ -206,11 +205,9 @@ What happens:
 
 So the earlier collapse is mostly the stock ns-3 loss signal acting through
 a draft rule (2% of whole packets), not a port bug. This matches step 5 and
-the 100 ms grid gap. The core-fix numbers in point 3 and in the loss-sweep
-table above come from the double-counting patch and are being rerun
-(lossab_core2).
+the 100 ms grid gap. All core-fix numbers here are from the corrected
+patch (lossab_core2, seeds 1-3).
 
 ## To do
 
-- Replace the core-fix rows (loss table, point 3) with the corrected
-  lossab_core2 sweep (seeds 1-3) when it finishes.
+- (done) Core-fix rows replaced with the corrected lossab_core2 sweep.

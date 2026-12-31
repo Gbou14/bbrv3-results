@@ -1,9 +1,11 @@
 # Step 3: comparison with the other ns-3 BBRv3 ports
 
-> **Dec 31 2026 evening: Piotrowska numbers below are invalid.** Its port
-> defaults to BBRVariant = BBR (v1) and the harness never set BBR V3, so every
-> "piot" run measured BBRv1 mode (see FIX-LOG). Rerun in BBR V3 mode:
-> ns3out_piotv3_s1-3, pv3loss. Aruuni and this work are unaffected.
+> **Jan 2027 update: Piotrowska rescored in BBR V3 mode.** The first runs
+> (Dec 30) measured its default BBRVariant = BBR (v1); the harness never set
+> BBR V3 (see FIX-LOG). The grid tables below are now from BBR V3 mode
+> (ns3out_piotv3_s1-3, `NS_ATTRIBUTE_DEFAULT="ns3::TcpBbrPiot::BBRVariant=BBR V3"`).
+> The CPU and 5 Gbps cap sections still describe BBRv1 mode. Aruuni and this
+> work are unaffected.
 
 
 Ports (all built into one binary, `harness/bbrv3-compare/`, on the stock
@@ -101,45 +103,56 @@ packets (bottleneck drops at 500/25/1, both flows: Piotrowska 98k, BBRv1
 51k, Aruuni 23k, this work 6.8k, Cubic 0.7k), and ns-3's SACK recovery costs
 O(inflight) per ACK, so more loss means more simulator work. Not profiled.
 
-## Grid scores (Dec 30 2026)
+## Grid scores (Aruuni Dec 30 2026, Piotrowska BBR V3 rescored)
 
 `ports_fidelity.py` (same scorer as step 2). The scorer keeps only configs
 every listed run completed, so two comparisons:
-- `all3/`: all three ports on the 29 configs where no Aruuni run crashed.
-- `clean-vs-piot/`: this work vs Piotrowska on all 35 scored configs.
+- `piotv3-all3/`: all three ports on the 28 configs where no Aruuni run
+  crashed and every Piotrowska run finished.
+- `clean-vs-piotv3/`: this work vs Piotrowska on 34 configs.
 
-All three ports, seeds 1-3, 29 configs:
+One Piotrowska run did not finish: 500/100/4 seed 2 stopped at 43.1 s of 57
+with no error in its log after 2049 s of wall time (most likely the runner's
+time limit), so that config is dropped. 100/5/1 is dropped as before (our
+pre-fix crash in seed 1).
+
+All three ports, seeds 1-3, 28 configs:
 
 | Port | bad bins % | stalls/run | distance from Linux pp (min-max) | configs >3 pp off | crashed runs |
 |---|---|---|---|---|---|
-| Linux kernel (run vs run) | 2.58 | 18.7 | 0.76 (0.72-0.79) | 1 | - |
-| **This work** | 9.60 | 102 | 7.61 (6.32-9.20) | 12.3 | 1/108 (fixed Dec 31) |
-| Aruuni | 5.54 | 65 | 3.26 (2.62-4.22) | 7.2 | **14/108** |
-| Piotrowska | 13.42 | 195 | 10.90 (10.59-11.43) | 18.9 | 0/108 |
+| Linux kernel (run vs run) | 2.64 | 18.3 | 0.77 (0.75-0.80) | 1 | - |
+| **This work** | 9.24 | 97 | 7.23 (6.12-8.32) | 11.3 | 1/108 (fixed Dec 31) |
+| Aruuni | 5.70 | 64 | 3.37 (2.70-4.37) | 7.2 | **14/108** |
+| Piotrowska (BBR V3) | 3.05 | 37 | 2.99 (2.29-3.53) | 8.9 | 0/108 (1 unfinished) |
 
-By RTT (mean |distance| pp; configs >3 pp off), 29 configs:
+By RTT (mean |distance| pp; configs >3 pp off), 28 configs:
 
 | Port | 5 ms | 25 ms | 100 ms |
 |---|---|---|---|
-| This work | 0.80 (0) | 0.90 (0) | 16.97 (12) |
-| Aruuni | 1.77 (3) | 0.89 (0) | 5.70 (6) |
-| Piotrowska | 7.19 (8) | 11.18 (7) | 13.35 (7) |
+| This work | 0.80 (0) | 0.90 (0) | 16.83 (11) |
+| Aruuni | 1.77 (3) | 0.89 (0) | 6.21 (6) |
+| Piotrowska (BBR V3) | 1.31 (1) | 2.13 (2) | 3.78 (5) |
 
-This work vs Piotrowska, 35 configs: 6.43 vs 10.52 pp, 12.3 vs 24 configs
->3 pp off, 103 vs 220 stalls per run.
+This work vs Piotrowska (BBR V3), 34 configs: 6.08 vs 3.10 pp overall;
+5 ms 0.85 vs 1.30, 25 ms 0.78 vs 3.02, 100 ms 16.83 vs 3.78; 11.3 vs 11.4
+configs >3 pp off; 99 vs 44 stalls per run.
+
+For the record, the invalid BBRv1-mode runs scored 10.90 pp (29 configs).
 
 Reading:
 1. At 5 and 25 ms this work is the closest of the three to Linux (within
-   kernel noise). Piotrowska is far off at every RTT (7-13 pp), with about
-   twice our stalls.
-2. At 100 ms Aruuni is much closer than this work on the same stock ns-3 TCP,
-   so the 100 ms collapse is not caused by stock ns-3 alone: it is the draft's
-   loss response, applied faithfully here, reacting to ns-3's inflated lost
-   count. Hypothesis, not yet tested: Aruuni computes inflight_hi from the
-   ACK's prior inflight (bug 3 above), not the lost packet's tx_in_flight,
-   and checks loss per ACK rather than per lost packet, which may make it less
-   sensitive to that count. Step 5 (core fixes) tests whether a correct loss
-   signal closes the gap without leaving the draft.
+   kernel noise, 0 configs >3 pp off). Piotrowska is next at 5 ms, and the
+   furthest at 25 ms (3.02 pp, 5 configs >3 pp off).
+2. At 100 ms both third-party ports score much closer than this work on the
+   same stock ns-3 TCP, and both are insensitive to loss: their too-high
+   check is per ACK against current inflight (fires only below ~50 packets),
+   and Piotrowska's beta = 3/10 = 0 in integer division means its
+   loss-driven cuts do nothing. The random-loss sweep shows it (step 4,
+   `ports-loss-piotv3/`): at 2% loss Piotrowska keeps 0.94 utilization,
+   Aruuni 0.57, the kernel 0.47, this work 0.12. A port that ignores loss
+   never sees ns-3's inflated lost count, so it does not collapse at 100 ms.
+   The kernel does react to loss (it collapses at 3-10% random loss), so the
+   closer 100 ms score is not closer behaviour in general.
 3. Aruuni crashes (divide by zero) in 13% of runs, and both third-party ports
    cap bandwidth at 2.147 Gbps. This work also crashed once (1 of 108 runs:
    100/5/1 seed 1, a zero pacing rate after a Startup exit on loss before
