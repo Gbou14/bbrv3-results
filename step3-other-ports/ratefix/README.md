@@ -81,8 +81,16 @@ What this shows:
 4. **The ranking at 100 ms does not change**: both ports stay much closer to
    Linux than this work at 100 ms (4.74 and 6.71 pp vs 16.97 pp), and
    overall (2.95 and 3.60 vs 6.29 pp on their pair sets; 3.05 and 4.45 vs 7.96
-   on the common 25). At 5 and 25 ms this work is as close as or closer than
-   either port, before and after.
+   on the common 25).
+5. **At 5 and 25 ms this work is not ahead of Aruuni.** (Corrected Jan 1 2027;
+   an earlier version of this README said it was as close or closer than
+   either port.) On the common 25 configs: at 5 ms Aruuni with the fix is
+   closer (0.34 pp vs 0.70), Piotrowska is not (0.95); at 25 ms this work and
+   Aruuni are level (0.90 vs 0.89 before, 0.88 after), Piotrowska is further
+   (2.13 before, 2.61 after).
+6. **The 100 ms ablation configs** (50 and 100 Mbps, 0.1/1/2/4 BDP), from
+   these grid runs: Piotrowska 2.27 -> 6.36 pp with the fix, Aruuni
+   5.62 -> 5.63.
 
 Runs that did not finish (no done file or CSV shorter than 56 s):
 

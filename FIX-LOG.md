@@ -1112,8 +1112,11 @@ stock file. Rerun with her change (`piot.diff`) in
     buffers (50/100/4: 3.9% -> 16.7% bad bins, Linux 0.8%). Unfinished runs
     1 -> 0.
 - Both ports remain much closer to Linux than our model at 100 ms (4.74 and
-  6.71 vs 16.97 pp), so the stale sample does not explain that gap. At 5 and
-  25 ms our model is as close as or closer than either port, before and after.
+  6.71 vs 16.97 pp), so the stale sample does not explain that gap. At 5 ms
+  Aruuni with the fix is closer to Linux than our model (0.34 vs 0.70 pp on
+  the common 25 configs); at 25 ms the two are level (0.88 vs 0.90). (An
+  earlier version of this entry said our model was as close or closer at 5
+  and 25 ms; that was wrong.)
 - Random loss: small changes only (mean |util - Linux| Aruuni 0.057 -> 0.054,
   Piotrowska 0.312 -> 0.301); Piotrowska still keeps 0.73-0.92 of the link at
   2-5% loss against Linux's 0.05-0.47.
