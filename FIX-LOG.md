@@ -1089,6 +1089,42 @@ It would only move PROBE_RTT timing, and only in configs where data samples
 can undercut the handshake RTT, so its effect would be configuration-specific
 rather than a fidelity fix.
 
+## January 1 2027 (later): port comparison rerun with the rate-sample fix
+
+Why: both third-party models take bandwidth straight from `rs.m_deliveryRate`,
+which stock `TcpRateLinux` can leave stale and too high (entry below).
+Piotrowska's branch fixes that in `tcp-rate-ops.cc`; our step-3 runs used the
+stock file. Rerun with her change (`piot.diff`) in
+`clean-port-results/step3-other-ports/ratefix/`.
+
+- Control first, unpatched fresh 294b70884 tree: 24 runs (3 grid configs x 2
+  seeds + 2 loss points, per model) bit-identical to the stored ones, wall-clock
+  column dropped.
+- Patched, 36-config grid x 3 seeds and the loss sweep x 3 seeds, all three
+  models. Distance from Linux (pp, pair sets), before -> after:
+  - This work: 6.29 -> 6.29. All 108 grid and 27 loss runs bit-identical.
+    Reason: `TcpBbrV3::ReadAck` never uses `rs.m_deliveryRate`; it already
+    recomputes ack_elapsed from `rs.m_priorTime` on every ACK, the same fix.
+  - Aruuni: 3.22 -> 2.95 (5 ms 0.92 -> 0.34, 100 ms 5.70 -> 4.74), stalls per
+    run 59.7 -> 35.0, SIGFPE crashes 14 -> 10 (now all at 5 ms).
+  - Piotrowska (BBR V3): 3.04 -> 3.60 (25 ms 3.02 -> 2.13, 100 ms 3.78 ->
+    6.71), stalls per run 43.7 -> 76.3; the 100 ms loss is in the 2 and 4 BDP
+    buffers (50/100/4: 3.9% -> 16.7% bad bins, Linux 0.8%). Unfinished runs
+    1 -> 0.
+- Both ports remain much closer to Linux than our model at 100 ms (4.74 and
+  6.71 vs 16.97 pp), so the stale sample does not explain that gap. At 5 and
+  25 ms our model is as close as or closer than either port, before and after.
+- Random loss: small changes only (mean |util - Linux| Aruuni 0.057 -> 0.054,
+  Piotrowska 0.312 -> 0.301); Piotrowska still keeps 0.73-0.92 of the link at
+  2-5% loss against Linux's 0.05-0.47.
+
+Also added `step3-other-ports/ablation-100ms/run_ablation.sh` (applies both
+ablation diffs, builds, runs the 8 configs x 3 seeds x 4 kinds, scores with
+the new self-contained `score_run.py`, compares with the stored CSVs). Check
+run on VM b: 96 of 96 rows match. Its first attempt failed with exit 126
+because the copied runner script was not executable; it now calls the runner
+through `bash`.
+
 ## January 1 2027: stale rate samples reproduced on unmodified ns-3
 
 For the paper, a minimal reproduction of item 3 under "Stale rate samples in

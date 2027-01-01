@@ -1,0 +1,16 @@
+variant | mean bad-bin % at 5/25/100 ms | mean |distance| pp at 5/25/100 ms | configs >3 pp off at 5/25/100 ms
+kernel         |   1.5   1.0   4.4
+bbr_before     |   1.0   1.7  21.2 |  0.70  0.90 16.83 | 0 0 11
+bbr_after      |   1.0   1.7  21.2 |  0.70  0.90 16.83 | 0 0 11
+aruuni_before  |   2.0   1.8  10.5 |  0.92  0.89  6.21 | 1 0 6
+aruuni_after   |   1.6   1.8   9.5 |  0.34  0.88  5.13 | 0 0 5
+piot_before    |   0.5   2.7   4.7 |  0.95  2.13  3.78 | 0 2 5
+piot_after     |   0.6   3.4   8.2 |  0.95  2.61  6.71 | 0 3 7
+
+Runs that did not finish (no done file or CSV shorter than 56 s):
+bbr_before: 0
+bbr_after: 0
+aruuni_before: 14 -- ns3out_aruuni_s1/pedro_v3_bw100_rtt25_buf0.1, ns3out_aruuni_s1/pedro_v3_bw50_rtt25_buf1, ns3out_aruuni_s1/pedro_v3_bw50_rtt5_buf2, ns3out_aruuni_s2/pedro_v3_bw100_rtt25_buf0.1, ns3out_aruuni_s2/pedro_v3_bw100_rtt5_buf1, ns3out_aruuni_s2/pedro_v3_bw500_rtt25_buf0.1, ns3out_aruuni_s2/pedro_v3_bw500_rtt5_buf0.1, ns3out_aruuni_s2/pedro_v3_bw50_rtt5_buf2, ns3out_aruuni_s3/pedro_v3_bw100_rtt25_buf0.1, ns3out_aruuni_s3/pedro_v3_bw100_rtt5_buf1, ns3out_aruuni_s3/pedro_v3_bw500_rtt25_buf0.1, ns3out_aruuni_s3/pedro_v3_bw500_rtt5_buf0.1, ns3out_aruuni_s3/pedro_v3_bw50_rtt25_buf0.1, ns3out_aruuni_s3/pedro_v3_bw50_rtt5_buf2
+aruuni_after: 10 -- ns3out_rf_aruuni_s1/pedro_v3_bw100_rtt5_buf0.1, ns3out_rf_aruuni_s1/pedro_v3_bw50_rtt5_buf0.1, ns3out_rf_aruuni_s1/pedro_v3_bw50_rtt5_buf1, ns3out_rf_aruuni_s2/pedro_v3_bw500_rtt5_buf0.1, ns3out_rf_aruuni_s2/pedro_v3_bw50_rtt5_buf0.1, ns3out_rf_aruuni_s2/pedro_v3_bw50_rtt5_buf1, ns3out_rf_aruuni_s3/pedro_v3_bw100_rtt5_buf0.1, ns3out_rf_aruuni_s3/pedro_v3_bw500_rtt5_buf0.1, ns3out_rf_aruuni_s3/pedro_v3_bw50_rtt5_buf0.1, ns3out_rf_aruuni_s3/pedro_v3_bw50_rtt5_buf1
+piot_before: 1 -- ns3out_piotv3_s2/pedro_v3_bw500_rtt100_buf4
+piot_after: 0

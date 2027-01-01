@@ -11,3 +11,11 @@ piotrowska_constants.diff       change to her header
 The bad_ac and st_ac columns (from acked bytes) are the ones used in the paper.
 Link the harness against the same ns-3 libraries as the stock harness. Linking the
 ns-3 test libraries as well changes the simulation results.
+
+run_ablation.sh                 rerun everything above in one go: run_ablation.sh NS3_TREE OUT_DIR
+                                (NS3_TREE = stock 294b70884 tree with harness/bbrv3-compare in scratch/,
+                                configured as in ../ratefix/README.md; env JOBS, default 3). Builds stock,
+                                runs asis, applies both diffs, builds, runs same/perack/fixc, reverts the
+                                diffs, scores with score_run.py and compares with the two CSVs above.
+score_run.py                    the fidelity_data.py bad-bin/stall scorer for one run dir, self-contained
+run_ablation_check/             output of the check run, Jan 1 2027 (VM b, JOBS=1): 96 of 96 rows match

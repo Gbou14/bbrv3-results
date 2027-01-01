@@ -1,0 +1,6 @@
+flow 1 10.10.1.1:49153 -> 10.60.1.2:9000 txPackets=117845 rxPackets=113245 lostPackets=3532 txBytes=176759840 rxBytes=169860184 forwardedPkts=226490
+flow 2 10.60.1.2:9000 -> 10.10.1.1:49153 txPackets=109981 rxPackets=109981 lostPackets=0 txBytes=7891428 rxBytes=7891428 forwardedPkts=219962
+flow index 0 loss bytes reported to CongControl=0
+flow index 0 bottleneck_drops=1012 retx_drops=225 ack_hist_15_45s(0,1,2,3,4,5-8,9-16,17+)=52947,109,1680,39,47,184,266,1013
+Wrote /home/GB/rf/out/loss_aruuni/step4-loss_s3/loss_aruuni_l3/run.csv
+wall_s=6

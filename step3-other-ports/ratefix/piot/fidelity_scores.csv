@@ -1,0 +1,4 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.41,18.3,0.7,0.68,0.72,1,,35
+piot_before,"Piotrowska (BBR V3), stock TcpRateLinux",3,3.19,43.7,3.04,2.25,3.5,11.4,2.74,35
+piot_after,"Piotrowska (BBR V3), ack_elapsed fix",3,3.82,76.3,3.6,2.92,4.14,12.9,2.33,35

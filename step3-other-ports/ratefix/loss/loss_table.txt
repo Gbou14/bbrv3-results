@@ -1,0 +1,25 @@
+Random loss, 100 Mbps/25 ms/1 BDP, 1 flow, 30 s: utilization, mean (min-max) over finished seeds
+loss % | 0 | 0.01 | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10
+Linux BBRv3 | 0.923 | 0.918 | 0.856 | 0.840 | 0.743 | 0.469 | 0.136 | 0.047 | 0.017
+This work, stock TcpRateLinux | 0.947 (0.95-0.95) | 0.942 (0.94-0.94) | 0.879 (0.87-0.88) | 0.853 (0.84-0.88) | 0.537 (0.38-0.67) | 0.116 (0.11-0.13) | 0.062 (0.06-0.07) | 0.033 (0.03-0.03) | 0.016 (0.01-0.02)
+This work, ack_elapsed fix | 0.947 (0.95-0.95) | 0.942 (0.94-0.94) | 0.879 (0.87-0.88) | 0.853 (0.84-0.88) | 0.537 (0.38-0.67) | 0.116 (0.11-0.13) | 0.062 (0.06-0.07) | 0.033 (0.03-0.03) | 0.016 (0.01-0.02)
+Aruuni, stock TcpRateLinux | 0.937 (0.94-0.94) | 0.932 (0.93-0.93) | 0.873 (0.85-0.89) | 0.808 (0.80-0.82) | 0.720 (0.71-0.74) | 0.571 (0.56-0.59) | 0.437 (0.41-0.46) | 0.056 (0.03-0.07) | 0.017 (0.01-0.02)
+Aruuni, ack_elapsed fix | 0.933 (0.93-0.93) | 0.926 (0.92-0.93) | 0.883 (0.88-0.89) | 0.782 (0.75-0.81) | 0.717 (0.71-0.72) | 0.539 (0.52-0.57) | 0.415 (0.38-0.43) | 0.042 (0.02-0.06) | 0.023 (0.01-0.05)
+Piotrowska (BBR V3), stock TcpRateLinux | 0.956 (0.96-0.96) | 0.955 (0.96-0.96) | 0.945 (0.93-0.95) | 0.934 (0.91-0.95) | 0.939 (0.93-0.94) | 0.936 (0.93-0.94) | 0.872 (0.85-0.91) | 0.764 (0.70-0.82) | 0.460 (0.26-0.57)
+Piotrowska (BBR V3), ack_elapsed fix | 0.955 (0.96-0.96) | 0.955 (0.96-0.96) | 0.954 (0.95-0.95) | 0.950 (0.95-0.95) | 0.918 (0.89-0.94) | 0.906 (0.89-0.92) | 0.798 (0.63-0.89) | 0.733 (0.66-0.78) | 0.485 (0.43-0.53)
+
+Mean |utilization - Linux| over the 9 loss rates (0-1 scale); and over loss >= 1 %
+This work, stock TcpRateLinux: 0.081; 0.130
+This work, ack_elapsed fix: 0.081; 0.130
+Aruuni, stock TcpRateLinux: 0.057; 0.087
+Aruuni, ack_elapsed fix: 0.054; 0.077
+Piotrowska (BBR V3), stock TcpRateLinux: 0.312; 0.512
+Piotrowska (BBR V3), ack_elapsed fix: 0.301; 0.486
+
+Unfinished loss runs (of 27 per row):
+This work, stock TcpRateLinux: 0
+This work, ack_elapsed fix: 0
+Aruuni, stock TcpRateLinux: 0
+Aruuni, ack_elapsed fix: 0
+Piotrowska (BBR V3), stock TcpRateLinux: 0
+Piotrowska (BBR V3), ack_elapsed fix: 0

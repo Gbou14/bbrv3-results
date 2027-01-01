@@ -1,0 +1,8 @@
+variant | mean bad-bin % at 5/25/100 ms | mean |distance| pp at 5/25/100 ms | configs >3 pp off at 5/25/100 ms
+kernel         |   1.9   1.1   4.4
+piot_before    |   1.2   3.8   4.7 |  1.28  3.02  3.78 | 1 5 5
+piot_after     |   0.6   3.0   8.2 |  1.29  2.13  6.71 | 1 4 7
+
+Runs that did not finish (no done file or CSV shorter than 56 s):
+piot_before: 1 -- ns3out_piotv3_s2/pedro_v3_bw500_rtt100_buf4
+piot_after: 0

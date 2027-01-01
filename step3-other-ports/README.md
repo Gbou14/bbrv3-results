@@ -8,6 +8,13 @@
 > work are unaffected.
 
 
+> **Jan 2027: rerun with the stale rate sample fixed** (`ratefix/`). With
+> Piotrowska's `ack_elapsed` change applied to `TcpRateLinux`, this work's runs
+> are bit-identical (it already recomputes ack_elapsed itself), Aruuni moves
+> closer to Linux (3.22 -> 2.95 pp) and Piotrowska further (3.04 -> 3.60 pp,
+> worse at 100 ms). Both ports stay closer to Linux than this work at 100 ms.
+> `ablation-100ms/run_ablation.sh` reruns the 100 ms ablation and checks it.
+
 Ports (all built into one binary, `harness/bbrv3-compare/`, on the stock
 ns-3 tree of branch bbrv3-clean, so the TCP stack underneath is identical):
 

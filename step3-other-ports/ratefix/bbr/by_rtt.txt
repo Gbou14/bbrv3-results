@@ -1,0 +1,8 @@
+variant | mean bad-bin % at 5/25/100 ms | mean |distance| pp at 5/25/100 ms | configs >3 pp off at 5/25/100 ms
+kernel         |   1.9   1.1   4.1
+bbr_before     |   1.4   1.6  21.1 |  0.87  0.78 16.97 | 0 0 12
+bbr_after      |   1.4   1.6  21.1 |  0.87  0.78 16.97 | 0 0 12
+
+Runs that did not finish (no done file or CSV shorter than 56 s):
+bbr_before: 0
+bbr_after: 0

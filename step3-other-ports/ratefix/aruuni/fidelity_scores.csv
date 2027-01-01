@@ -1,0 +1,4 @@
+variant,label,runs,bad_pct,stalls_per_run,dist_pp,dist_min,dist_max,off3,self_pp,configs
+kernel,Linux kernel (run vs run),3,2.57,17.3,0.76,0.75,0.78,1,,26
+aruuni_before,"Aruuni, stock TcpRateLinux",3,5.49,59.7,3.22,2.51,4.23,6.1,2.44,26
+aruuni_after,"Aruuni, ack_elapsed fix",3,4.95,35,2.95,2.52,3.54,4.9,2.62,26
