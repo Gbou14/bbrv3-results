@@ -26,3 +26,11 @@ Before an upstream merge request:
   (`NS3_BBRV3_CASE`, `NS3_BBRV3_RUN`): keep as documented test options or
   remove.
 - Full `./ns3 docs sphinx` of the internet module docs not yet run (only the new section was built).
+
+## Rate-sample reproduction (Jan 1 2027)
+
+`rate-sample-repro/`: minimal reproduction of the stock `TcpRateLinux`
+delivery-rate overestimate on unmodified ns-3 (`7db999bf9`), with stock
+`TcpBbr` at 200 kbps: up to 1.50x the link's payload rate, and `max_bw` held
+1.33-1.50x above the link. The per-ACK reset alone removes it. The same
+folder has `piotrowska-copy-check.md` (our Piotrowska copy vs her branch).

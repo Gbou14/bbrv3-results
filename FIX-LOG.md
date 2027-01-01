@@ -1089,6 +1089,37 @@ It would only move PROBE_RTT timing, and only in configs where data samples
 can undercut the handshake RTT, so its effect would be configuration-specific
 rather than a fidelity fix.
 
+## January 1 2027: stale rate samples reproduced on unmodified ns-3
+
+For the paper, a minimal reproduction of item 3 under "Stale rate samples in
+stock TcpRateLinux": `clean-port-results/step6-upstream/rate-sample-repro/`.
+
+- Setup: ns-3-dev `7db999bf9` unmodified, two nodes, 200 kbps point to point,
+  stock `TcpBbr`, one bulk flow, 1448-byte segments, default delayed ACKs, 1000
+  packet FIFO, 0 drops. A `TcpBbr` subclass in the scratch program logs what
+  `CongControl()` receives (the `GenerateSample()` output), so no ns-3 file is
+  changed.
+- Stock, at 5/25/100 ms one-way: 59/60/54 of about 490 samples are above the
+  link's payload rate, at most 1.50/1.50/1.33x, and `max_bw` stays
+  1.33-1.50x above the link for the whole run. Every over-rate sample computed
+  from delivered/interval kept the previous ACK's P and ack_elapsed while
+  delivered grew. The rest (3-4 per run) are app-limited samples for which
+  `GenerateSample()` leaves the earlier overestimate in `m_deliveryRate`.
+- At 25 ms the log contains the original trace exactly: 8 packets over
+  360.48 ms, 257,079 bit/s. The original trace came from our BBRv3 model; this
+  one is stock `TcpBbr`, so the bug is in the rate sampler, not in a model.
+- Reset only (`StartSample()` and its call), all of Fix A (reset plus choice
+  of P, without Fix B), and Piotrowska's `ack_elapsed` change (extra) each
+  remove every overestimate: 0 over-rate samples, `max_bw` 1.00x. Without
+  retransmissions this setup cannot tell the three apart.
+- The paper's "1.3-1.5x at 200 kbps" matches (1.33-1.50x), so it needs no
+  change.
+
+Also checked: our Piotrowska copy equals her `dev-bbrv3-fixed` branch apart
+from the rename and two build-only edits. Her branch changes no TCP file other
+than that `ack_elapsed` move in `TcpRateLinux`, which our runs did not include
+(`piotrowska-copy-check.md` in the same folder).
+
 ## December 31 2026 (later): third-party 100 ms explanation ruled out
 
 A side session ran two ablations at 100 ms (50 and 100 Mbps; 0.1/1/2/4 BDP;

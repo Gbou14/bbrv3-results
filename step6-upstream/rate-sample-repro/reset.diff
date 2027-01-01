@@ -1,0 +1,61 @@
+diff -ru a/src/internet/model/tcp-rate-ops.cc reset/src/internet/model/tcp-rate-ops.cc
+--- a/src/internet/model/tcp-rate-ops.cc
++++ b/src/internet/model/tcp-rate-ops.cc
+@@ -198,6 +198,17 @@
+ }
+ 
+ void
++TcpRateLinux::StartSample()
++{
++    NS_LOG_FUNCTION(this);
++    m_rateSample.m_priorDelivered = 0;
++    m_rateSample.m_priorTime = Seconds(0);
++    m_rateSample.m_sendElapsed = Seconds(0);
++    m_rateSample.m_ackElapsed = Seconds(0);
++    m_rateSample.m_isAppLimited = false;
++}
++
++void
+ TcpRateLinux::SkbSent(TcpTxItem* skb, bool isStartOfTransmission)
+ {
+     NS_LOG_FUNCTION(this << skb << isStartOfTransmission);
+diff -ru a/src/internet/model/tcp-rate-ops.h reset/src/internet/model/tcp-rate-ops.h
+--- a/src/internet/model/tcp-rate-ops.h
++++ b/src/internet/model/tcp-rate-ops.h
+@@ -64,6 +64,17 @@
+     virtual void SkbDelivered(TcpTxItem* skb) = 0;
+ 
+     /**
++     * @brief Start the rate sample of a new ACK.
++     *
++     * Linux builds a fresh rate sample for every ACK (tcp_ack()). Without this
++     * call the previous ACK's P stays selected when the packets this ACK
++     * delivers share its P.delivered.
++     */
++    virtual void StartSample()
++    {
++    }
++
++    /**
+      * @brief If a gap is detected between sends, it means we are app-limited.
+      * TODO What the Linux kernel is setting in tp->app_limited?
+      * https://elixir.bootlin.com/linux/latest/source/net/ipv4/tcp_rate.c#L177
+@@ -199,6 +210,7 @@
+ 
+     void SkbSent(TcpTxItem* skb, bool isStartOfTransmission) override;
+     void SkbDelivered(TcpTxItem* skb) override;
++    void StartSample() override;
+     void CalculateAppLimited(uint32_t cWnd,
+                              uint32_t in_flight,
+                              uint32_t segmentSize,
+diff -ru a/src/internet/model/tcp-socket-base.cc reset/src/internet/model/tcp-socket-base.cc
+--- a/src/internet/model/tcp-socket-base.cc
++++ b/src/internet/model/tcp-socket-base.cc
+@@ -1942,6 +1942,7 @@
+     NS_ASSERT(m_tcb->m_segmentSize > 0);
+ 
+     uint32_t previousLost = m_txBuffer->GetLost();
++    m_rateOps->StartSample();
+     uint32_t priorInFlight = m_tcb->m_bytesInFlight.Get();
+ 
+     // RFC 6675, Section 5, 1st paragraph:

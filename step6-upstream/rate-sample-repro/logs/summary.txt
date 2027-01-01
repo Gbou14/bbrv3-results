@@ -1,0 +1,25 @@
+log | ACKs | usable samples | > payload rate | max ratio | over-rate with same P as previous ACK (and same ack_elapsed) | rate != delivered/interval | BBR max_bw: peak, share of ACKs above link, at end | drops
+fixa-100ms.csv | 491 | 491 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 21 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:0.73 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+fixa-25ms.csv | 498 | 498 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 14 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:1.00 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+fixa-5ms.csv | 498 | 498 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 14 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:1.00 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+piot-100ms.csv | 491 | 491 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 21 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:0.73 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+piot-25ms.csv | 498 | 498 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 16 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:1.00 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+piot-5ms.csv | 498 | 498 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 13 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:1.00 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+reset-100ms.csv | 491 | 491 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 21 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:0.73 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+reset-25ms.csv | 498 | 498 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 16 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:1.00 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+reset-5ms.csv | 498 | 498 | 0 (0 by delivered/interval) | 1.000 (1.000) | 0 (0) of 0 | 13 | 1.000, 0.0%, 1.000 | 0
+   BBR max_bw / payload rate over time: 1s:1.00 5s:1.00 9s:1.00 13s:1.00 17s:1.00 21s:1.00 25s:1.00 29s:1.00 33s:1.00 37s:1.00 41s:1.00 45s:1.00 49s:1.00 53s:1.00 57s:1.00
+stock-100ms.csv | 490 | 490 | 54 (51 by delivered/interval) | 1.333 (1.333) | 51 (51) of 54 | 20 | 1.333, 99.4%, 1.250 | 0
+   BBR max_bw / payload rate over time: 1s:0.73 5s:1.20 9s:1.20 13s:1.25 17s:1.25 21s:1.25 25s:1.33 29s:1.33 33s:1.33 37s:1.25 41s:1.25 45s:1.25 49s:1.33 53s:1.33 57s:1.33
+stock-25ms.csv | 498 | 498 | 60 (56 by delivered/interval) | 1.500 (1.500) | 56 (56) of 60 | 16 | 1.500, 100.0%, 1.500 | 0
+   BBR max_bw / payload rate over time: 1s:1.20 5s:1.20 9s:1.33 13s:1.40 17s:1.40 21s:1.17 25s:1.50 29s:1.50 33s:1.17 37s:1.50 41s:1.50 45s:1.43 49s:1.43 53s:1.43 57s:1.50
+stock-5ms.csv | 498 | 498 | 59 (55 by delivered/interval) | 1.500 (1.500) | 55 (55) of 59 | 15 | 1.500, 100.0%, 1.500 | 0
+   BBR max_bw / payload rate over time: 1s:1.20 5s:1.20 9s:1.50 13s:1.50 17s:1.50 21s:1.12 25s:1.50 29s:1.50 33s:1.17 37s:1.50 41s:1.50 45s:1.43 49s:1.43 53s:1.43 57s:1.50
